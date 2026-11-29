@@ -1,29 +1,85 @@
 {
- "updated": "2026-11-29T01:43:14.846875+00:00",
+ "updated": "2026-11-29T11:07:38.668756+00:00",
  "items": [
   {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png",
+   "date": "2026-11-29T10:42:17+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
+   "date": "2026-11-29T08:54:20+00:00"
+  },
+  {
    "lang": "es",
-   "source": "Naiz",
-   "title": "Siete heridos, dos graves, en un choque entre dos turismos en la N-634 entre Getaria y Zarautz",
-   "link": "https://www.naiz.eus/info/noticia/20261128/siete-heridos-dos-graves-en-un-choque-entre-dos-turismos-en-la-n-634-entre-getaria-y-zarautz",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/688/news_landscape/Captura_de_Pantalla_2026-11-28_a_las_17.25.07.png",
-   "date": "2026-11-28T16:10:00+00:00"
+   "source": "El País",
+   "title": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
+   "link": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2BMIXUINCJE3DDXPZSJ3S4S4Z4.jpg?auth=b75ffb2d5a41b960c212d9631a681dc8239f12e2cb433153a506aa7fae9d6fea",
+   "date": "2026-11-29T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: los inversores deben tener cuidado con las ofertas de Black Friday (y de la Bolsa)",
+   "link": "https://cincodias.elpais.com/opinion/2026-11-29/las-claves-los-inversores-deben-tener-cuidado-con-las-ofertas-de-black-friday-y-de-la-bolsa.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Y3S5ZKECYBPDRFI42SDG4W56GU.jpg?auth=aa6df0c3adca725ec71799825f7e366634773b5378d666fc7ee5584293d8b074",
+   "date": "2026-11-29T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "De qué sirve tener a españoles en el corazón del poder económico europeo",
+   "link": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/CZ2WID3EWVAZ3FRDK5POM72JBY.jpg?auth=0fd38093eacae65b13bd119861b864a8af145c608965af2f547674682bc86d5a",
+   "date": "2026-11-29T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
+   "link": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/RPP6JXT675AN5HTIBWPTISWUE4.jpg?auth=1727d97bf2d18fdcf3f4890eb55f1bc3cbffbf3a32a0fda5b7741f0f32b9bf76",
+   "date": "2026-11-29T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Ir a votar es solo el primer paso",
+   "link": "https://elpais.com/economia/negocios/2026-11-29/ir-a-votar-es-solo-el-primer-paso.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/VAN4ECSWKRG6LMUBIGKCDXTRMA.jpg?auth=30eecbc982476f9553853956d7cc328b83243561d4860de7ab6a8e2098399ad0",
+   "date": "2026-11-29T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Europa inventa, Estados Unidos apuesta",
+   "link": "https://elpais.com/economia/negocios/2026-11-29/europa-inventa-estados-unidos-apuesta.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/HXLSGW4HKZN2VNFOSSWD7TXM7I.jpg?auth=88b51afad9dc2166f207e1fcea7312d9dfbe20f4b80d268c1071fe82d544cab4",
+   "date": "2026-11-29T04:30:00+00:00"
   },
   {
    "lang": "es",
    "source": "Naiz",
-   "title": "Trabajadores de Vicinay y vecinos se manifiestan por Sestao contra el despido de 60 empleados",
-   "link": "https://www.naiz.eus/info/noticia/20261128/trabajadores-de-vicinay-y-vecinos-se-manifiestan-por-sestao-contra-el-despido-de-60-empleados",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/660/news_landscape/EuropaPress_7949471_manifestacion_trabajadores_vicinay_contra_despidos_sestao_bizkaia.jpg",
-   "date": "2026-11-28T13:04:00+00:00"
+   "title": "La energía, el agua y la ley, al servicio de los centros de datos a hiperescala",
+   "link": "https://www.naiz.eus/info/noticia/20261129/centros-de-datos-hiperescala",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/466/news_landscape/1129_Eko_DC1.jpg",
+   "date": "2026-11-29T04:18:00+00:00"
   },
   {
    "lang": "es",
-   "source": "Naiz",
-   "title": "Velora Investa adquiere los terrenos de Cegasa en Gasteiz para su nueva planta industrial",
-   "link": "https://www.naiz.eus/info/noticia/20261128/velora-investa-adquiere-los-terrenos-de-cegasa-en-gasteiz-para-su-nueva-planta-industrial",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/652/news_landscape/velora.JPG",
-   "date": "2026-11-28T12:32:00+00:00"
+   "source": "El País",
+   "title": "Nike, la crónica de una crisis a cámara lenta: así es su plan para recuperar la leyenda de la victoria",
+   "link": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/RFVTLXA24BB7TFDI5P5HOY32GQ.jpg?auth=5be457351ff47a1bc8a025b75e3f130d6a8d4994fed3771305a400abedafb7d8",
+   "date": "2026-11-28T16:30:00+00:00"
   },
   {
    "lang": "es",
@@ -34,14 +90,6 @@
    "date": "2026-11-28T09:30:00+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Israel mata a dos trabajadores de Médicos Sin Fronteras en un ataque en ciudad de Gaza",
-   "link": "https://www.naiz.eus/info/noticia/20261128/israel-mata-a-dos-trabajadores-de-medicos-sin-fronteras-en-un-ataque-en-ciudad-de-gaza",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/606/news_landscape/GAZA.jpg",
-   "date": "2026-11-28T08:21:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -50,76 +98,12 @@
    "date": "2026-11-28T06:00:01+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "La ilusión de la certeza",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/la-ilusion-de-la-certeza.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5OA6UIAAGFHPVMPT4HCIJKT5OE.JPG?auth=962a3bc5921ca4a465d289a32c844da5a86a37beeb7ca85be7ed11e157b95dc3",
-   "date": "2026-11-28T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Inflación e incertidumbre, un lastre para la campaña navideña",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/PJ5BYF3UD5L3FBYMGNMVFPUYTU.jpg?auth=80d79047f839e833b8e552382882786401d16004fbedf320b610124301e2e3fc",
-   "date": "2026-11-28T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La nueva dirección del BCE hereda un manual fallido",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/la-nueva-direccion-del-bce-hereda-un-manual-fallido.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/XGZZDVZDPJON7HTRON6MVWQJXQ.jpg?auth=2d43efc99dfa23f320cb0348ec185f953adb7fa0c045573ca04e04566dcd6779",
-   "date": "2026-11-28T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las coaliciones impepinables o por qué se hace tarde para el cordón sanitario",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/las-coaliciones-impepinables-o-por-que-se-hace-tarde-para-el-cordon-sanitario.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/BVIDDBEGVRHKREXEX56LKVBZ5Y.jpg?auth=33face65287c9357d19e34d21c07620d950f4fb65ec59c6ca40e5416db7109c0",
-   "date": "2026-11-28T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Desatascar el suelo, una de las claves contra la crisis de la vivienda",
-   "link": "https://elpais.com/economia/vivienda/2026-11-28/desatascar-el-suelo-una-de-las-claves-contra-la-crisis-de-la-vivienda.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/X5B5TO7AEFOR5PUC6VUZEXJGUE.jpg?auth=a3532fe0b5af2105908d5699d2119c4dcf986e17d0cb5da344e503129a81d19d",
-   "date": "2026-11-28T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "De Lamborghini a Dolce & Gabbana o el Ritz: por qué España se ha convertido en la nueva meca de las residencias de marca",
-   "link": "https://elpais.com/economia/negocios/2026-11-28/de-lamborghini-a-dolce-gabbana-o-el-ritz-por-que-espana-se-ha-convertido-en-la-nueva-meca-de-las-residencias-de-marca.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/LUI4RCSOWVC6JMI4NVOCQ2T4MY.jpg?auth=933292089291b8b2b60b5f9c2b9dcc1bf598bb3266f541a12d775653e484e247",
-   "date": "2026-11-28T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Economía podrá bloquear cuentas y transacciones bancarias si tiene sospechas de blanqueo de capitales",
-   "link": "https://cincodias.elpais.com/companias/2026-11-28/economia-podra-bloquear-cuentas-y-transacciones-bancarias-si-tiene-sospechas-de-blanqueo-de-capitales.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/54ZCKXKCHRJVBPAGFUB2TQCYKA.jpg?auth=f6158a8a77dabab200e8ab63218f4c0b1abc04420b8d05c09623b6f4e691a25e",
-   "date": "2026-11-28T04:15:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
    "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
    "image": "",
    "date": "2026-11-27T21:45:41+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png",
-   "date": "2026-11-27T10:10:36+00:00"
   },
   {
    "lang": "en",
@@ -184,14 +168,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
    "date": "2026-11-26T19:55:58+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Millions of people to see average monthly mortgage payments rise by £100",
-   "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0133/live/865c5960-e9a9-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-11-26T14:00:20+00:00"
   },
   {
    "lang": "en",
