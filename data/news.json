@@ -1,29 +1,141 @@
 {
- "updated": "2026-11-30T02:17:18.828293+00:00",
+ "updated": "2026-11-30T12:30:16.501684+00:00",
  "items": [
   {
    "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "image": "",
-   "date": "2026-11-30T01:56:07+00:00"
+   "source": "BBC Business",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-11-30T12:22:00+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg",
+   "date": "2026-11-30T11:56:56+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Euskadiko Orkestra anuncia movilizaciones por el convenio y un día de huelga, 17 de diciembre",
+   "link": "https://www.naiz.eus/info/noticia/20261130/euskadiko-orkestra-anuncia-movilizaciones-por-el-convenio-y-un-dia-de-huelga-17-de-diciembre",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/082/news_landscape/Orkestra.jpg",
+   "date": "2026-11-30T11:26:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "image": "",
+   "date": "2026-11-30T11:06:32+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Inspección condena a Maderas Antxustegi por el accidente de un trabajador subcontratado",
+   "link": "https://www.naiz.eus/info/noticia/20261130/inspeccion-condena-a-maderas-antxustegi-por-el-accidente-de-un-trabajador-subcontratado",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/076/news_landscape/EuropaPress_7214421_salud_laboral_publica_guia_reducir_accidentes_laborales_sector_forestal.jpg",
+   "date": "2026-11-30T10:28:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-11-30T10:17:10+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
+   "date": "2026-11-30T10:13:20+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los sindicatos expresan inquietud por la victoria de la derecha: “Es para que los trabajadores de este país estén preocupados”",
+   "link": "https://elpais.com/economia/2026-11-30/los-sindicatos-expresan-inquietud-por-la-victoria-de-la-derecha-es-para-que-los-trabajadores-de-este-pais-esten-preocupados.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/3ZQYRIM7WJOOVBSO7BU4AM5PWM.jpg?auth=9cd4b617772ba951b7c5ba4f63ba0c54f679e056672caf4353cb361479ddcd70",
+   "date": "2026-11-30T09:44:48+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Are you paying too much tax? Here's how to check",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
+   "date": "2026-11-30T09:33:20+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "image": "",
+   "date": "2026-11-30T06:43:14+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbb6/live/95109980-ec83-11f1-b797-d5150bd7b577.jpg",
+   "date": "2026-11-30T06:07:45+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Telefónica subirá sus tarifas un 3,2% en enero, por debajo de la inflación y del incremento del año anterior",
+   "link": "https://elpais.com/economia/2026-11-30/telefonica-subira-sus-tarifas-un-32-en-enero-por-debajo-de-la-inflacion-y-de-los-incrementos-del-ano-anterior.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/KW2AM3JTCJFUVI7ERQ54QXRINI.png?auth=0f29df3281c9670e63e313ee80929b7b24fba26d2936701b30e619d06a3b8862",
+   "date": "2026-11-30T05:00:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "O te compro una casa o te visto de luto",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/o-te-compro-una-casa-o-te-visto-de-luto.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/RZLUPITXPBO4XMGP2CO5JDH3SA.jpg?auth=f41664c70b46151a53d60f4e0c7bae5c85ee108c5959170c6ea85bdf8aaafffd",
+   "date": "2026-11-30T04:25:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
+   "link": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/AS4B43O2AZOUFFDLG7OSRHOVVA.jpg?auth=5e3a6fbd995858450bd62e427df575d6ff088ff7882cf18611ec383bf177b200",
+   "date": "2026-11-30T04:15:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Tribunal Supremo exige al Gobierno que pague ya 280 millones a Enagás por el fiasco del Castor",
+   "link": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MB6AWSKF7SQWQY5MWK2YWWIWY4.jpg?auth=530a364e0cbb7a1cb14c6664ea5db479a096520db9866d3ffb1fa3e0f14b5539",
+   "date": "2026-11-30T04:15:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Sur global contra el abuso fiscal",
+   "link": "https://elpais.com/economia/2026-11-30/el-sur-global-contra-el-abuso-fiscal.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Z6SMI4DENVC7JAZPMGCS7HKCGY.jpg?auth=b990708764eae978a690106390bbdb96d00e59c4de7369467fef25099dd6dcf7",
+   "date": "2026-11-30T04:15:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
    "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
    "date": "2026-11-30T00:02:13+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "What's a tax code? And why you should check yours",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
-   "date": "2026-11-30T00:01:31+00:00"
   },
   {
    "lang": "es",
@@ -35,75 +147,11 @@
   },
   {
    "lang": "es",
-   "source": "Naiz",
-   "title": "EH Bildu rompe su techo en Nafarroa, donde el PSN se ha impuesto a la suma de UPN y PP",
-   "link": "https://www.naiz.eus/info/noticia/20261129/eh-bildu-rompe-su-techo-en-nafarroa-donde-el-psn-se-ha-impuesto-a-la-suma-de-upn-y-pp",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/391/923/news_landscape/1130_EG_CHIVITE.jpg",
-   "date": "2026-11-29T21:23:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
-   "date": "2026-11-29T08:54:20+00:00"
-  },
-  {
-   "lang": "es",
    "source": "El País",
    "title": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
    "link": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
    "image": "https://imagenes.elpais.com/resizer/v2/2BMIXUINCJE3DDXPZSJ3S4S4Z4.jpg?auth=b75ffb2d5a41b960c212d9631a681dc8239f12e2cb433153a506aa7fae9d6fea",
    "date": "2026-11-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: los inversores deben tener cuidado con las ofertas de Black Friday (y de la Bolsa)",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-29/las-claves-los-inversores-deben-tener-cuidado-con-las-ofertas-de-black-friday-y-de-la-bolsa.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/Y3S5ZKECYBPDRFI42SDG4W56GU.jpg?auth=aa6df0c3adca725ec71799825f7e366634773b5378d666fc7ee5584293d8b074",
-   "date": "2026-11-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "De qué sirve tener a españoles en el corazón del poder económico europeo",
-   "link": "https://elpais.com/economia/2026-11-29/de-que-sirve-tener-a-espanoles-en-el-corazon-del-poder-economico-europeo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/CZ2WID3EWVAZ3FRDK5POM72JBY.jpg?auth=0fd38093eacae65b13bd119861b864a8af145c608965af2f547674682bc86d5a",
-   "date": "2026-11-29T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Amy Montagne, presidenta de Nike: “Nuestro futuro pasa por volver a poner al deportista en el centro”",
-   "link": "https://elpais.com/economia/negocios/2026-11-29/amy-montagne-presidenta-de-nike-nuestro-futuro-pasa-por-volver-a-poner-al-deportista-en-el-centro.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/RPP6JXT675AN5HTIBWPTISWUE4.jpg?auth=1727d97bf2d18fdcf3f4890eb55f1bc3cbffbf3a32a0fda5b7741f0f32b9bf76",
-   "date": "2026-11-29T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Ir a votar es solo el primer paso",
-   "link": "https://elpais.com/economia/negocios/2026-11-29/ir-a-votar-es-solo-el-primer-paso.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/VAN4ECSWKRG6LMUBIGKCDXTRMA.jpg?auth=30eecbc982476f9553853956d7cc328b83243561d4860de7ab6a8e2098399ad0",
-   "date": "2026-11-29T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Nike, la crónica de una crisis a cámara lenta: así es su plan para recuperar la leyenda de la victoria",
-   "link": "https://elpais.com/economia/negocios/2026-11-28/nike-la-cronica-de-una-crisis-a-camara-lenta-asi-es-su-plan-para-recuperar-la-leyenda-de-la-victoria.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/RFVTLXA24BB7TFDI5P5HOY32GQ.jpg?auth=5be457351ff47a1bc8a025b75e3f130d6a8d4994fed3771305a400abedafb7d8",
-   "date": "2026-11-28T16:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-   "link": "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2OEQPSW3VZDGBGRCPRXX4TIBWI.JPG?auth=dbbe739d51a4f8b2a0892e0d26187c226436e73b90c90a5f7851b09027c4e329",
-   "date": "2026-11-28T09:30:00+00:00"
   },
   {
    "lang": "en",
@@ -112,22 +160,6 @@
    "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
    "image": "",
    "date": "2026-11-28T06:00:01+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
-   "date": "2026-11-28T01:12:28+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-   "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-   "image": "",
-   "date": "2026-11-27T21:45:41+00:00"
   },
   {
    "lang": "en",
@@ -148,34 +180,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3451/live/fbe22210-e9cb-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-11-27T00:58:49+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Why is there a shortage of 'wizard' elevator mechanics?",
    "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-11-27T00:02:19+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "UK to pay 'participation' fee to deliver EU deals",
-   "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e264/live/8e58c180-e9e5-11f1-ab41-f1f84c0c758a.png",
-   "date": "2026-11-26T23:17:12+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-   "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
-   "date": "2026-11-26T19:55:58+00:00"
   },
   {
    "lang": "en",
