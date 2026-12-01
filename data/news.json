@@ -1,29 +1,109 @@
 {
- "updated": "2026-11-30T12:30:16.501684+00:00",
+ "updated": "2026-12-01T05:16:09.237045+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "image": "",
+   "date": "2026-12-01T05:07:54+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las medidas económicas que proyectan PP y Vox: rebajas de impuestos, más poder a la empresa y prórroga a las nucleares",
+   "link": "https://elpais.com/economia/2026-12-01/las-medidas-economicas-que-proyectan-pp-y-vox-rebajas-de-impuestos-mas-poder-a-la-empresa-y-prorroga-a-las-nucleares.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7TXJKIII6FAYLJJ3VUD4NTZVPM.JPG?auth=3675c524200e8e3f7a7ae8ac395cd79568d1267568f4a0b1cd9aba636a3841eb",
+   "date": "2026-12-01T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Banco Europeo de Inversiones destinará por primera vez créditos de vivienda asequible para la compra de edificios",
+   "link": "https://elpais.com/economia/vivienda/2026-12-01/el-banco-europeo-de-inversiones-destinara-por-primera-vez-creditos-de-vivienda-asequible-para-la-compra-de-edificios.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2TKJGWBD4JMQXHGDCFU7OMPJR4.jpg?auth=058fee91ba079f4c45ef1e260b0ae496abe1cc5fffac43f4de8ecd35db0e37da",
+   "date": "2026-12-01T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España dará un giro migratorio, pero frenará su crecimiento",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-01/espana-dara-un-giro-migratorio-pero-frenara-su-crecimiento.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/F33HCYBAUNK5BIAM2CRIGUNQZU.jpg?auth=219c78887dadb67a01f06678ecabbfdba1cf4f5d4ddd8836d03fc3da104bec6c",
+   "date": "2026-12-01T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Keynes y Hayek libran una oportuna guerra teatral",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-01/keynes-y-hayek-libran-una-oportuna-guerra-teatral.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LE5SWHU2GFH3JCVIAP2HNVOHIA.jpg?auth=7640c8b8fbc334d8ea59fa7e58062f2f14f339ac2d08a1e5d7c23c11e6410e38",
+   "date": "2026-12-01T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: el difícil equilibrio entre el poder tecnológico y el democrático",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-01/las-claves-el-dificil-equilibrio-entre-el-poder-tecnologico-y-el-democratico.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FZGYRIZSOJLKDJKD2YDI3D5GPM.jpg?auth=801181f24de9b28f865a442d596266ebdfc7ee3c256a36847d3d91aa7efecc96",
+   "date": "2026-12-01T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cien días para cambiar de tono y una legislatura para los retos estructurales",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-01/cien-dias-para-cambiar-de-tono-y-una-legislatura-para-los-retos-estructurales.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MBCHMAJNDVKJ3NTR5BGMNWOMUA.jpg?auth=c1110495812e334f5ed295d68eb2b532b26975f49af08b946f69c86165b67f61",
+   "date": "2026-12-01T04:40:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US issues rare warning over risks of doing business in China",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+   "date": "2026-12-01T01:55:03+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
+   "date": "2026-12-01T00:04:39+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "East Midlands Railway to enter public ownership in May",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
+   "date": "2026-11-30T18:28:22+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Bruselas da un visto bueno parcial al último examen del plan de recuperación español",
+   "link": "https://elpais.com/economia/2026-11-30/bruselas-da-un-visto-bueno-parcial-al-ultimo-examen-del-plan-de-recuperacion-espanol.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/G7M3V3XR7FDI7AB4Y5SDI2MV3M.jpeg?auth=36f50bc963f7811103761f63424ea026030185740241be80be7145be949b6464",
+   "date": "2026-11-30T17:09:16+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España dispara el gasto público hasta los 766.000 millones en 2025, con la vivienda y la defensa al frente de las subidas",
+   "link": "https://elpais.com/economia/2026-11-30/espana-dispara-el-gasto-publico-hasta-los-766000-millones-en-2025-con-la-vivienda-y-la-defensa-al-frente-de-las-subidas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/UNWQL5OGS5HRPPVPKPYLPRMHO4.jpg?auth=8ce5fe504324f96f2dc402b18b2f4802a0d7ebf8209114f46676bb942d8a248a",
+   "date": "2026-11-30T17:07:10+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-11-30T12:22:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d65/live/63f7c220-eca0-11f1-b49d-d3d9eece4b14.jpg",
-   "date": "2026-11-30T11:56:56+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Euskadiko Orkestra anuncia movilizaciones por el convenio y un día de huelga, 17 de diciembre",
-   "link": "https://www.naiz.eus/info/noticia/20261130/euskadiko-orkestra-anuncia-movilizaciones-por-el-convenio-y-un-dia-de-huelga-17-de-diciembre",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/082/news_landscape/Orkestra.jpg",
-   "date": "2026-11-30T11:26:00+00:00"
+   "date": "2026-11-30T15:11:54+00:00"
   },
   {
    "lang": "en",
@@ -34,19 +114,11 @@
    "date": "2026-11-30T11:06:32+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Inspección condena a Maderas Antxustegi por el accidente de un trabajador subcontratado",
-   "link": "https://www.naiz.eus/info/noticia/20261130/inspeccion-condena-a-maderas-antxustegi-por-el-accidente-de-un-trabajador-subcontratado",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/076/news_landscape/EuropaPress_7214421_salud_laboral_publica_guia_reducir_accidentes_laborales_sector_forestal.jpg",
-   "date": "2026-11-30T10:28:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg",
    "date": "2026-11-30T10:17:10+00:00"
   },
   {
@@ -56,14 +128,6 @@
    "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
    "date": "2026-11-30T10:13:20+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los sindicatos expresan inquietud por la victoria de la derecha: “Es para que los trabajadores de este país estén preocupados”",
-   "link": "https://elpais.com/economia/2026-11-30/los-sindicatos-expresan-inquietud-por-la-victoria-de-la-derecha-es-para-que-los-trabajadores-de-este-pais-esten-preocupados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/3ZQYRIM7WJOOVBSO7BU4AM5PWM.jpg?auth=9cd4b617772ba951b7c5ba4f63ba0c54f679e056672caf4353cb361479ddcd70",
-   "date": "2026-11-30T09:44:48+00:00"
   },
   {
    "lang": "en",
@@ -80,78 +144,6 @@
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
    "image": "",
    "date": "2026-11-30T06:43:14+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbb6/live/95109980-ec83-11f1-b797-d5150bd7b577.jpg",
-   "date": "2026-11-30T06:07:45+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Telefónica subirá sus tarifas un 3,2% en enero, por debajo de la inflación y del incremento del año anterior",
-   "link": "https://elpais.com/economia/2026-11-30/telefonica-subira-sus-tarifas-un-32-en-enero-por-debajo-de-la-inflacion-y-de-los-incrementos-del-ano-anterior.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KW2AM3JTCJFUVI7ERQ54QXRINI.png?auth=0f29df3281c9670e63e313ee80929b7b24fba26d2936701b30e619d06a3b8862",
-   "date": "2026-11-30T05:00:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "O te compro una casa o te visto de luto",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-11-30/o-te-compro-una-casa-o-te-visto-de-luto.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/RZLUPITXPBO4XMGP2CO5JDH3SA.jpg?auth=f41664c70b46151a53d60f4e0c7bae5c85ee108c5959170c6ea85bdf8aaafffd",
-   "date": "2026-11-30T04:25:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Cómo pagar el Estado del bienestar: el próximo Gobierno se enfrenta al gran reto de las economías europeas",
-   "link": "https://elpais.com/economia/2026-11-30/como-pagar-el-estado-del-bienestar-el-proximo-gobierno-se-enfrenta-al-gran-reto-de-las-economias-europeas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/AS4B43O2AZOUFFDLG7OSRHOVVA.jpg?auth=5e3a6fbd995858450bd62e427df575d6ff088ff7882cf18611ec383bf177b200",
-   "date": "2026-11-30T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Tribunal Supremo exige al Gobierno que pague ya 280 millones a Enagás por el fiasco del Castor",
-   "link": "https://cincodias.elpais.com/companias/2026-11-30/el-tribunal-supremo-exige-al-gobierno-que-pague-ya-280-millones-a-enagas-por-el-fiasco-del-castor.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/MB6AWSKF7SQWQY5MWK2YWWIWY4.jpg?auth=530a364e0cbb7a1cb14c6664ea5db479a096520db9866d3ffb1fa3e0f14b5539",
-   "date": "2026-11-30T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Sur global contra el abuso fiscal",
-   "link": "https://elpais.com/economia/2026-11-30/el-sur-global-contra-el-abuso-fiscal.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/Z6SMI4DENVC7JAZPMGCS7HKCGY.jpg?auth=b990708764eae978a690106390bbdb96d00e59c4de7369467fef25099dd6dcf7",
-   "date": "2026-11-30T04:15:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
-   "date": "2026-11-30T00:02:13+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "No es solo la marea mundial: 12 claves de la victoria de las derechas",
-   "link": "https://elpais.com/opinion/2026-11-29/no-es-solo-la-marea-mundial-12-claves-de-la-victoria-de-las-derechas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/6YMN6X7RDJBHPHLD5442SSWKBE.JPG?auth=1cf4364ecf5f14a4a901637c7317336bd39b370fb7d927e633c3dd69dffab526",
-   "date": "2026-11-29T21:42:17+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Alex Karp, un activista de izquierdas que acabó sirviendo al ICE a través de Palantir",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-29/alex-karp-un-activista-de-izquierdas-que-acabo-sirviendo-al-ice-a-traves-de-palantir.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2BMIXUINCJE3DDXPZSJ3S4S4Z4.jpg?auth=b75ffb2d5a41b960c212d9631a681dc8239f12e2cb433153a506aa7fae9d6fea",
-   "date": "2026-11-29T04:40:00+00:00"
   },
   {
    "lang": "en",
@@ -200,14 +192,6 @@
    "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
    "image": "",
    "date": "2026-11-25T21:56:43+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-   "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
-   "image": "",
-   "date": "2026-11-25T14:18:45+00:00"
   },
   {
    "lang": "es",
