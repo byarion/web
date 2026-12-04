@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mortgage and loan calculator: monthly payment (fixed or variable rate) · Ondexi</title>
-<meta name="description" content="Calculate the monthly payment on a mortgage or loan using the French amortisation system. Payment examples, effect of the term and the interest rate, and FAQs.">
+<title>Mortgage calculator (€): monthly payment & interest</title>
+<meta name="description" content="Free mortgage calculator in euros. Enter the amount, rate and term: €150,000 over 25 years at 3% is €711.32 a month (€63,395 of interest). Fixed or variable, no sign-up.">
 <link rel="canonical" href="https://ondexi.com/en/calculators/mortgage">
 <link rel="alternate" hreflang="es" href="https://ondexi.com/calculadoras/hipoteca">
 <link rel="stylesheet" href="../../style.css">
@@ -25,6 +25,7 @@
 <main class="wrap page">
 <p class="crumb"><a href="./">← All calculators</a></p>
 <h1>Mortgage and loan calculator</h1>
+<p class="lead">Free mortgage calculator in euros: enter the loan amount, the interest rate and the term to see your monthly payment, the total you will repay and the interest. For example, €150,000 over 25 years at 3% is <b>€711.32 a month</b>. It is built for Spain and the eurozone and works for any loan with constant payments.</p>
 <p class="note" id="ce" hidden style="margin:0 0 10px">Variable mortgage: rate = Euribor + spread. Current Euribor: <b id="ce-v"></b>. <button type="button" id="ce-b" class="more" style="background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;color:inherit">Use Euribor + 1%</button> · <a href="../guides/euribor-and-your-mortgage">How it affects your payment</a></p>
 <script>(function(){var n=document.getElementById("ce");if(!n)return;fetch("../../data/euribor.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){var l=d.items&&d.items.latest;if(!l)return;document.getElementById("ce-v").textContent=l.value.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";n.hidden=false;document.getElementById("ce-b").onclick=function(){var f=document.getElementById("calc");f.rate.value=(Math.round((l.value+1)*100)/100);f.rate.dispatchEvent(new Event("input",{bubbles:true}))}}).catch(function(){})})();</script>
 <div class="card" style="margin:18px 0">
@@ -36,6 +37,7 @@
 <div class="result" id="result" aria-live="polite"></div>
 <p class="note">Indicative result. Not financial advice.</p>
 </div>
+<details class="card" style="margin:12px 0"><summary><b>Year-by-year breakdown</b> (interest, principal and balance)</summary><div id="amort" style="overflow-x:auto;margin-top:10px"></div></details>
 <h2>How the payment is calculated</h2>
 <p>This calculator uses the most common system, constant payments (the French method): you pay the same amount each month, and at first most of it is interest, which falls over time.</p>
 <p class="formula"><b>Payment = principal × i ÷ (1 − (1 + i)<sup>−n</sup>)</b></p>
@@ -61,6 +63,6 @@
 <div class="grid"><a class="card guide" href="../guides/euribor"><h3>What is the Euribor?</h3></a><a class="card guide" href="../guides/ecb-interest-rates"><h3>The ECB and interest rates</h3></a></div>
 </main>
 <footer><div class="wrap"><div class="fl"><a href="../privacy">Privacy</a><a href="../legal-notice">Legal notice</a><a href="../about">About</a><a href="../contact">Contact</a></div>© Ondexi</div></footer>
-<script>(function(){var f=document.getElementById("calc"),out=document.getElementById("result"),L={"q": "Monthly payment", "tot": "Total you will repay", "int": "Of which, interest"},loc="en-GB";function m(n){return n.toLocaleString(loc,{style:"currency",currency:"EUR",minimumFractionDigits:2,maximumFractionDigits:2})}function run(){var P=parseFloat(f.cap.value)||0,r=(parseFloat(f.rate.value)||0)/100/12,n=Math.round((parseFloat(f.yrs.value)||0)*12),q;if(n<=0){out.innerHTML="";return}q=r===0?P/n:P*r/(1-Math.pow(1+r,-n));var tot=q*n;out.innerHTML=L.q+': <b>'+m(q)+'</b><br>'+L.tot+': <b>'+m(tot)+'</b><br><span class="note">'+L.int+': '+m(tot-P)+'</span>';}f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});run();})();</script>
+<script>(function(){var f=document.getElementById("calc"),out=document.getElementById("result"),am=document.getElementById("amort"),L={"q": "Monthly payment", "tot": "Total you will repay", "int": "Of which, interest", "y":"Year","i":"Interest paid","p":"Principal repaid","b":"Balance at year end"},loc="en-GB";function m(n){return n.toLocaleString(loc,{style:"currency",currency:"EUR",minimumFractionDigits:2,maximumFractionDigits:2})}function m0(n){return n.toLocaleString(loc,{style:"currency",currency:"EUR",minimumFractionDigits:0,maximumFractionDigits:0})}function run(){var P=parseFloat(f.cap.value)||0,r=(parseFloat(f.rate.value)||0)/100/12,n=Math.round((parseFloat(f.yrs.value)||0)*12),q;if(n<=0||n>600){out.innerHTML="";if(am)am.innerHTML="";return}q=r===0?P/n:P*r/(1-Math.pow(1+r,-n));var tot=q*n;out.innerHTML=L.q+': <b>'+m(q)+'</b><br>'+L.tot+': <b>'+m(tot)+'</b><br><span class="note">'+L.int+': '+m(tot-P)+'</span>';if(!am)return;var bal=P,h='<table class="t"><thead><tr><th>'+L.y+'</th><th>'+L.i+'</th><th>'+L.p+'</th><th>'+L.b+'</th></tr></thead><tbody>',k=0,y,mm,ii,pp,iv;for(y=1;y<=Math.ceil(n/12);y++){ii=0;pp=0;for(mm=0;mm<12&&k<n;mm++,k++){iv=bal*r;ii+=iv;pp+=q-iv;bal-=q-iv}h+='<tr><td>'+y+'</td><td>'+m0(ii)+'</td><td>'+m0(pp)+'</td><td>'+m0(Math.max(bal,0))+'</td></tr>'}am.innerHTML=h+'</tbody></table>'}f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});run()})();</script>
 </body>
 </html>
