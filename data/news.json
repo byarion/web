@@ -1,29 +1,125 @@
 {
- "updated": "2026-12-03T01:11:30.036001+00:00",
+ "updated": "2026-12-04T03:39:05.690364+00:00",
  "items": [
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "title": "Number of billionaires hits record high, banking giant says",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+   "date": "2026-12-04T01:51:56+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Why people see totally different social media comments",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-04T00:14:54+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-04T00:09:49+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-03T23:02:31+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
-   "date": "2026-12-03T00:10:18+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+   "date": "2026-12-03T22:51:27+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "image": "",
+   "date": "2026-12-03T22:50:01+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "image": "",
+   "date": "2026-12-03T21:28:10+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Una economía dinámica y resistente espera al nuevo Gobierno",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-04/una-economia-dinamica-y-resistente-espera-al-nuevo-gobierno.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/CWD5ZI432RBPNCLMGOTJJ7TYGA.JPG?auth=35c28093a136be8d1cb181fc7a7293b7bfb7aecd66367696b67c27dc7e279f6c",
+   "date": "2026-12-03T20:04:39+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "'It used to be against my morals': The young defence entrepreneurs",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-03T00:08:05+00:00"
+   "title": "China seeks to regulate relationships between humans and robots",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+   "date": "2026-12-03T18:53:03+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg",
-   "date": "2026-12-03T00:01:33+00:00"
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+   "date": "2026-12-03T17:49:22+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
+   "link": "https://elpais.com/economia/2026-12-03/adif-concluye-la-reforma-de-la-linea-madrid-sevilla-en-urda-pero-no-se-compromete-con-una-fecha-de-reapertura.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f",
+   "date": "2026-12-03T17:25:33+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Al enfermo inmobiliario le aprieta el corsé",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-03/al-enfermo-inmobiliario-le-aprieta-el-corse.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/GLMZKPTFNJHR3DE6T4TNGVVXOE.jpg?auth=a57344241a7617a674fd12256f4c31cab6f3e06c1b7c371d1ee729b5002cf25d",
+   "date": "2026-12-03T11:20:50+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cada contrato de defensa decide qué industria tendrá un país",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-03/cada-contrato-de-defensa-decide-que-industria-tendra-un-pais.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7PZ3UTVVMFJRFJW4O2KJRXAEQM.jpg?auth=6433553b206ed811ae2a2f630b10a0ee6bdb8a2fa25b97d6459a9f698b2447ea",
+   "date": "2026-12-03T11:20:26+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los consumidores pueden capear el desplome de la IA, pero no un mercado bajista",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-03/los-consumidores-pueden-capear-el-desplome-de-la-ia-pero-no-un-mercado-bajista.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/AOBJYAISB5LM7AH5WJH6CSYSDQ.jpg?auth=a886de2965cc285d2a08d1c827a8c1afebe8b0064897a1adab50be2cb2881459",
+   "date": "2026-12-03T11:20:04+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Garamendi insta a Vox a “dejar de ser populista” e insiste en que “hay sitio” para más extranjeros",
+   "link": "https://elpais.com/economia/2026-12-03/garamendi-insta-a-vox-a-dejar-de-ser-populista-e-insiste-en-que-hay-sitio-para-mas-extranjeros.html",
+   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261203/1245602_100131_video_1800.mp4",
+   "date": "2026-12-03T08:19:29+00:00"
   },
   {
    "lang": "en",
@@ -31,7 +127,23 @@
    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
-   "date": "2026-12-03T00:01:15+00:00"
+   "date": "2026-12-03T07:12:58+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "¿En qué trabajan los extranjeros regularizados? Del 18% de la hostelería al 5% de la industria",
+   "link": "https://elpais.com/economia/2026-12-03/en-que-trabajan-los-extranjeros-regularizados-del-18-de-la-hosteleria-al-5-de-la-industria.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5NTHE6YWI5CW7HCK7GGU6TVTLM.jpg?auth=d4de5333332295d4996faee21dedd7f62fd7c42d3510e6943364cb3711c5606b",
+   "date": "2026-12-03T04:45:01+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "image": "",
+   "date": "2026-12-03T02:44:30+00:00"
   },
   {
    "lang": "es",
@@ -43,67 +155,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg",
-   "date": "2026-12-02T22:37:03+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aed/live/607cc510-ee75-11f1-b90e-97940d1d4fba.png",
-   "date": "2026-12-02T22:00:36+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
-   "date": "2026-12-02T21:35:09+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "El consejo de Azkoyen respalda por unanimidad la opa de Ohmnia por 244,5 millones de euros",
-   "link": "https://www.naiz.eus/info/noticia/20261202/el-consejo-de-azkoyen-respalda-por-unanimidad-la-opa-de-ohmnia-por-244-5-millones-de-euros",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/793/news_landscape/arp_040414_521733.jpg",
-   "date": "2026-12-02T19:28:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Donostia anuncia 845 viviendas en el ámbito de Antzita, solo el 45% con alguna protección",
-   "link": "https://www.naiz.eus/info/noticia/20261202/donostia-anuncia-845-viviendas-el-45-de-ellas-protegidas-en-el-ambito-de-antzita",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/754/news_landscape/Antzita.jpg",
-   "date": "2026-12-02T17:01:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las lecciones que el santo laico del mercado deja a la generación ‘criptobro’",
-   "link": "https://elpais.com/economia/2026-12-02/las-lecciones-que-el-santo-laico-del-mercado-deja-a-la-generacion-criptobro.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/7TA7ADTXGJMZJLFG5JVDJC4W2I.jpg?auth=a15a80e66719384e042e40c92bb9f852b2927eb6368ee16cf685e337a78d439e",
-   "date": "2026-12-02T15:40:49+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Private companies added 76,000 jobs in November, close to expectations",
    "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
    "image": "",
    "date": "2026-12-02T15:25:52+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-02T14:48:03+00:00"
   },
   {
    "lang": "en",
@@ -122,54 +178,6 @@
    "date": "2026-12-02T08:28:24+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "La regularización de extranjeros atenúa la caída del empleo en noviembre y ya aporta más de medio millón de cotizantes",
-   "link": "https://elpais.com/economia/2026-12-02/la-regularizacion-de-extranjeros-atenua-la-caida-del-empleo-en-noviembre.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OBWJHVKQPRF4XGQ42CRXEAGE5Q.jpg?auth=11cc5c7bf8517672fe026c4cdc61642494a7f0702026fa5fb866554077d3bc46",
-   "date": "2026-12-02T08:00:13+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "¿Qué comunidades gastan más en vivienda? Canarias multiplica por 15 el desembolso por habitante de Aragón",
-   "link": "https://elpais.com/economia/2026-12-02/que-comunidades-gastan-mas-en-vivienda-canarias-multiplica-por-15-el-desembolso-por-habitante-de-aragon.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/SX7E7NUYLJDGVMYUPGQSEQNL6Y.jpg?auth=c0c659da9863338e2c68b870ddc2c56271ab824b967fcb91f97037265805743f",
-   "date": "2026-12-02T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La herencia de Lagarde se refleja en el perfil de su sucesor",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-02/la-herencia-de-lagarde-se-refleja-en-el-perfil-de-su-sucesor.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JBPKJBX7DNIBJH3TOC2JRBCLDM.jpg?auth=33c1631c23141cb6e4283d318d4e27436da40749f95fab527c83c852dca2dc4f",
-   "date": "2026-12-02T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: entender la IA es ya una responsabilidad de las cúpulas empresariales",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-02/las-claves-entender-la-ia-es-ya-una-responsabilidad-de-las-cupulas-empresariales.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/D354V67MLBMJVHAXCW3OAGEAPU.jpg?auth=d7849313cc34147135fadb06883377d1e9b998ad33e90e5ac04513b06759c8f1",
-   "date": "2026-12-02T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El difícil equilibrio de Inditex en la economía en forma de K",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-02/el-dificil-equilibrio-de-inditex-en-la-economia-en-forma-de-k.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/A5GGGHS66NMGVCRMUIABAMCWCA.jpg?auth=fa874e9dd22acbb24e570535e335823c5d11f7f7c1125f6cc17b9e59ceb6b60c",
-   "date": "2026-12-02T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Siete empresas de banca y petróleo copan el 60% del aumento de los beneficios",
-   "link": "https://elpais.com/economia/2026-12-02/hacienda-desvela-una-recaudacion-record-por-los-beneficios-de-grandes-bancos-y-petroleras.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/EDQV7APZGND4BPJJSI5S6YVTLM.jpg?auth=169ce483c534d654a7221b099e855342fe4fe32227092cb0cc7f83b471e08252",
-   "date": "2026-12-02T04:15:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -184,30 +192,6 @@
    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
    "image": "",
    "date": "2026-12-01T17:01:17+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "image": "",
-   "date": "2026-12-01T11:23:18+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "South Korea exports more than double in November as chip shipments surge 265%",
-   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-   "image": "",
-   "date": "2026-12-01T08:27:32+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-   "image": "",
-   "date": "2026-12-01T05:07:54+00:00"
   },
   {
    "lang": "es",
