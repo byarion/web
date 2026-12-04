@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euríbor hoy: valor actual e historial con gráfico · Ondexi</title>
+<meta name="description" content="Valor actual del Euríbor a 12 meses, historial mensual con gráfico, máximo, mínimo y evolución respecto al año pasado. Datos del Banco Central Europeo.">
+<link rel="canonical" href="https://ondexi.com/guias/euribor-hoy">
+<link rel="alternate" hreflang="en" href="https://ondexi.com/en/guides/euribor-today">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8007461198093348"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../">Ondexi<span>.</span></a>
+  <nav><a href="../">Inicio</a><a href="./">Guías</a><a class="lang" href="../en/guides/euribor-today">EN</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumb"><a href="./">← Todas las guías</a></p>
+<h1>Euríbor hoy: valor actual e historial</h1>
+<p class="lead">El Euríbor a 12 meses es la referencia de la mayoría de hipotecas variables en España. Aquí ves su último valor y cómo ha evolucionado, con datos del Banco Central Europeo.</p>
+<style>.eh-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}.eh-stats div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}.eh-stats b{display:block;font-size:1.25rem}.eh-chart{width:100%;height:auto;display:block}.eh-wrap{overflow-x:auto}.up{color:#b42318}.down{color:#067647}</style>
+<div class="eh-stats" id="eh-stats" hidden><div><span class="note">Último dato</span><b id="s-last"></b><span class="note" id="s-lastd"></span></div><div><span class="note">Hace un año</span><b id="s-ago"></b></div><div><span class="note">Máximo del periodo</span><b id="s-max"></b><span class="note" id="s-maxd"></span></div><div><span class="note">Mínimo del periodo</span><b id="s-min"></b><span class="note" id="s-mind"></span></div><div><span class="note">Media últimos 12 meses</span><b id="s-avg"></b></div></div>
+<div class="card" id="eh-chartbox" hidden><div class="note">Evolución mensual (media del mes)</div><div class="eh-wrap"><svg class="eh-chart" id="eh-svg" viewBox="0 0 640 260" role="img" aria-label="Evolución mensual (media del mes)"></svg></div></div>
+<h2 id="eh-th" hidden>Últimos 12 meses</h2>
+<div class="eh-wrap"><table id="eh-tbl" hidden><thead><tr><th>Mes</th><th>Euríbor</th><th>Cambio</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Fuente: Banco Central Europeo. Datos orientativos; el valor que aplica tu banco depende de tu contrato.</p>
+<script>(function(){var loc="es-ES";fetch("../data/euribor.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){var it=d.items||{},m=(it.monthly||[]).filter(function(x){return typeof x.value==="number"});if(!m.length)return;
+var f=function(n){return n.toLocaleString(loc,{minimumFractionDigits:2,maximumFractionDigits:2})+" %"};var $=function(i){return document.getElementById(i)};
+var last=it.latest&&typeof it.latest.value==="number"?it.latest:{value:m[m.length-1].value,date:m[m.length-1].month};
+$("s-last").textContent=f(last.value);$("s-lastd").textContent=" ("+last.date+")";
+var ago=m.length>12?m[m.length-13]:null;$("s-ago").textContent=ago?f(ago.value):"—";
+var mx=m[0],mn=m[0],sum=0,l12=m.slice(-12);m.forEach(function(x){if(x.value>mx.value)mx=x;if(x.value<mn.value)mn=x});l12.forEach(function(x){sum+=x.value});
+$("s-max").textContent=f(mx.value);$("s-maxd").textContent=" ("+mx.month+")";$("s-min").textContent=f(mn.value);$("s-mind").textContent=" ("+mn.month+")";$("s-avg").textContent=f(sum/l12.length);$("eh-stats").hidden=false;
+var W=640,H=260,pl=46,pr=12,pt=12,pb=28,lo=Math.floor((mn.value-0.2)*2)/2,hi=Math.ceil((mx.value+0.2)*2)/2,n=m.length;
+var X=function(i){return pl+(n===1?0:i*(W-pl-pr)/(n-1))},Y=function(v){return pt+(hi-v)*(H-pt-pb)/(hi-lo)};
+var s="";for(var g=lo;g<=hi+0.001;g+=0.5){s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="currentColor" stroke-opacity=".12"/><text x="'+(pl-6)+'" y="'+(Y(g)+4)+'" text-anchor="end" font-size="11" fill="currentColor" fill-opacity=".65">'+g.toLocaleString(loc,{minimumFractionDigits:1})+'</text>'}
+var pts=m.map(function(x,i){return X(i).toFixed(1)+","+Y(x.value).toFixed(1)}).join(" ");
+s+='<polyline points="'+pts+'" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>';
+m.forEach(function(x,i){if(n<=24||i===n-1)s+='<circle cx="'+X(i)+'" cy="'+Y(x.value)+'" r="3.5" fill="var(--accent)"><title>'+x.month+": "+f(x.value)+'</title></circle>'});
+[0,Math.floor((n-1)/2),n-1].forEach(function(i,k){if(k>0&&i===0)return;s+='<text x="'+X(i)+'" y="'+(H-8)+'" text-anchor="'+(i===0?"start":(i===n-1?"end":"middle"))+'" font-size="11" fill="currentColor" fill-opacity=".65">'+m[i].month+'</text>'});
+$("eh-svg").innerHTML=s;$("eh-chartbox").hidden=false;
+var tb=$("eh-tbl").querySelector("tbody"),rows=m.slice(-12).reverse(),h="";rows.forEach(function(x,k){var idx=m.length-1-k,p=idx>0?m[idx-1]:null,c="—";if(p){var df=x.value-p.value;c='<span class="'+(df>0?"up":(df<0?"down":""))+'">'+(df>0?"▲ +":(df<0?"▼ ":""))+df.toLocaleString(loc,{minimumFractionDigits:2,maximumFractionDigits:2})+' pp</span>'}h+="<tr><td>"+x.month+"</td><td>"+f(x.value)+"</td><td>"+c+"</td></tr>"});
+tb.innerHTML=h;$("eh-tbl").hidden=false;$("eh-th").hidden=false}).catch(function(){})})();</script>
+<h2>Cómo leer este valor</h2>
+<p>El Euríbor se publica cada día hábil, pero para el historial usamos la <b>media de cada mes</b>, que es más estable y fácil de comparar. Las hipotecas variables suelen tomar el valor del Euríbor en la fecha de revisión de tu contrato (normalmente cada 6 o 12 meses) y sumarle el diferencial del banco.</p>
+<h2>Qué significa que suba o baje</h2>
+<ul>
+<li><b>Si sube,</b> una hipoteca variable se encarece en su próxima revisión.</li>
+<li><b>Si baja,</b> la cuota se abarata en la revisión.</li>
+<li><b>Si tu hipoteca es fija,</b> no te afecta mientras dure el tipo fijo.</li>
+</ul>
+<p>Para ver el efecto en euros, lee <a href="euribor-e-hipoteca">cómo afecta el Euríbor a tu hipoteca</a> o prueba la <a href="../calculadoras/hipoteca">calculadora de hipoteca</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿A cuánto está el Euríbor hoy?</h3><p>El último dato disponible aparece en la parte superior de esta página, que se actualiza automáticamente con los datos publicados por el Banco Central Europeo.</p>
+<h3>¿Por qué el Euríbor del historial es una media mensual?</h3><p>Porque el valor diario cambia poco a poco y la media del mes permite comparar periodos sin ruido. Para tu hipoteca vale el valor de la fecha de revisión que marque tu contrato.</p>
+<h3>¿Qué Euríbor usa mi hipoteca?</h3><p>La gran mayoría usa el de 12 meses, que es el que mostramos aquí. Compruébalo en tu contrato.</p>
+<p>Si quieres entender el concepto desde cero, empieza por la guía <a href="euribor">Qué es el Euríbor</a>.</p>
+<p class="note">Contenido informativo y educativo. No es asesoramiento financiero.</p>
+<h2>Fuentes y referencias</h2>
+<ul><li><a href="https://www.emmi-benchmarks.eu/benchmarks/euribor/" target="_blank" rel="noopener">EMMI: sobre el Euríbor</a>: El organismo que administra y publica el Euríbor.</li><li><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html" target="_blank" rel="noopener">Banco Central Europeo: tipos de interés oficiales</a>: Los tipos de interés clave del BCE.</li></ul>
+<p class="note">Enlaces a fuentes oficiales para ampliar y contrastar la información. Los datos y las normas cambian: consulta siempre la fuente.</p>
+<h2>Sigue aprendiendo</h2>
+<div class="grid"><a class="card guide" href="euribor"><h3>Qué es el Euríbor</h3></a><a class="card guide" href="euribor-e-hipoteca"><h3>Cómo afecta el Euríbor a tu hipoteca</h3></a><a class="card guide" href="hipoteca-fija-variable-mixta"><h3>Hipoteca fija, variable o mixta</h3></a></div>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="../privacidad">Privacidad</a><a href="../aviso-legal">Aviso legal</a><a href="../contacto">Contacto</a></div>© Ondexi</div></footer>
+</body>
+</html>

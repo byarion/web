@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euribor today: current rate and history chart · Ondexi</title>
+<meta name="description" content="Current 12-month Euribor, monthly history chart, high, low and change versus last year. Data from the European Central Bank.">
+<link rel="canonical" href="https://ondexi.com/en/guides/euribor-today">
+<link rel="alternate" hreflang="es" href="https://ondexi.com/guias/euribor-hoy">
+<link rel="stylesheet" href="../../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8007461198093348"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../../en/">Ondexi<span>.</span></a>
+  <nav><a href="../../en/">Home</a><a href="./">Guides</a><a class="lang" href="../../guias/euribor-hoy">ES</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumb"><a href="./">← All guides</a></p>
+<h1>Euribor today: current rate and history</h1>
+<p class="lead">The 12-month Euribor is the reference for most variable-rate mortgages in Spain. Here you can see its latest value and how it has changed, using European Central Bank data.</p>
+<style>.eh-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}.eh-stats div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}.eh-stats b{display:block;font-size:1.25rem}.eh-chart{width:100%;height:auto;display:block}.eh-wrap{overflow-x:auto}.up{color:#b42318}.down{color:#067647}</style>
+<div class="eh-stats" id="eh-stats" hidden><div><span class="note">Latest figure</span><b id="s-last"></b><span class="note" id="s-lastd"></span></div><div><span class="note">A year ago</span><b id="s-ago"></b></div><div><span class="note">High of the period</span><b id="s-max"></b><span class="note" id="s-maxd"></span></div><div><span class="note">Low of the period</span><b id="s-min"></b><span class="note" id="s-mind"></span></div><div><span class="note">12-month average</span><b id="s-avg"></b></div></div>
+<div class="card" id="eh-chartbox" hidden><div class="note">Monthly evolution (monthly average)</div><div class="eh-wrap"><svg class="eh-chart" id="eh-svg" viewBox="0 0 640 260" role="img" aria-label="Monthly evolution (monthly average)"></svg></div></div>
+<h2 id="eh-th" hidden>Last 12 months</h2>
+<div class="eh-wrap"><table id="eh-tbl" hidden><thead><tr><th>Month</th><th>Euribor</th><th>Change</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Source: European Central Bank. Indicative data; the value your bank applies depends on your contract.</p>
+<script>(function(){var loc="en-GB";fetch("../../data/euribor.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){var it=d.items||{},m=(it.monthly||[]).filter(function(x){return typeof x.value==="number"});if(!m.length)return;
+var f=function(n){return n.toLocaleString(loc,{minimumFractionDigits:2,maximumFractionDigits:2})+" %"};var $=function(i){return document.getElementById(i)};
+var last=it.latest&&typeof it.latest.value==="number"?it.latest:{value:m[m.length-1].value,date:m[m.length-1].month};
+$("s-last").textContent=f(last.value);$("s-lastd").textContent=" ("+last.date+")";
+var ago=m.length>12?m[m.length-13]:null;$("s-ago").textContent=ago?f(ago.value):"—";
+var mx=m[0],mn=m[0],sum=0,l12=m.slice(-12);m.forEach(function(x){if(x.value>mx.value)mx=x;if(x.value<mn.value)mn=x});l12.forEach(function(x){sum+=x.value});
+$("s-max").textContent=f(mx.value);$("s-maxd").textContent=" ("+mx.month+")";$("s-min").textContent=f(mn.value);$("s-mind").textContent=" ("+mn.month+")";$("s-avg").textContent=f(sum/l12.length);$("eh-stats").hidden=false;
+var W=640,H=260,pl=46,pr=12,pt=12,pb=28,lo=Math.floor((mn.value-0.2)*2)/2,hi=Math.ceil((mx.value+0.2)*2)/2,n=m.length;
+var X=function(i){return pl+(n===1?0:i*(W-pl-pr)/(n-1))},Y=function(v){return pt+(hi-v)*(H-pt-pb)/(hi-lo)};
+var s="";for(var g=lo;g<=hi+0.001;g+=0.5){s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="currentColor" stroke-opacity=".12"/><text x="'+(pl-6)+'" y="'+(Y(g)+4)+'" text-anchor="end" font-size="11" fill="currentColor" fill-opacity=".65">'+g.toLocaleString(loc,{minimumFractionDigits:1})+'</text>'}
+var pts=m.map(function(x,i){return X(i).toFixed(1)+","+Y(x.value).toFixed(1)}).join(" ");
+s+='<polyline points="'+pts+'" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round"/>';
+m.forEach(function(x,i){if(n<=24||i===n-1)s+='<circle cx="'+X(i)+'" cy="'+Y(x.value)+'" r="3.5" fill="var(--accent)"><title>'+x.month+": "+f(x.value)+'</title></circle>'});
+[0,Math.floor((n-1)/2),n-1].forEach(function(i,k){if(k>0&&i===0)return;s+='<text x="'+X(i)+'" y="'+(H-8)+'" text-anchor="'+(i===0?"start":(i===n-1?"end":"middle"))+'" font-size="11" fill="currentColor" fill-opacity=".65">'+m[i].month+'</text>'});
+$("eh-svg").innerHTML=s;$("eh-chartbox").hidden=false;
+var tb=$("eh-tbl").querySelector("tbody"),rows=m.slice(-12).reverse(),h="";rows.forEach(function(x,k){var idx=m.length-1-k,p=idx>0?m[idx-1]:null,c="—";if(p){var df=x.value-p.value;c='<span class="'+(df>0?"up":(df<0?"down":""))+'">'+(df>0?"▲ +":(df<0?"▼ ":""))+df.toLocaleString(loc,{minimumFractionDigits:2,maximumFractionDigits:2})+' pp</span>'}h+="<tr><td>"+x.month+"</td><td>"+f(x.value)+"</td><td>"+c+"</td></tr>"});
+tb.innerHTML=h;$("eh-tbl").hidden=false;$("eh-th").hidden=false}).catch(function(){})})();</script>
+<h2>How to read this figure</h2>
+<p>The Euribor is published every business day, but for the history we use the <b>monthly average</b>, which is steadier and easier to compare. Variable-rate mortgages usually take the Euribor on the review date in your contract (normally every 6 or 12 months) and add the bank's spread.</p>
+<h2>What it means when it rises or falls</h2>
+<ul>
+<li><b>If it rises,</b> a variable-rate mortgage becomes more expensive at its next review.</li>
+<li><b>If it falls,</b> the payment gets cheaper at the review.</li>
+<li><b>If your mortgage is fixed,</b> it does not affect you while the fixed rate lasts.</li>
+</ul>
+<p>To see the effect in euros, read <a href="euribor-and-your-mortgage">how the Euribor affects your mortgage</a> or try the <a href="../calculators/mortgage">mortgage calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is the Euribor today?</h3><p>The latest available figure is shown at the top of this page, which updates automatically with the data published by the European Central Bank.</p>
+<h3>Why is the history a monthly average?</h3><p>Because the daily value moves gradually and the monthly average lets you compare periods without noise. For your mortgage, what counts is the value on the review date set in your contract.</p>
+<h3>Which Euribor does my mortgage use?</h3><p>Most use the 12-month one, which is what we show here. Check your contract.</p>
+<p>If you want to understand the concept from scratch, start with <a href="euribor">What is the Euribor?</a>.</p>
+<p class="note">Educational information only. Not financial advice.</p>
+<h2>Sources and references</h2>
+<ul><li><a href="https://www.emmi-benchmarks.eu/benchmarks/euribor/" target="_blank" rel="noopener">EMMI: about the Euribor</a>: The body that administers and publishes the Euribor.</li><li><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank: key interest rates</a>: The ECB's official key interest rates.</li></ul>
+<p class="note">Links to official sources to expand and check the information. Data and rules change, so always check the source.</p>
+<h2>Keep learning</h2>
+<div class="grid"><a class="card guide" href="euribor"><h3>What is the Euribor?</h3></a><a class="card guide" href="euribor-and-your-mortgage"><h3>How the Euribor affects your mortgage</h3></a><a class="card guide" href="fixed-variable-or-mixed-mortgage"><h3>Fixed, variable or mixed mortgage</h3></a></div>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="../privacy">Privacy</a><a href="../legal-notice">Legal notice</a><a href="../contact">Contact</a></div>© Ondexi</div></footer>
+</body>
+</html>
