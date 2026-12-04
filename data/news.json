@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-04T14:07:30.665855+00:00",
+ "updated": "2026-12-04T22:13:58.039810+00:00",
  "items": [
   {
    "lang": "en",
+   "source": "BBC Business",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+   "date": "2026-12-04T21:14:42+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-04T21:13:36+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Chancellor confirms £1.2bn miners' pension cash move",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-04T20:51:29+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Denuncian en Algorta que el «negocio de la vivienda» se ha cobrado otra vida",
+   "link": "https://www.naiz.eus/info/noticia/20261204/denuncian-en-algorta-que-el-negocio-de-la-vivienda-se-ha-cobrado-otra-vida",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/393/535/news_landscape/ALGORTA.jpg",
+   "date": "2026-12-04T20:01:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-04T19:29:18+00:00"
+  },
+  {
+   "lang": "en",
    "source": "CNBC Economy",
-   "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
    "image": "",
-   "date": "2026-12-04T14:01:23+00:00"
+   "date": "2026-12-04T15:52:20+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-04T14:59:42+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "image": "",
+   "date": "2026-12-04T13:57:27+00:00"
   },
   {
    "lang": "es",
@@ -15,6 +71,14 @@
    "title": "EH Bildu retira su enmienda al Presupuesto y el Gobierno de PNV y PSE tumba todas las demás",
    "link": "https://www.naiz.eus/info/noticia/20261204/eh-bildu-retira-su-enmienda-al-presupuesto-y-el-gobierno-de-pnv-y-pse-tumba-todas-las-demas",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/393/481/news_landscape/CONSEJERO.jpg",
+   "date": "2026-12-04T13:26:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Wall Street to launch all-night share trading",
+   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
    "date": "2026-12-04T13:26:00+00:00"
   },
   {
@@ -36,22 +100,6 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-04T12:41:08+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Designer Paul Smith pledges estate to foundation",
-   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
-   "date": "2026-12-04T12:37:44+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
@@ -67,35 +115,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Bitcoin hits two-year low over AI encryption fears",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2055/live/192f3600-efcb-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-04T10:09:32+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "14 millones de afectados por un ataque informático a una cadena de supermercados en Australia",
-   "link": "https://www.naiz.eus/info/noticia/20261204/14-millones-de-afectados-por-un-ataque-informatico-a-una-cadena-de-supermercados-en-australia",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/393/437/news_landscape/superaustralia.jpg",
-   "date": "2026-12-04T10:05:00+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
    "image": "",
    "date": "2026-12-04T09:46:44+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "El PIB y el empleo crecen en el tercer trimestre del año en la CAV, con 13.226 puestos más",
-   "link": "https://www.naiz.eus/info/noticia/20261204/el-pib-y-el-empleo-crecen-en-el-tercer-trimestre-del-ano-en-la-cav-con-13-226-puestos-mas",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/393/435/news_landscape/mercedes.jpg",
-   "date": "2026-12-04T09:31:00+00:00"
   },
   {
    "lang": "es",
@@ -124,17 +148,17 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "El curioso caso del perro de la IA que no ha ladrado",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4IP5URPJPBLNPAZJ6VQRIMOLXE.jpg?auth=4624587a97064244967a10a81065a2646f222578aa727905bf71224f7d0e2197",
+   "title": "Vox y la migración",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-04/vox-y-la-migracion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/QG6BENU24BFLNICMIWHJ4PFF5A.JPG?auth=180ccc547087eb08bbf4aed8dde202ced46dd3d3552fd21da1a9ded4b22a302e",
    "date": "2026-12-04T04:40:00+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "Vox y la migración",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/vox-y-la-migracion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/QG6BENU24BFLNICMIWHJ4PFF5A.JPG?auth=180ccc547087eb08bbf4aed8dde202ced46dd3d3552fd21da1a9ded4b22a302e",
+   "title": "El curioso caso del perro de la IA que no ha ladrado",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/4IP5URPJPBLNPAZJ6VQRIMOLXE.jpg?auth=4624587a97064244967a10a81065a2646f222578aa727905bf71224f7d0e2197",
    "date": "2026-12-04T04:40:00+00:00"
   },
   {
@@ -156,34 +180,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Number of billionaires hits record high, banking giant says",
-   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-04T01:51:56+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Why people see totally different social media comments",
    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-12-04T00:14:54+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-04T00:09:49+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-   "date": "2026-12-03T22:51:27+00:00"
   },
   {
    "lang": "en",
@@ -208,14 +208,6 @@
    "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
    "image": "",
    "date": "2026-12-02T09:18:21+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "image": "",
-   "date": "2026-12-02T08:28:24+00:00"
   },
   {
    "lang": "es",
