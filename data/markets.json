@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:13:58.886941+00:00",
+ "updated": "2026-12-05T04:53:30.770231+00:00",
  "items": [
   {
    "name": "Ibex 35",
@@ -47,7 +47,7 @@
    "name": "Nikkei 225 (Japón)",
    "name_en": "Nikkei 225 (Japan)",
    "price": 59944.73,
-   "change": -1.134701444963939
+   "change": -2.702761211640728
   },
   {
    "name": "Oro (USD)",
@@ -70,20 +70,20 @@
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 44662,
-   "change": -10.101593726758123
+   "price": 41007,
+   "change": -14.303783028898156
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1389.56,
-   "change": -8.31523221157109
+   "price": 1293.73,
+   "change": -11.172711730414555
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 56.22,
-   "change": -13.0820685572398
+   "price": 52.56,
+   "change": -15.843440644152022
   }
  ]
 }

@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-04T22:13:58.039810+00:00",
+ "updated": "2026-12-05T04:53:29.809341+00:00",
  "items": [
   {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-   "date": "2026-12-04T21:14:42+00:00"
+   "lang": "es",
+   "source": "El País",
+   "title": "Wall Street se prepara para trasnochar",
+   "link": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030",
+   "date": "2026-12-05T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "No es la economía, estúpido. Es un país de propietarios.",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/GWFKMXSOLZJM5GKNQS2WJZOFRA.jpg?auth=8d87b06e23018dfc925cdcca98c64abf902d4ac5de8aff51c67125fe2232e12d",
+   "date": "2026-12-05T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "No rompan el crecimiento económico",
+   "link": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/M2Z3KHY33BCH3CQLCRG4XZQ2UQ.jpg?auth=f7c984bee499271ac55f0432b755d2b2122043ef17b802858933f069cbd32612",
+   "date": "2026-12-05T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La ilusión del pronóstico",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-05/la-ilusion-del-pronostico.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FXUOY3Z7HBLOPHK2Y3FNVT4M64.jpg?auth=8f9d9e164f2f2122fecc2c7f6f0489b482a0a443436409e48d2b896544840445",
+   "date": "2026-12-05T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La banca y el nuevo Gobierno: del impuesto al escudo cuántico",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e",
+   "date": "2026-12-05T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+   "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+   "image": "",
+   "date": "2026-12-05T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La factura oculta de ayudar a un hijo a comprar vivienda: “No le avales nunca. Si tienes algo de dinero, dáselo”",
+   "link": "https://elpais.com/economia/negocios/2026-12-05/la-factura-oculta-de-ayudar-a-un-hijo-a-comprar-vivienda-no-le-avales-nunca-si-tienes-algo-de-dinero-daselo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/EHVKLY4IFBCXJHGZ4MUBCMQTY4.jpg?auth=8a160d551c29dd4b997e4e73736e8efb09c948f0087417f71665518cf26d7897",
+   "date": "2026-12-05T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Gobierno y la CNMC aprueban un recorte de la parte fija de la factura de la luz",
+   "link": "https://cincodias.elpais.com/companias/2026-12-05/el-gobierno-y-la-cnmc-aprueban-un-importante-recorte-de-la-parte-fija-de-la-factura-de-la-luz.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5OPNPECMO5JB7JVN3FK3GSA454.jpg?auth=dd439887e29da06a5f6a395faad2d73e6db831a84f531185bd95f858d8a175ad",
+   "date": "2026-12-05T04:15:00+00:00"
   },
   {
    "lang": "en",
@@ -15,7 +71,15 @@
    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-04T21:13:36+00:00"
+   "date": "2026-12-05T02:34:15+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+   "date": "2026-12-04T21:14:42+00:00"
   },
   {
    "lang": "en",
@@ -66,14 +130,6 @@
    "date": "2026-12-04T13:57:27+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "EH Bildu retira su enmienda al Presupuesto y el Gobierno de PNV y PSE tumba todas las demás",
-   "link": "https://www.naiz.eus/info/noticia/20261204/eh-bildu-retira-su-enmienda-al-presupuesto-y-el-gobierno-de-pnv-y-pse-tumba-todas-las-demas",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/393/481/news_landscape/CONSEJERO.jpg",
-   "date": "2026-12-04T13:26:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Wall Street to launch all-night share trading",
@@ -90,28 +146,12 @@
    "date": "2026-12-04T13:25:44+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los turistas británicos y estadounidenses alegran las cuentas de las hoteleras en el cierre de 2026",
-   "link": "https://cincodias.elpais.com/economia/2026-12-04/los-turistas-britanicos-y-estadounidenses-alegran-las-cuentas-de-las-hoteleras-en-el-cierre-de-2026.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/PKCOODNNAZETDHYIYJP72W5ITY.jpg?auth=20e0b6108ee47472019c2c3beaebec27c779f12e81eb8e870f5be35746a5dc17",
-   "date": "2026-12-04T12:41:23+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
    "date": "2026-12-04T12:17:21+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La OCDE reprocha a España la falta de ajustes para frenar el gasto y prevé que supere la senda fiscal acordada con Bruselas",
-   "link": "https://elpais.com/economia/2026-12-04/la-ocde-reprocha-a-espana-la-falta-de-ajustes-para-frenar-el-gasto-y-preve-que-supere-la-senda-fiscal-acordada-con-bruselas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/K2CZWOHSNJIN3NV7X5ARFOS32A.jpg?auth=5ca9507d44e16b37f76f60ff5f4124963877320cf504fa609ff737b424f983d1",
-   "date": "2026-12-04T10:26:03+00:00"
   },
   {
    "lang": "en",
@@ -122,60 +162,12 @@
    "date": "2026-12-04T09:46:44+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El PP busca un tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
-   "link": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/GQYQHIDJYRF3VDTQT5JYNLQA34.jpeg?auth=554472afd3b3db76535a47bc26fcd665e2077145faf58850a85be458f7264c78",
-   "date": "2026-12-04T08:06:18+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "image": "",
    "date": "2026-12-04T06:03:37+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El fiasco de Fly2Galicia: la operadora suspende vuelos y venta de billetes pero aún aspira a despegar",
-   "link": "https://elpais.com/economia/2026-12-04/el-fiasco-de-fly2galicia-la-operadora-suspende-vuelos-y-venta-de-billetes-pero-aun-aspira-a-despegar.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/CPZMEE7DJNJPHLHCKOLYKDGKLE.jpg?auth=9c7c1c8388c76e7a63883fdb77b9fc6c3ae7441af4cf9340ca85b0b7decb98a2",
-   "date": "2026-12-04T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Vox y la migración",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/vox-y-la-migracion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/QG6BENU24BFLNICMIWHJ4PFF5A.JPG?auth=180ccc547087eb08bbf4aed8dde202ced46dd3d3552fd21da1a9ded4b22a302e",
-   "date": "2026-12-04T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El curioso caso del perro de la IA que no ha ladrado",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/el-curioso-caso-del-perro-de-la-ia-que-no-ha-ladrado.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4IP5URPJPBLNPAZJ6VQRIMOLXE.jpg?auth=4624587a97064244967a10a81065a2646f222578aa727905bf71224f7d0e2197",
-   "date": "2026-12-04T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Política energética y neutralidad",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/politica-energetica-y-neutralidad.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/E3NGRLIIUSOU7MQJJPKMMTLQXE.jpg?auth=55bcd4aa91f9ebceddb9967a7c138ae7813eb38a7a8472d01c38301c8c552d41",
-   "date": "2026-12-04T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: una alarma a la que, quizá, no le sobre ni un ápice de alarmismo",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-04/las-claves-una-alarma-a-la-que-quiza-no-le-sobre-ni-un-apice-de-alarmismo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/73AW4M3F3BIAJIBOFHDDRUGKMY.jpg?auth=263235c42a22937d13eab1f51e52c3ea36be99ab3da519766744219c83826886",
-   "date": "2026-12-04T04:40:00+00:00"
   },
   {
    "lang": "en",
