@@ -1,13 +1,93 @@
 {
- "updated": "2026-12-06T04:30:26.819486+00:00",
+ "updated": "2026-12-06T14:46:48.347284+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Business secretary warns against laws to slow AI development",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-12-06T14:43:37+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-12-06T12:58:27+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
+   "date": "2026-12-06T11:04:08+00:00"
+  },
   {
    "lang": "es",
    "source": "El País",
-   "title": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
-   "link": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577",
-   "date": "2026-12-05T14:54:39+00:00"
+   "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/F7C7NFPAFBCTBAUJIEPIFQ3MXU.jpg?auth=9d266aa6a0741d6285797fa7fab377a4814d055dc0ab85b5b605f0f17c2598f6",
+   "date": "2026-12-06T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La inmigración y el ciclo expansivo",
+   "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
+   "date": "2026-12-06T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: el caso de las radiales recuerda de nuevo que la pólvora del rey la pagan otros",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-06/las-claves-el-caso-de-las-radiales-recuerda-de-nuevo-que-la-polvora-del-rey-la-pagan-otros.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ROD3IBO6LPVR7MWMCN6DFOOLDA.jpg?auth=edee931c2a9cea133c3aa146764ccfa5fae04922fe72e6623950ab41445715d7",
+   "date": "2026-12-06T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El hacinamiento se dispara en las grandes ciudades: “A nadie le gusta vivir con 13 personas”",
+   "link": "https://elpais.com/espana/catalunya/2026-12-06/el-hacinamiento-se-dispara-en-las-grandes-ciudades-a-nadie-le-gusta-vivir-con-13-personas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/G6LWADYPANAGZOG3JSBKGGI564.jpg?auth=d09f511a968e10e1d56a6ce1339d4a618f6fac999c68c970a59ebd8a76eff99c",
+   "date": "2026-12-06T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La recesión castiga otra vez a Argentina: “Hoy estamos en modo supervivencia”",
+   "link": "https://elpais.com/argentina/2026-12-06/la-recesion-castiga-otra-vez-a-argentina-hoy-estamos-en-modo-supervivencia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/75FSD4ADCZOE7IGUUQ7YOXKPSE.jpg?auth=b4b5037f2df189cb3138aafd896b29858c1b0050457bb4e055bc9cdfe106d0f8",
+   "date": "2026-12-06T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Rosalía y la economía",
+   "link": "https://elpais.com/economia/negocios/2026-12-06/rosalia-y-la-economia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/APKAP6EQLRD3TB3KOWFFFTWBNA.jpg?auth=8e042f40152566ab2510604179aa2edba79a00ec5e09fc16f7b580b32189a1da",
+   "date": "2026-12-06T04:30:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-12-06T01:04:36+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-06T00:57:49+00:00"
   },
   {
    "lang": "en",
@@ -18,44 +98,12 @@
    "date": "2026-12-05T13:00:01+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "Wall Street se prepara para trasnochar",
-   "link": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030",
-   "date": "2026-12-05T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "No es la economía, estúpido. Es un país de propietarios.",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/GWFKMXSOLZJM5GKNQS2WJZOFRA.jpg?auth=8d87b06e23018dfc925cdcca98c64abf902d4ac5de8aff51c67125fe2232e12d",
-   "date": "2026-12-05T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "No rompan el crecimiento económico",
-   "link": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/M2Z3KHY33BCH3CQLCRG4XZQ2UQ.jpg?auth=f7c984bee499271ac55f0432b755d2b2122043ef17b802858933f069cbd32612",
-   "date": "2026-12-05T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La ilusión del pronóstico",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-05/la-ilusion-del-pronostico.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FXUOY3Z7HBLOPHK2Y3FNVT4M64.jpg?auth=8f9d9e164f2f2122fecc2c7f6f0489b482a0a443436409e48d2b896544840445",
-   "date": "2026-12-05T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La banca y el nuevo Gobierno: del impuesto al escudo cuántico",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-05/la-banca-y-el-nuevo-gobierno-del-impuesto-al-escudo-cuantico.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e",
-   "date": "2026-12-05T04:40:00+00:00"
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+   "date": "2026-12-05T10:59:40+00:00"
   },
   {
    "lang": "es",
@@ -76,34 +124,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-05T02:34:15+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-   "date": "2026-12-04T21:14:42+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Chancellor confirms £1.2bn miners' pension cash move",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-04T20:51:29+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "State pension and child maintenance sites back online after cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-04T19:29:18+00:00"
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+   "date": "2026-12-05T01:32:28+00:00"
   },
   {
    "lang": "en",
@@ -112,14 +136,6 @@
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
    "image": "",
    "date": "2026-12-04T15:52:20+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
-   "date": "2026-12-04T14:59:42+00:00"
   },
   {
    "lang": "en",
@@ -147,14 +163,6 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
-   "date": "2026-12-04T12:17:21+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
@@ -168,14 +176,6 @@
    "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
    "image": "",
    "date": "2026-12-04T06:03:37+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Why people see totally different social media comments",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-04T00:14:54+00:00"
   },
   {
    "lang": "en",
