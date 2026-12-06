@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T14:46:48.347284+00:00",
+ "updated": "2026-12-06T22:07:26.796883+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "image": "",
+   "date": "2026-12-06T15:06:45+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -90,12 +98,12 @@
    "date": "2026-12-06T00:57:49+00:00"
   },
   {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "image": "",
-   "date": "2026-12-05T13:00:01+00:00"
+   "lang": "es",
+   "source": "El País",
+   "title": "500 personas quieren este piso con balcón: “He visto cosas terroríficas por el mismo precio, sin ventanas, sin aire, sin calefacción”",
+   "link": "https://elpais.com/economia/2026-12-05/500-personas-quieren-este-piso-con-balcon-he-visto-cosas-terrorificas-por-el-mismo-precio-sin-ventanas-sin-aire-sin-calefaccion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/C3OWOTR4GBAFZL4G2IJW334ZKU.jpg?auth=8b8ef513c8ea84bafba50da6e2de26481b2d8c7a99de564c4c2a600eaca61577",
+   "date": "2026-12-05T14:54:39+00:00"
   },
   {
    "lang": "en",
@@ -104,14 +112,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-12-05T10:59:40+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-   "link": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-   "image": "",
-   "date": "2026-12-05T04:30:01+00:00"
   },
   {
    "lang": "es",
