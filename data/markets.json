@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:03:20.999053+00:00",
+ "updated": "2026-12-06T04:30:27.522027+00:00",
  "items": [
   {
    "name": "Ibex 35",
@@ -70,20 +70,20 @@
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 40296,
-   "change": -9.021404591470084
+   "price": 40962,
+   "change": -0.9394482676191436
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1236.14,
-   "change": -10.640549425636532
+   "price": 1291.77,
+   "change": -0.6868148534589442
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 52.81,
-   "change": -5.480444703415714
+   "price": 54.57,
+   "change": 3.3620383698383964
   }
  ]
 }
