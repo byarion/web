@@ -1,12 +1,116 @@
 {
- "updated": "2026-12-08T05:50:09.384454+00:00",
+ "updated": "2026-12-08T17:18:39.932914+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg",
+   "date": "2026-12-08T17:10:12+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg",
+   "date": "2026-12-08T16:51:37+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "image": "",
+   "date": "2026-12-08T16:05:05+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg",
+   "date": "2026-12-08T15:47:05+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "image": "",
+   "date": "2026-12-08T14:32:57+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
+   "date": "2026-12-08T13:37:16+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Tories pledge to scrap stamp duty on shares for most companies",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
+   "date": "2026-12-08T12:40:14+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
+   "link": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35",
+   "date": "2026-12-08T12:19:20+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+   "date": "2026-12-08T11:35:44+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "India to release bulk whisky held in trade tariff row",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+   "date": "2026-12-08T11:13:22+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+   "date": "2026-12-08T10:17:17+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Lula aprieta a la banca y las grandes tecnológicas para sacar 16.000 millones de euros al año",
+   "link": "https://www.naiz.eus/info/noticia/20261208/lula-aprieta-a-la-banca-y-las-grandes-tecnologicas-para-sacar-16-000-millones-de-euros-al-ano",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/584/news_landscape/lula.jpg",
+   "date": "2026-12-08T07:57:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
+   "link": "https://www.naiz.eus/info/noticia/20261208/reducir-la-inflacion-reto-asumido-por-hernandez-de-cos-en-el-banco-central-europeo",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/583/news_landscape/cos.jpg",
+   "date": "2026-12-08T07:31:00+00:00"
+  },
   {
    "lang": "es",
    "source": "El País",
    "title": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
    "link": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/XLZKIO27IFHOPKLE3A62LC645M.jpg?auth=e665a76fd5bc2d001f214fbf12c0e274e5bd7b35c0b5f0e26dab3ed722e2ea3a",
+   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261207/1247148_203649_video_1800.mp4",
    "date": "2026-12-08T04:30:01+00:00"
   },
   {
@@ -20,74 +124,10 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "EE UU amenaza con restricciones en respuesta al blindaje de la UE de sus satélites",
-   "link": "https://cincodias.elpais.com/companias/2026-12-08/ee-uu-amenaza-con-restricciones-en-respuesta-al-blindaje-de-la-ue-de-sus-satelites.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/BAYEYJYUQBG3OJZQU5VB27JA2M.jpg?auth=bc83e20db9886eebcdc58f55e052e75270a6fdc6256e97b556c0b8b5841aed0a",
-   "date": "2026-12-08T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
    "link": "https://cincodias.elpais.com/companias/2026-12-08/los-tribunales-ponen-coto-al-negocio-de-costas-que-rodea-las-reclamaciones-masivas-contra-la-banca.html",
    "image": "https://imagenes.elpais.com/resizer/v2/ZYNTPXQR2AOS3ILN2NUXEHEEIY.jpg?auth=895f2df27a8648f52141c82d884c935d96cd54407d34d9fe63ffa5059d417716",
    "date": "2026-12-08T04:15:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Moment French billionaire is slapped in the face as he arrives at court",
-   "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-08T02:05:35+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-   "date": "2026-12-08T01:09:29+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Social media to be banned for under-16s from May",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-07T22:30:03+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
-   "date": "2026-12-07T21:16:30+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-07T14:50:45+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "New 23-hour-a-day Wall Street trading kicks off",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-   "date": "2026-12-07T11:56:44+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Warning ticket prices will rise if more budget airlines collapse",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-   "date": "2026-12-07T09:09:20+00:00"
   },
   {
    "lang": "es",
@@ -115,14 +155,6 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "India wants to be a chip powerhouse. What's standing in its way?",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
-   "date": "2026-12-07T00:28:13+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "AI is changing the labor market — even if it’s not killing jobs",
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
@@ -132,17 +164,17 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/F7C7NFPAFBCTBAUJIEPIFQ3MXU.jpg?auth=9d266aa6a0741d6285797fa7fab377a4814d055dc0ab85b5b605f0f17c2598f6",
+   "title": "La inmigración y el ciclo expansivo",
+   "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
    "date": "2026-12-06T04:40:00+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "La inmigración y el ciclo expansivo",
-   "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
+   "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/F7C7NFPAFBCTBAUJIEPIFQ3MXU.jpg?auth=9d266aa6a0741d6285797fa7fab377a4814d055dc0ab85b5b605f0f17c2598f6",
    "date": "2026-12-06T04:40:00+00:00"
   },
   {
@@ -160,22 +192,6 @@
    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
    "image": "",
    "date": "2026-12-04T13:57:27+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "image": "",
-   "date": "2026-12-04T13:25:44+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "image": "",
-   "date": "2026-12-04T09:46:44+00:00"
   },
   {
    "lang": "en",
