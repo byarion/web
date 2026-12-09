@@ -1,21 +1,61 @@
 {
- "updated": "2026-12-08T17:18:39.932914+00:00",
+ "updated": "2026-12-09T02:57:27.253562+00:00",
  "items": [
   {
    "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "image": "",
+   "date": "2026-12-09T02:19:47+00:00"
+  },
+  {
+   "lang": "en",
    "source": "BBC Business",
-   "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+   "date": "2026-12-09T01:52:49+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "image": "",
+   "date": "2026-12-09T01:48:55+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg",
+   "date": "2026-12-09T00:00:11+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "A resurgence for the soap that grows on trees",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-09T00:00:08+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae53/live/60069990-f329-11f1-be71-e7f20e05de79.jpg",
-   "date": "2026-12-08T17:10:12+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+   "date": "2026-12-08T18:58:15+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "World on borrowed time with AI safety, Microsoft warns",
    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg",
-   "date": "2026-12-08T16:51:37+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
+   "date": "2026-12-08T17:47:05+00:00"
   },
   {
    "lang": "en",
@@ -50,14 +90,6 @@
    "date": "2026-12-08T13:37:16+00:00"
   },
   {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
-   "date": "2026-12-08T12:40:14+00:00"
-  },
-  {
    "lang": "es",
    "source": "El País",
    "title": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
@@ -68,42 +100,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-   "date": "2026-12-08T11:35:44+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "India to release bulk whisky held in trade tariff row",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
-   "date": "2026-12-08T11:13:22+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
    "date": "2026-12-08T10:17:17+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Lula aprieta a la banca y las grandes tecnológicas para sacar 16.000 millones de euros al año",
-   "link": "https://www.naiz.eus/info/noticia/20261208/lula-aprieta-a-la-banca-y-las-grandes-tecnologicas-para-sacar-16-000-millones-de-euros-al-ano",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/584/news_landscape/lula.jpg",
-   "date": "2026-12-08T07:57:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
-   "link": "https://www.naiz.eus/info/noticia/20261208/reducir-la-inflacion-reto-asumido-por-hernandez-de-cos-en-el-banco-central-europeo",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/583/news_landscape/cos.jpg",
-   "date": "2026-12-08T07:31:00+00:00"
   },
   {
    "lang": "es",
@@ -192,22 +192,6 @@
    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
    "image": "",
    "date": "2026-12-04T13:57:27+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "image": "",
-   "date": "2026-12-04T06:03:37+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "image": "",
-   "date": "2026-12-03T21:28:10+00:00"
   },
   {
    "lang": "es",
