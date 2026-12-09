@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-09T02:57:27.253562+00:00",
+ "updated": "2026-12-09T15:50:12.235980+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d7/live/753fb120-d30d-11f1-ad4f-5d2bbacf0caf.jpg",
+   "date": "2026-12-09T15:05:02+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+   "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
+   "date": "2026-12-09T14:44:10+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "JCB has questions to answer over claims it sold diggers to Russia, says No 10",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
+   "date": "2026-12-09T14:31:30+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
+   "link": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/DDRC6DGKSJJDBKN6RUZYFXYELI.jpg?auth=71b00b46940a1a6dac1a011623ba50750df0a3c0042321246fdc1318fc2ccd13",
+   "date": "2026-12-09T13:59:48+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "La seguridad de la discoteca donde mataron a Kerman Villate, multada con 40.000 euros",
+   "link": "https://www.naiz.eus/info/noticia/20261209/la-seguridad-de-mitika-en-cuyo-acceso-mataron-a-kerman-villate-multada-con-40-000-euros",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/859/news_landscape/JustiziaKermanentzat.jpg",
+   "date": "2026-12-09T13:44:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-09T13:08:04+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "image": "",
+   "date": "2026-12-09T13:05:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Importante seguimiento de la huelga por parte de la plantilla de Osakidetza en Araba",
+   "link": "https://www.naiz.eus/info/noticia/20261209/importante-seguimiento-de-la-huelga-por-parte-de-la-plantilla-de-osakidetza-en-araba",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/846/news_landscape/osakidetza_araba.jpg",
+   "date": "2026-12-09T10:50:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Jon Insausti presenta Altzaberri, un proyecto para Auditz Akular con 4.922 viviendas",
+   "link": "https://www.naiz.eus/info/noticia/20261209/jon-insausti-presenta-altzaberri-su-proyecto-para-auditz-akular-con-4-922-viviendas",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/394/829/news_landscape/altzaberri.jpg",
+   "date": "2026-12-09T10:16:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Renfe, Iryo y Ouigo apuntan a reanudar los trenes Madrid-Sevilla el 17 de diciembre, pero Adif sigue sin concretar la fecha",
+   "link": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd",
+   "date": "2026-12-09T10:00:18+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Ferrari boss says controversial EV was launched in wrong colour",
+   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg",
+   "date": "2026-12-09T09:57:07+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
+   "link": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e",
+   "date": "2026-12-09T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
+   "link": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7BPVQPPIERA5NEV5WLEZJ4VJCQ.jpg?auth=471f0228403e87bba880c799e56f662de882bbc49b4b25adcd4fdb506868034d",
+   "date": "2026-12-09T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El riesgo silencioso de la financiación de las rentas bajas",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-09/el-riesgo-silencioso-de-la-financiacion-de-las-rentas-bajas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/4OI3U4VDH5CPZPWCIVQK7RL66Q.png?auth=8ea74e16a1cab337788f904c3ce319cd152729ba8f9e7578da6aa441d0f4cbda",
+   "date": "2026-12-09T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Tareas económicas de la legislatura",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-09/tareas-economicas-de-la-legislatura.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/UL2P4PUMQBABLAZN2T2IKFP2EI.jpg?auth=a404bc755bd9198881050d2f34568406d1fc2e55a39cc53ddf803aca9a0a7295",
+   "date": "2026-12-09T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "SpaceX acierta al abortar la misión Tesla",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-09/spacex-acierta-al-abortar-la-mision-tesla.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7GJKED3MTVOWHNR4JDPBEAAR4M.jpg?auth=e5e299cb2438c00f0cc7cf872fb47d0f6845fd9ee8f0e6044264c24edc710882",
+   "date": "2026-12-09T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las exportaciones, ante la crisis del automóvil",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-09/las-exportaciones-ante-la-crisis-del-automovil.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/BRCKUTKS6VLLFFN2ZCJS3N4PAY.jpg?auth=7b066ec24dd60bbc23fc1e8663088ca095c05e608f77b0a302e9ea5d0f6093ad",
+   "date": "2026-12-09T04:40:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "image": "",
+   "date": "2026-12-09T03:15:59+00:00"
+  },
   {
    "lang": "en",
    "source": "CNBC Economy",
@@ -12,25 +156,9 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
-   "date": "2026-12-09T01:52:49+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "image": "",
-   "date": "2026-12-09T01:48:55+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
    "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7e0/live/76c59ce0-f3d2-11f1-8195-9b194497d3ab.jpg",
    "date": "2026-12-09T00:00:11+00:00"
   },
   {
@@ -46,16 +174,8 @@
    "source": "BBC Business",
    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png",
    "date": "2026-12-08T18:58:15+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg",
-   "date": "2026-12-08T17:47:05+00:00"
   },
   {
    "lang": "en",
@@ -67,83 +187,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg",
-   "date": "2026-12-08T15:47:05+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
    "image": "",
    "date": "2026-12-08T14:32:57+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
-   "date": "2026-12-08T13:37:16+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Bruselas impone reglas más estrictas a los servicios en nube de Microsoft y Amazon",
-   "link": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/M4NVUPHXORJJPKSS3VYRZPJZAI.jpg?auth=1ff6d0e5561cc7716605a77286087dd51fccbeca8a2caa7fd80a0784ddcebe35",
-   "date": "2026-12-08T12:19:20+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-   "date": "2026-12-08T10:17:17+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-   "link": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261207/1247148_203649_video_1800.mp4",
-   "date": "2026-12-08T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Hacienda exige a los no residentes acreditar sus impuestos en el extranjero para poder reducirse en España el de patrimonio",
-   "link": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/VWQ3U3FFAJGWPJDLZ73ZS3J4D4.jpg?auth=01d79757e86975143ef68e6d16052b1639c809b3602e3dce0e42211e50668f17",
-   "date": "2026-12-08T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los tribunales ponen coto al “negocio de costas” que rodea las reclamaciones masivas contra la banca",
-   "link": "https://cincodias.elpais.com/companias/2026-12-08/los-tribunales-ponen-coto-al-negocio-de-costas-que-rodea-las-reclamaciones-masivas-contra-la-banca.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ZYNTPXQR2AOS3ILN2NUXEHEEIY.jpg?auth=895f2df27a8648f52141c82d884c935d96cd54407d34d9fe63ffa5059d417716",
-   "date": "2026-12-08T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Economía del genocidio en Gaza",
-   "link": "https://elpais.com/economia/2026-12-07/economia-del-genocidio-en-gaza.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5GA3ENHN65JTJGSI2FZWBP2BYM.jpg?auth=bb2392e9b4b66c1ca0792513e32f6162f0b3259c719932546006d6af51a33824",
-   "date": "2026-12-07T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La inversión en defensa del nuevo Gobierno",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/la-inversion-en-defensa-del-nuevo-gobierno.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UHGQTM6EAVFPLCIY4M77H7IEIA.jpg?auth=f8bc8430c7c1aff9af8f5a0985b8fa5faacecccfd29cc1153518a05f94d9d6a9",
-   "date": "2026-12-07T04:25:00+00:00"
   },
   {
    "lang": "en",
@@ -160,30 +208,6 @@
    "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
    "image": "",
    "date": "2026-12-06T15:06:45+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La inmigración y el ciclo expansivo",
-   "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/WGLWU5SIBVEUTF757JRR6IGJC4.jpg?auth=82bf9cc1ce09f2a133b0b478bbe0255034454e5e811b60d94b37f167c4f4ce3d",
-   "date": "2026-12-06T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/F7C7NFPAFBCTBAUJIEPIFQ3MXU.jpg?auth=9d266aa6a0741d6285797fa7fab377a4814d055dc0ab85b5b605f0f17c2598f6",
-   "date": "2026-12-06T04:40:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "image": "",
-   "date": "2026-12-04T15:52:20+00:00"
   },
   {
    "lang": "en",
