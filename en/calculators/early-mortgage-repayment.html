@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Early mortgage repayment: lower payment or shorter term?</title>
+<meta name="description" content="Work out how much interest you save by repaying part of your mortgage early, and compare lowering the payment against shortening the term, fee included.">
+<link rel="canonical" href="https://ondexi.com/en/calculators/early-mortgage-repayment">
+<link rel="alternate" hreflang="es" href="https://ondexi.com/calculadoras/amortizacion-anticipada">
+<link rel="stylesheet" href="../../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8007461198093348"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../">Ondexi<span>.</span></a>
+  <nav><a href="../">Home</a><a href="./">Calculators</a><a class="lang" href="../../calculadoras/amortizacion-anticipada">ES</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumb"><a href="./">← All calculators</a></p>
+<h1>Early mortgage repayment: lower payment or shorter term?</h1>
+<p class="lead">If you pay extra money into your mortgage, the bank asks whether you prefer to pay less each month or finish sooner. Here you can see the difference in euros for your case.</p>
+<div class="card" style="margin:18px 0">
+<form id="acalc" class="calc">
+<div><label>Outstanding balance (€)</label><input name="bal" type="number" min="0" step="1000" value="120000"></div>
+<div><label>Annual interest (%)</label><input name="rate" type="number" min="0" step="0.01" value="3"></div>
+<div><label>Years left</label><input name="yrs" type="number" min="0" step="0.5" value="20"></div>
+<div><label>Extra repayment (€)</label><input name="extra" type="number" min="0" step="500" value="10000"></div>
+<div><label>Early repayment fee (%)</label><input name="fee" type="number" min="0" step="0.05" value="0"></div>
+</form>
+<div class="result" id="ares" aria-live="polite"></div>
+<p class="note">Indicative calculation at a constant rate. Not financial advice.</p>
+</div>
+<h2>The two options</h2>
+<ul><li><b>Lower payment:</b> the term stays the same and you pay less every month. It eases your budget, but you save less interest.</li><li><b>Shorter term:</b> the payment stays the same and you finish earlier. You save considerably more interest, in exchange for paying the same amount each month.</li></ul>
+<h2>An example: €120,000 outstanding, 3% and 20 years, repaying €10,000</h2>
+<p>Without repaying, the payment is €665.52 and you still owe €39,724 in interest. Repaying €10,000 early (no fee):</p>
+<div class="tbl"><table><thead><tr><th></th><th>Lower payment</th><th>Shorter term</th></tr></thead><tbody><tr><td>Monthly payment</td><td>€610.06</td><td>€665.52</td></tr><tr><td>Remaining term</td><td>20 years</td><td>17 years and 10 months</td></tr><tr><td>Remaining interest</td><td>€36,414</td><td>€32,090</td></tr><tr><td>Interest saved</td><td>€3,310</td><td>€7,634</td></tr></tbody></table></div>
+<p>The same contribution saves about <b>€7,634</b> if you shorten the term, against <b>€3,310</b> if you lower the payment: more than double. With the second option, though, you pay €55 less every month from day one.</p>
+<h2>When each option tends to make sense</h2>
+<ul><li><b>Shorter term</b> usually fits if your budget is comfortable and you want to minimise interest.</li><li><b>Lower payment</b> fits if you need monthly breathing room, for example with rising Euribor or a change in your situation.</li></ul>
+<p>An option that saves more interest is not necessarily the best one for you: it depends on your liquidity and plans.</p>
+<h2>Before you repay</h2>
+<ul><li><b>Keep a cushion.</b> Emptying your account to repay early can be a mistake: money repaid cannot be recovered. See how much you would need in an <a href="../guides/emergency-fund">emergency fund</a>.</li><li><b>Check the fee.</b> Your contract sets a fee for early repayment and the law limits it. Enter it above to see the net saving.</li><li><b>Compare alternatives.</b> If your mortgage is at 3%, repaying is roughly a guaranteed 3% saving. Other options, such as a <a href="../guides/fixed-deposit-vs-savings-account">deposit or savings account</a>, have their own returns and taxes.</li><li><b>Ask for the amortisation schedule.</b> Ask the bank how it will recalculate the payment and from when.</li></ul>
+<h2>Limitations</h2>
+<p>The calculation keeps the same interest rate for the whole term. On a variable mortgage the rate will move with Euribor: you can see the effect in the <a href="mortgage-euribor-history">simulator with real Euribor</a>. It also leaves out insurance and discounts.</p>
+<div class="card sum"><b>In short</b><p>With the same money, shortening the term saves a lot more interest than lowering the payment, but lowering the payment gives you more room each month. Choose by your budget, not only by the saving.</p></div>
+<h2>Sources and references</h2>
+<ul><li><a href="https://clientebancario.bde.es/pcb/es/" target="_blank" rel="noopener">Bank of Spain: bank customer portal</a>: Information on mortgages and early repayment (in Spanish).</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814" target="_blank" rel="noopener">BOE: Law 5/2019 on real estate credit contracts</a>: Sets the conditions for early repayment (in Spanish).</li></ul>
+<p class="note">The formula is the constant-payment (French) method, the same as in the <a href="mortgage">mortgage calculator</a>.</p>
+<h2>Keep learning</h2>
+<div class="grid"><a class="card guide" href="mortgage"><h3>Mortgage calculator</h3></a><a class="card guide" href="mortgage-euribor-history"><h3>Simulator with real Euribor</h3></a><a class="card guide" href="../guides/fixed-variable-or-mixed-mortgage"><h3>Fixed, variable or mixed mortgage</h3></a></div>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="../privacy">Privacy</a><a href="../legal-notice">Legal notice</a><a href="../about">About</a><a href="../contact">Contact</a></div>© Ondexi</div></footer>
+
+<script>var L={e1:"Enter a valid outstanding balance, term and rate.",e2:"Enter an extra repayment above 0.",e3:"That amount pays off the whole mortgage: there is nothing to compare.",cur:"Current payment",rem:"Remaining term",ri:"Interest still to pay",a:"Lower payment",b:"Shorter term",pm:"Monthly payment",tm:"Remaining term",ir:"Remaining interest",sv:"Net interest saved",fe:"Already net of the early repayment fee of"};(function(){var LOC="en-GB",lang="en";var f=document.getElementById("acalc"),out=document.getElementById("ares");
+function fmt(n,d){return n.toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d})}
+function eur(n,d){d=d==null?2:d;return lang==="es"?fmt(n,d)+" €":"€"+fmt(n,d)}
+function pay(B,r,n){return r===0?B/n:B*r/(1-Math.pow(1+r,-n))}
+function term(m){var y=Math.floor(m/12),mo=m%12,s="";if(lang==="es"){if(y)s+=y+(y===1?" año":" años");if(mo)s+=(s?" y ":"")+mo+(mo===1?" mes":" meses")}else{if(y)s+=y+(y===1?" year":" years");if(mo)s+=(s?" and ":"")+mo+(mo===1?" month":" months")}return s||"0"}
+function run(){var B=parseFloat(f.bal.value)||0,rt=parseFloat(f.rate.value),y=parseFloat(f.yrs.value)||0,X=parseFloat(f.extra.value)||0,c=parseFloat(f.fee.value)||0;if(isNaN(rt))rt=0;var n=Math.round(y*12);
+if(B<=0||n<1||rt<0){out.innerHTML=L.e1;return}if(X<=0){out.innerHTML=L.e2;return}if(X>=B){out.innerHTML=L.e3;return}
+var r=rt/1200,M=pay(B,r,n),I=M*n-B,B2=B-X,fee=X*c/100;
+var M2=pay(B2,r,n),I2=M2*n-B2;
+var bal=B2,m=0,I3=0;while(bal>1e-9&&m<1200){var it=bal*r,p=Math.min(M,bal+it);I3+=it;bal-=p-it;m++}
+var s2=I-I2-fee,s3=I-I3-fee;
+var h="<p>"+L.cur+": <b>"+eur(M)+"</b> · "+L.rem+": <b>"+term(n)+"</b> · "+L.ri+": <b>"+eur(I,0)+"</b></p>";
+h+='<div class="tbl"><table><thead><tr><th></th><th>'+L.a+"</th><th>"+L.b+"</th></tr></thead><tbody>";
+h+="<tr><td>"+L.pm+'</td><td class="tt">'+eur(M2)+"</td><td>"+eur(M)+"</td></tr>";
+h+="<tr><td>"+L.tm+"</td><td>"+term(n)+"</td><td>"+term(m)+"</td></tr>";
+h+="<tr><td>"+L.ir+"</td><td>"+eur(I2,0)+"</td><td>"+eur(I3,0)+"</td></tr>";
+h+="<tr><td>"+L.sv+'</td><td class="tt">'+eur(s2,0)+'</td><td class="tt">'+eur(s3,0)+"</td></tr></tbody></table></div>";
+if(fee>0)h+='<p class="note">'+L.fe+" "+eur(fee)+".</p>";
+out.innerHTML=h}
+f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});run()})();</script>
+</body>
+</html>

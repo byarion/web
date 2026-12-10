@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amortización anticipada: ¿reducir cuota o plazo?</title>
+<meta name="description" content="Calcula cuánto te ahorras en intereses si amortizas parte de tu hipoteca y comparas reducir la cuota o reducir el plazo, con comisión incluida.">
+<link rel="canonical" href="https://ondexi.com/calculadoras/amortizacion-anticipada">
+<link rel="alternate" hreflang="en" href="https://ondexi.com/en/calculators/early-mortgage-repayment">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8007461198093348"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../">Ondexi<span>.</span></a>
+  <nav><a href="../">Inicio</a><a href="./">Calculadoras</a><a class="lang" href="../en/calculators/early-mortgage-repayment">EN</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumb"><a href="./">← Todas las calculadoras</a></p>
+<h1>Amortización anticipada: ¿reducir cuota o plazo?</h1>
+<p class="lead">Si adelantas dinero a tu hipoteca, el banco te pregunta si prefieres pagar menos cada mes o terminar antes. Aquí ves la diferencia en euros para tu caso.</p>
+<div class="card" style="margin:18px 0">
+<form id="acalc" class="calc">
+<div><label>Capital pendiente (€)</label><input name="bal" type="number" min="0" step="1000" value="120000"></div>
+<div><label>Interés anual (%)</label><input name="rate" type="number" min="0" step="0.01" value="3"></div>
+<div><label>Años que te quedan</label><input name="yrs" type="number" min="0" step="0.5" value="20"></div>
+<div><label>Importe a amortizar (€)</label><input name="extra" type="number" min="0" step="500" value="10000"></div>
+<div><label>Comisión de amortización (%)</label><input name="fee" type="number" min="0" step="0.05" value="0"></div>
+</form>
+<div class="result" id="ares" aria-live="polite"></div>
+<p class="note">Cálculo orientativo con interés constante. No es asesoramiento financiero.</p>
+</div>
+<h2>Las dos opciones</h2>
+<ul><li><b>Reducir cuota:</b> el plazo no cambia y cada mes pagas menos. Alivia el presupuesto, pero ahorras menos intereses.</li><li><b>Reducir plazo:</b> la cuota sigue igual y terminas antes. Ahorras bastantes más intereses, a cambio de seguir pagando lo mismo cada mes.</li></ul>
+<h2>Un ejemplo: 120.000 € pendientes, 3 % y 20 años, amortizando 10.000 €</h2>
+<p>Sin amortizar, la cuota es de 665,52 € y te quedan 39.724 € de intereses. Al adelantar 10.000 € (sin comisión):</p>
+<div class="tbl"><table><thead><tr><th></th><th>Reducir cuota</th><th>Reducir plazo</th></tr></thead><tbody><tr><td>Cuota mensual</td><td>610,06 €</td><td>665,52 €</td></tr><tr><td>Plazo restante</td><td>20 años</td><td>17 años y 10 meses</td></tr><tr><td>Intereses restantes</td><td>36.414 €</td><td>32.090 €</td></tr><tr><td>Ahorro de intereses</td><td>3.310 €</td><td>7.634 €</td></tr></tbody></table></div>
+<p>La misma aportación ahorra unos <b>7.634 €</b> si reduces el plazo, frente a <b>3.310 €</b> si reduces la cuota: más del doble. Eso sí, con la segunda opción pagas 55 € menos cada mes desde el primer momento.</p>
+<h2>Cuándo suele compensar cada opción</h2>
+<ul><li><b>Reducir plazo</b> suele encajar si tu presupuesto va holgado y quieres minimizar intereses.</li><li><b>Reducir cuota</b> encaja si necesitas margen mensual, por ejemplo ante un Euríbor al alza o un cambio de situación.</li></ul>
+<p>Que una opción ahorre más intereses no significa que sea la mejor para ti: depende de tu liquidez y de tus planes.</p>
+<h2>Antes de amortizar</h2>
+<ul><li><b>Mantén un colchón.</b> Dejar la cuenta a cero para amortizar puede ser un error: el dinero amortizado no se recupera. Mira cuánto necesitarías en un <a href="../guias/fondo-de-emergencia">fondo de emergencia</a>.</li><li><b>Mira la comisión.</b> Tu contrato fija una comisión por amortización anticipada y la ley la limita. Introdúcela arriba para ver el ahorro neto.</li><li><b>Compáralo con otras alternativas.</b> Si tu hipoteca está al 3 %, amortizar equivale a un ahorro seguro de ese 3 % aproximado. Otras opciones, como un <a href="../guias/deposito-o-cuenta-remunerada">depósito o cuenta remunerada</a>, tienen su propia rentabilidad e impuestos.</li><li><b>Pide el cuadro de amortización.</b> Pregunta al banco cómo recalculará la cuota y desde cuándo.</li></ul>
+<h2>Limitaciones</h2>
+<p>El cálculo mantiene el mismo interés durante todo el plazo. En una hipoteca variable, el interés cambiará con el Euríbor: puedes ver el efecto en el <a href="hipoteca-euribor-historico">simulador con el Euríbor real</a>. Tampoco incluye seguros ni bonificaciones.</p>
+<div class="card sum"><b>En resumen</b><p>Con el mismo dinero, reducir el plazo ahorra bastantes más intereses que reducir la cuota, pero reducir la cuota te da más aire cada mes. Elige según tu presupuesto, no solo según el ahorro.</p></div>
+<h2>Fuentes y referencias</h2>
+<ul><li><a href="https://clientebancario.bde.es/pcb/es/" target="_blank" rel="noopener">Banco de España: portal del cliente bancario</a>: Información sobre hipotecas y su amortización.</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814" target="_blank" rel="noopener">BOE: Ley 5/2019 de contratos de crédito inmobiliario</a>: Regula las condiciones de la amortización anticipada.</li></ul>
+<p class="note">La fórmula es la de la cuota constante (sistema francés), la misma de la <a href="hipoteca">calculadora de hipoteca</a>.</p>
+<h2>Sigue aprendiendo</h2>
+<div class="grid"><a class="card guide" href="hipoteca"><h3>Calculadora de hipoteca</h3></a><a class="card guide" href="hipoteca-euribor-historico"><h3>Simulador con Euríbor real</h3></a><a class="card guide" href="../guias/hipoteca-fija-variable-mixta"><h3>Hipoteca fija, variable o mixta</h3></a></div>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="../privacidad">Privacidad</a><a href="../aviso-legal">Aviso legal</a><a href="../sobre-ondexi">Sobre Ondexi</a><a href="../contacto">Contacto</a></div>© Ondexi</div></footer>
+
+<script>var L={e1:"Introduce un capital pendiente, un plazo y un interés válidos.",e2:"Introduce un importe a amortizar mayor que 0.",e3:"Con ese importe cancelas la hipoteca entera: no hay nada que comparar.",cur:"Cuota actual",rem:"Plazo restante",ri:"Intereses que te quedan",a:"Reducir cuota",b:"Reducir plazo",pm:"Cuota mensual",tm:"Plazo restante",ir:"Intereses restantes",sv:"Ahorro neto de intereses",fe:"Ya descontada la comisión de amortización de"};(function(){var LOC="es-ES",lang="es";var f=document.getElementById("acalc"),out=document.getElementById("ares");
+function fmt(n,d){return n.toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d})}
+function eur(n,d){d=d==null?2:d;return lang==="es"?fmt(n,d)+" €":"€"+fmt(n,d)}
+function pay(B,r,n){return r===0?B/n:B*r/(1-Math.pow(1+r,-n))}
+function term(m){var y=Math.floor(m/12),mo=m%12,s="";if(lang==="es"){if(y)s+=y+(y===1?" año":" años");if(mo)s+=(s?" y ":"")+mo+(mo===1?" mes":" meses")}else{if(y)s+=y+(y===1?" year":" years");if(mo)s+=(s?" and ":"")+mo+(mo===1?" month":" months")}return s||"0"}
+function run(){var B=parseFloat(f.bal.value)||0,rt=parseFloat(f.rate.value),y=parseFloat(f.yrs.value)||0,X=parseFloat(f.extra.value)||0,c=parseFloat(f.fee.value)||0;if(isNaN(rt))rt=0;var n=Math.round(y*12);
+if(B<=0||n<1||rt<0){out.innerHTML=L.e1;return}if(X<=0){out.innerHTML=L.e2;return}if(X>=B){out.innerHTML=L.e3;return}
+var r=rt/1200,M=pay(B,r,n),I=M*n-B,B2=B-X,fee=X*c/100;
+var M2=pay(B2,r,n),I2=M2*n-B2;
+var bal=B2,m=0,I3=0;while(bal>1e-9&&m<1200){var it=bal*r,p=Math.min(M,bal+it);I3+=it;bal-=p-it;m++}
+var s2=I-I2-fee,s3=I-I3-fee;
+var h="<p>"+L.cur+": <b>"+eur(M)+"</b> · "+L.rem+": <b>"+term(n)+"</b> · "+L.ri+": <b>"+eur(I,0)+"</b></p>";
+h+='<div class="tbl"><table><thead><tr><th></th><th>'+L.a+"</th><th>"+L.b+"</th></tr></thead><tbody>";
+h+="<tr><td>"+L.pm+'</td><td class="tt">'+eur(M2)+"</td><td>"+eur(M)+"</td></tr>";
+h+="<tr><td>"+L.tm+"</td><td>"+term(n)+"</td><td>"+term(m)+"</td></tr>";
+h+="<tr><td>"+L.ir+"</td><td>"+eur(I2,0)+"</td><td>"+eur(I3,0)+"</td></tr>";
+h+="<tr><td>"+L.sv+'</td><td class="tt">'+eur(s2,0)+'</td><td class="tt">'+eur(s3,0)+"</td></tr></tbody></table></div>";
+if(fee>0)h+='<p class="note">'+L.fe+" "+eur(fee)+".</p>";
+out.innerHTML=h}
+f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});run()})();</script>
+</body>
+</html>
