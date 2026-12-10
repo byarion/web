@@ -30,6 +30,7 @@
 <div style="font-size:1.8rem;font-weight:800;line-height:1.2"><span id="eul-v"></span> <span class="note" style="font-weight:400" id="eul-d"></span></div>
 <p class="note" style="margin:6px 0 0">Con un diferencial del 1 %, una hipoteca variable estaría hoy en torno al <b id="eul-t"></b>. <a href="euribor">Qué es el Euríbor →</a></p></div>
 <script>(function(){var b=document.getElementById("eu-live");if(!b)return;fetch("../data/euribor.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){var l=d.items&&d.items.latest;if(!l)return;var f=function(n){return n.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" %"};document.getElementById("eul-v").textContent=f(l.value);document.getElementById("eul-d").textContent="(media de "+l.date+")";document.getElementById("eul-t").textContent=f(l.value+1);b.hidden=false;window.__euribor=l.value;document.dispatchEvent(new Event("euribor-ready"))}).catch(function(){})})();</script>
+<p>¿Quieres verlo con datos reales? Prueba el <a href="../calculadoras/hipoteca-euribor-historico">simulador de hipoteca variable con el Euríbor real desde 2021</a>.</p>
 <h2>La relación en una línea</h2>
 <p>En una hipoteca variable, el interés es <b>Euríbor + diferencial</b>. El diferencial lo fija el banco y no cambia; el Euríbor se actualiza en cada revisión. Si el Euríbor sube, sube tu interés y, con él, tu cuota. Si baja, baja.</p>
 <h2>Cuándo se revisa la cuota</h2>

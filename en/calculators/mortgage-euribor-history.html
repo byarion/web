@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variable mortgage simulator with real Euribor since 2021</title>
+<meta name="description" content="Simulate how your variable-rate mortgage payment would have changed with the real monthly Euribor since 2021: first payment, peak payment, current payment and interest.">
+<link rel="canonical" href="https://ondexi.com/en/calculators/mortgage-euribor-history">
+<link rel="alternate" hreflang="es" href="https://ondexi.com/calculadoras/hipoteca-euribor-historico">
+<link rel="stylesheet" href="../../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8007461198093348"
+     crossorigin="anonymous"></script>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0b1f3a">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="../">Ondexi<span>.</span></a>
+  <nav><a href="../">Home</a><a href="./">Calculators</a><a class="lang" href="../../calculadoras/hipoteca-euribor-historico">ES</a></nav>
+</div></header>
+<main class="wrap page">
+<p class="crumb"><a href="./">← All calculators</a></p>
+<h1>Variable mortgage simulator with real Euribor since 2021</h1>
+<p class="lead">Pick when you took out (or would have taken out) a variable-rate mortgage and see how your payment changed at each annual review with the real Euribor of each month, from January 2021 to November 2026.</p>
+<div class="card" style="margin:18px 0">
+<form id="hcalc" class="calc">
+<div><label>Amount (€)</label><input name="cap" type="number" min="1000" step="1000" value="150000"></div>
+<div><label>Term (years)</label><input name="yrs" type="number" min="1" max="40" value="25"></div>
+<div><label>Spread (%)</label><input name="diff" type="number" step="0.01" value="1"></div>
+<div><label>Month of signing</label><select name="start"></select></div>
+</form>
+<div class="result" id="hres" aria-live="polite"></div>
+<p class="note">Indicative calculation with historical data. Not financial advice.</p>
+</div>
+<h2>How it works</h2>
+<p>The simulator assumes a constant-payment mortgage (French method) reviewed <b>once a year</b>, in the month of signing. At each review it takes the 12-month Euribor of that month, adds your spread and recalculates the payment from the outstanding balance and the years left. If the resulting rate would be negative, it uses 0%.</p>
+<h2>A real case: €150,000 over 25 years, signed in January 2021</h2>
+<p>With a 1% spread, this is what would have happened to the payment:</p>
+<div class="tbl"><table><thead><tr><th>Review</th><th>Euribor</th><th>Rate</th><th>Monthly payment</th><th>vs. first payment</th></tr></thead><tbody><tr><td>January 2021</td><td>-0.504%</td><td>0.496%</td><td class="tt">€531.74</td><td>0.0%</td></tr><tr><td>January 2022</td><td>-0.477%</td><td>0.523%</td><td class="tt">€533.44</td><td>+0.3%</td></tr><tr><td>January 2023</td><td>3.337%</td><td>4.337%</td><td class="tt">€794.95</td><td>+49.5%</td></tr><tr><td>January 2024</td><td>3.605%</td><td>4.605%</td><td class="tt">€814.88</td><td>+53.2%</td></tr><tr><td>January 2025</td><td>2.525%</td><td>3.525%</td><td class="tt">€739.10</td><td>+39.0%</td></tr><tr><td>January 2026</td><td>2.245%</td><td>3.245%</td><td class="tt">€720.91</td><td>+35.6%</td></tr></tbody></table></div>
+<ul><li>The first payment was <b>€531.74</b>, at a rate of 0.496%.</li><li>At the January 2023 review the payment jumped from €533.44 to <b>€794.95</b>: <b>49.0%</b> more in a single year, because Euribor went from negative to above 3%.</li><li>The peak came in January 2024, at <b>€814.88</b>.</li><li>In January 2026 the payment was €720.91: down from the peak, but still <b>35.6%</b> above the first one.</li><li>Through November 2026 that borrower would have paid €21,853 in interest, with €122,953 of principal still owed.</li></ul>
+<h2>What if you had signed two years later?</h2>
+<p>The same loan signed in January 2023, after Euribor had already risen, would have started at €819.93, well above the first payment of someone who signed in 2021. This is the least visible part of a variable mortgage: when you sign matters as much as the spread.</p>
+<div class="tbl"><table><thead><tr><th>Review</th><th>Euribor</th><th>Rate</th><th>Monthly payment</th><th>vs. first payment</th></tr></thead><tbody><tr><td>January 2023</td><td>3.337%</td><td>4.337%</td><td class="tt">€819.93</td><td>0.0%</td></tr><tr><td>January 2024</td><td>3.605%</td><td>4.605%</td><td class="tt">€841.98</td><td>+2.7%</td></tr><tr><td>January 2025</td><td>2.525%</td><td>3.525%</td><td class="tt">€757.87</td><td>-7.6%</td></tr><tr><td>January 2026</td><td>2.245%</td><td>3.245%</td><td class="tt">€737.64</td><td>-10.0%</td></tr></tbody></table></div>
+<h2>Worth remembering</h2>
+<ul><li><b>Euribor gives no warning.</b> It went from −0.5% to above 4% in under two years. A payment that fits your budget today may not fit with a different Euribor.</li><li><b>You have options.</b> With a variable mortgage you can review your budget, repay part of the principal or look at switching to a fixed or mixed rate. Compare calmly and with numbers: the guide on <a href="../guides/fixed-variable-or-mixed-mortgage">fixed, variable or mixed mortgages</a> can help.</li><li><b>Your contract rules.</b> Many contracts use the Euribor of one or two months before the review, review every six months, or have their own conditions. This simulator is a simplification.</li></ul>
+<h2>Limitations</h2>
+<p>It does not include fees, tied insurance or discounts, and it is neither an offer nor a forecast: it only replays what would have happened with past data. To understand the index better, start with <a href="../guides/euribor">what Euribor is</a> and <a href="../guides/euribor-and-your-mortgage">how it affects your mortgage</a>.</p>
+<div class="card sum"><b>In short</b><p>On a €150,000, 25-year variable mortgage, the payment of someone who signed in January 2021 went from €532 to €815 in three years. Testing your own case with real data shows the risk better than a formula.</p></div>
+<h2>Sources and references</h2>
+<ul><li><a href="https://www.emmi-benchmarks.eu/benchmarks/euribor/" target="_blank" rel="noopener">EMMI: Euribor</a>: The body that administers the index.</li><li><a href="https://www.bde.es/wbe/es/estadisticas/" target="_blank" rel="noopener">Bank of Spain: statistics</a>: Euribor series and mortgage interest rates.</li><li><a href="https://data.ecb.europa.eu/" target="_blank" rel="noopener">European Central Bank: data portal</a>: Euro-area interest rate context.</li></ul>
+<p class="note">Monthly averages of the 12-month Euribor were cross-checked against two public compilations of the official series (they agree to within thousandths). Data up to November 2026.</p>
+<h2>Keep learning</h2>
+<div class="grid"><a class="card guide" href="../guides/euribor"><h3>What is Euribor</h3></a><a class="card guide" href="../guides/euribor-and-your-mortgage"><h3>How Euribor affects your mortgage</h3></a><a class="card guide" href="mortgage"><h3>Mortgage calculator</h3></a></div>
+</main>
+<footer><div class="wrap"><div class="fl"><a href="../privacy">Privacy</a><a href="../legal-notice">Legal notice</a><a href="../about">About</a><a href="../contact">Contact</a></div>© Ondexi</div></footer>
+
+<script>var L={err:"Enter an amount above 0 and a term of 1 to 40 years.",first:"First payment",peak:"Highest payment",now:"Current payment",vs:"above the first",int:"Interest paid up to",h1:"Review",h2:"Euribor",h3:"Rate",h4:"Monthly payment",h5:"vs. first"};(function(){var D=[["2021-01",-0.504],["2021-02",-0.501],["2021-03",-0.487],["2021-04",-0.483],["2021-05",-0.481],["2021-06",-0.484],["2021-07",-0.491],["2021-08",-0.498],["2021-09",-0.492],["2021-10",-0.477],["2021-11",-0.487],["2021-12",-0.502],["2022-01",-0.477],["2022-02",-0.335],["2022-03",-0.237],["2022-04",0.013],["2022-05",0.287],["2022-06",0.852],["2022-07",0.992],["2022-08",1.249],["2022-09",2.233],["2022-10",2.629],["2022-11",2.828],["2022-12",3.018],["2023-01",3.337],["2023-02",3.534],["2023-03",3.647],["2023-04",3.757],["2023-05",3.862],["2023-06",4.007],["2023-07",4.149],["2023-08",4.073],["2023-09",4.149],["2023-10",4.16],["2023-11",4.022],["2023-12",3.679],["2024-01",3.605],["2024-02",3.671],["2024-03",3.718],["2024-04",3.703],["2024-05",3.68],["2024-06",3.65],["2024-07",3.526],["2024-08",3.166],["2024-09",2.936],["2024-10",2.691],["2024-11",2.506],["2024-12",2.436],["2025-01",2.525],["2025-02",2.407],["2025-03",2.398],["2025-04",2.143],["2025-05",2.081],["2025-06",2.081],["2025-07",2.079],["2025-08",2.114],["2025-09",2.171],["2025-10",2.187],["2025-11",2.217],["2025-12",2.267],["2026-01",2.245],["2026-02",2.221],["2026-03",2.565],["2026-04",2.747],["2026-05",2.804],["2026-06",2.798],["2026-07",2.855],["2026-08",2.954],["2026-09",3.247],["2026-10",3.239],["2026-11",3.314]],IDX={},LOC="en-GB",MN=["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],lang="en";D.forEach(function(r){IDX[r[0]]=r[1]});var LAST=D[D.length-1][0];
+function ym(m){var p=m.split("-");return +p[0]*12+ +p[1]-1}function addm(m,k){var t=ym(m)+k;return Math.floor(t/12)+"-"+("0"+(t%12+1)).slice(-2)}
+function fmt(n,d){return n.toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d})}
+function eur(n){return lang==="es"?fmt(n,2)+" €":"€"+fmt(n,2)}function pc(n,d){return fmt(n,d)+(lang==="es"?" %":"%")}
+function lab(m){var p=m.split("-");return MN[+p[1]-1]+" "+p[0]}
+function sim(P,yrs,diff,start){var n=yrs*12,bal=P,interest=0,rows=[],k=0;while(true){var m=addm(start,12*k);if(ym(m)>ym(LAST))break;var r=Math.max(0,IDX[m]+diff)/1200,rem=n-12*k;if(rem<=0)break;var pay=r===0?bal/rem:bal*r/(1-Math.pow(1+r,-rem));var months=Math.min(12,rem),el=Math.min(months,ym(LAST)-ym(m)+1);for(var i=0;i<el;i++){var it=bal*r;interest+=it;bal-=pay-it}rows.push([m,IDX[m],IDX[m]+diff,pay]);k++;if(el<months)break}return{rows:rows,interest:interest,bal:bal}}
+var f=document.getElementById("hcalc"),out=document.getElementById("hres"),sel=f.start;D.forEach(function(r){var o=document.createElement("option");o.value=r[0];o.textContent=lab(r[0]);if(r[0]==="2021-01")o.selected=true;sel.appendChild(o)});
+function run(){var P=parseFloat(f.cap.value)||0,y=parseInt(f.yrs.value)||0,d=parseFloat(f.diff.value);if(isNaN(d))d=0;if(P<=0||y<1||y>40){out.innerHTML=L.err;return}var s=sim(P,y,d,f.start.value),b=s.rows[0][3],pk=0;s.rows.forEach(function(r){if(r[3]>pk)pk=r[3]});var cur=s.rows[s.rows.length-1][3],h="<p>"+L.first+": <b>"+eur(b)+"</b><br>"+L.peak+": <b>"+eur(pk)+"</b><br>"+L.now+": <b>"+eur(cur)+"</b> ("+(cur>=b?"+":"")+fmt((cur/b-1)*100,1)+(lang==="es"?" %":"%")+" "+L.vs+")<br>"+L.int+" "+lab(LAST)+": <b>"+eur(s.interest)+"</b></p>";h+='<div class="tbl"><table><thead><tr><th>'+L.h1+"</th><th>"+L.h2+"</th><th>"+L.h3+"</th><th>"+L.h4+"</th><th>"+L.h5+"</th></tr></thead><tbody>";s.rows.forEach(function(r){var c=(r[3]/b-1)*100;h+="<tr><td>"+lab(r[0])+"</td><td>"+pc(r[1],3)+"</td><td>"+pc(Math.max(0,r[2]),3)+'</td><td class="tt">'+eur(r[3])+"</td><td>"+(c>0?"+":"")+fmt(c,1)+(lang==="es"?" %":"%")+"</td></tr>"});out.innerHTML=h+"</tbody></table></div>"}
+f.addEventListener("input",run);f.addEventListener("change",run);f.addEventListener("submit",function(e){e.preventDefault();run()});run()})();</script>
+</body>
+</html>
