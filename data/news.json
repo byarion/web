@@ -1,13 +1,133 @@
 {
- "updated": "2026-12-11T02:06:26.327890+00:00",
+ "updated": "2026-12-11T18:46:33.122475+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El euro digital sortea otra piedra del camino",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-11/el-euro-digital-sortea-otra-piedra-del-camino.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/YIFGFENJ5JK3FIXRI6PKYG5O2I.jpg?auth=1164ef3b809ab98cc87f9aa7a6df568a8bc73017c35903313970dbc158ad0da3",
+   "date": "2026-12-11T17:38:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
+   "link": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/C4BRK4XOX5FD3CKADRSRVLUG5E.JPG?auth=2326eb6864737d0f515be3ef0d0263142dec802fad761bf3a3c15c72bf575c05",
+   "date": "2026-12-11T15:58:05+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "La Fiscalía rebaja de 22 a 17 años de prisión su petición por el crimen de Barakaldo",
+   "link": "https://www.naiz.eus/info/noticia/20261211/la-fiscalia-rebaja-de-22-a-17-anos-de-prision-su-peticion-por-el-crimen-de-barakaldo",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/395/656/news_landscape/EuropaPress_8018019_persona_sentada_banquillo_juicio_jurado_contra_hombre_acusado_matar_otro.jpg",
+   "date": "2026-12-11T15:31:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "image": "",
+   "date": "2026-12-11T14:01:23+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+   "date": "2026-12-11T13:53:36+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-11T13:47:05+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
+   "date": "2026-12-11T13:44:53+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
+   "link": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I4KT64GSCZI4FGAAF6YJ6XKLCY.jpg?auth=26bba7bfa3850495e117885b20adfbd909221a2c900d240cf5a496eb73ab1e32",
+   "date": "2026-12-11T12:49:07+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-   "date": "2026-12-11T01:17:07+00:00"
+   "date": "2026-12-11T11:15:53+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "UK economy stalls in October but overall growth robust",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-11T10:07:51+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
+   "link": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71",
+   "date": "2026-12-11T09:22:34+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
+   "link": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FA5A76GRRBCYHLAUV5UPTII63I.jpg?auth=119458be02aa584472d50d6a8c20fb02b6ca7bffa763a16a2f6449827fca103e",
+   "date": "2026-12-11T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: las aguas del sector aéreo se tranquilizan y Ryanair apuesta por el optimismo",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-11/las-claves-las-aguas-del-sector-aereo-se-tranquilizan-y-ryanair-apuesta-por-el-optimismo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/UF6YGJO2IRMUZBFIGGLKLMK3WY.jpg?auth=afb3b3c684426292e77af9495394017fd7862050940fff563d97a1b689de095a",
+   "date": "2026-12-11T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La compra de Melrose abre una vía rápida a cielos más despejados",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-11/la-compra-de-melrose-abre-una-via-rapida-a-cielos-mas-despejados.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MJWYCWUTHVLQNLF4LIR6FQBWXU.jpg?auth=b069d557e9a549097e7086d7c49f37c64b130e4f0a9fb3cbd94a653423dff0e7",
+   "date": "2026-12-11T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Warsh apuesta por más ruido y menos señales",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-11/warsh-apuesta-por-mas-ruido-y-menos-senales.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2RSDEK3I6JKXFE3C4WHRUFVQOA.jpg?auth=e3acf5f1e82fec0e0e411c3486e9c3120ff1e375bcf4b7eff0159e3a0a48204c",
+   "date": "2026-12-11T04:40:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
+   "date": "2026-12-11T01:34:21+00:00"
   },
   {
    "lang": "en",
@@ -20,18 +140,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Should you always go to work socials?",
+   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
    "date": "2026-12-11T00:01:36+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
-   "date": "2026-12-11T00:00:21+00:00"
   },
   {
    "lang": "en",
@@ -42,28 +154,12 @@
    "date": "2026-12-10T22:57:36+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
-   "link": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5WFKNUHRHRCVFLOHMRPJTAFQFY.jpeg?auth=0a8087b73b9307f2094b77719eae1d3bc64fa3b5c543bc7651177285d0df1153",
-   "date": "2026-12-10T22:23:02+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
    "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
    "image": "",
    "date": "2026-12-10T19:51:51+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "El precio de resistir",
-   "link": "https://www.naiz.eus/info/noticia/20261210/el-precio-de-resistir",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/392/069/news_landscape/zinema_estrenaldiak_1211_2.jpg",
-   "date": "2026-12-10T17:00:00+00:00"
   },
   {
    "lang": "en",
@@ -75,99 +171,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
-   "date": "2026-12-10T14:17:21+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
-   "date": "2026-12-10T13:26:22+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
    "image": "",
    "date": "2026-12-10T12:52:50+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg",
-   "date": "2026-12-10T12:48:14+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-10T10:10:25+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La eurozona despeja los obstáculos legales para tener su euro digital esta década",
-   "link": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/LFCDB45APBMRHPUD3XYBO4E7PI.jpg?auth=f4fa89f12b02296416949036819a05ff77ca331361a19718c20b1db69f2e35cc",
-   "date": "2026-12-10T07:17:47+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
-   "link": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f",
-   "date": "2026-12-10T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
-   "link": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/TYTEBHKTCVERPAV7ZDLVM22UVE.jpg?auth=bebeaadc71862c54302af0816c4fd91bf73ec7b8b52a7b70dedcfb0368479336",
-   "date": "2026-12-10T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "¿Cómo ‘no’ activar a un desempleado?",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/YLJ4LKOZSFPFBL52CHCQ4YYWQI.jpg?auth=14da27d5520375d5a6da00811f916af26801aa49d53771b0fd79f94c3e2dab32",
-   "date": "2026-12-10T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Cuando la tecnología amenaza al dinero y la estabilidad financiera",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-10/cuando-la-tecnologia-amenaza-al-dinero-y-la-estabilidad-financiera.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KZXBVB6MD5OHZHGZOYRJZKOKDE.jpg?auth=86f34bd5b04f3cf74f53073ac07b3ba4b9199c8bbeacc84241cd052d78d3c8d0",
-   "date": "2026-12-10T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La presión sobre la Fed, un camino a ninguna parte",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-10/la-presion-sobre-la-fed-un-camino-a-ninguna-parte.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KZWQY7E6N5MALP4IUTDEAI36E4.jpg?auth=693a53a6b5339a8a2398a2d8c283b54e442f0bc18f652b1f601fdcd87cddc385",
-   "date": "2026-12-10T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: un oscuro noviembre contribuye a subir aún más el precio de la luz",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-10/las-claves-un-oscuro-noviembre-contribuye-a-subir-aun-mas-el-precio-de-la-luz.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/APKUDQAKZVHPFMWPYZZCUUQC5I.jpg?auth=106cd6ac4afa6f0d30b6af0ea7675048a51ed075808eb4e8f861c5bddbd49e56",
-   "date": "2026-12-10T04:40:00+00:00"
   },
   {
    "lang": "en",
@@ -192,14 +200,6 @@
    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
    "image": "",
    "date": "2026-12-09T19:17:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "image": "",
-   "date": "2026-12-09T17:41:15+00:00"
   },
   {
    "lang": "es",
