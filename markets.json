@@ -1,0 +1,89 @@
+{
+ "updated": "2026-12-12T03:00:42.827846+00:00",
+ "items": [
+  {
+   "name": "Ibex 35",
+   "name_en": "Ibex 35",
+   "price": 19042.4,
+   "change": -1.040910199099448
+  },
+  {
+   "name": "Euro Stoxx 50",
+   "name_en": "Euro Stoxx 50",
+   "price": 6075.43,
+   "change": -0.7438369345341419
+  },
+  {
+   "name": "DAX (Alemania)",
+   "name_en": "DAX (Germany)",
+   "price": 25315.6,
+   "change": -1.130444082001039
+  },
+  {
+   "name": "FTSE 100 (Reino Unido)",
+   "name_en": "FTSE 100 (UK)",
+   "price": 10790.92,
+   "change": -0.7941291151161902
+  },
+  {
+   "name": "S&P 500",
+   "name_en": "S&P 500",
+   "price": 7066.17,
+   "change": 0.27815201254211847
+  },
+  {
+   "name": "Nasdaq",
+   "name_en": "Nasdaq",
+   "price": 23587.96,
+   "change": 1.0868966422374713
+  },
+  {
+   "name": "Dow Jones",
+   "name_en": "Dow Jones",
+   "price": 48993.88,
+   "change": -0.3147798222529804
+  },
+  {
+   "name": "Nikkei 225 (Japón)",
+   "name_en": "Nikkei 225 (Japan)",
+   "price": 57564.61,
+   "change": -3.7607041720582677
+  },
+  {
+   "name": "Oro (USD)",
+   "name_en": "Gold (USD)",
+   "price": 3753.4,
+   "change": 0.202892601655359
+  },
+  {
+   "name": "Petróleo Brent (USD)",
+   "name_en": "Brent crude (USD)",
+   "price": 82.74,
+   "change": -8.250166644486887
+  },
+  {
+   "name": "EUR/USD",
+   "name_en": "EUR/USD",
+   "price": 1.0791,
+   "change": -0.9278300416704929
+  },
+  {
+   "name": "Bitcoin (EUR)",
+   "name_en": "Bitcoin (EUR)",
+   "price": 43960,
+   "change": 1.3286304562082305
+  },
+  {
+   "name": "Ethereum (EUR)",
+   "name_en": "Ethereum (EUR)",
+   "price": 1348.92,
+   "change": 0.37749123215906677
+  },
+  {
+   "name": "Solana (EUR)",
+   "name_en": "Solana (EUR)",
+   "price": 53.35,
+   "change": -0.750661674848223
+  }
+ ]
+}
