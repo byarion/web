@@ -1,29 +1,85 @@
 {
- "updated": "2026-12-11T18:46:33.122475+00:00",
+ "updated": "2026-12-12T10:48:18.964622+00:00",
  "items": [
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El euro digital sortea otra piedra del camino",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-11/el-euro-digital-sortea-otra-piedra-del-camino.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/YIFGFENJ5JK3FIXRI6PKYG5O2I.jpg?auth=1164ef3b809ab98cc87f9aa7a6df568a8bc73017c35903313970dbc158ad0da3",
-   "date": "2026-12-11T17:38:00+00:00"
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "date": "2026-12-12T07:37:42+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "Cuatro de cada diez empresas creen que la regularización de extranjeros ha sido positiva",
-   "link": "https://elpais.com/economia/2026-12-11/cuatro-de-cada-diez-empresas-creen-que-la-regularizacion-de-extranjeros-ha-sido-positiva.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/C4BRK4XOX5FD3CKADRSRVLUG5E.JPG?auth=2326eb6864737d0f515be3ef0d0263142dec802fad761bf3a3c15c72bf575c05",
-   "date": "2026-12-11T15:58:05+00:00"
+   "title": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
+   "link": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/PCTS3VXUWRONTF6PDWM7N7HVDU.jpg?auth=307816f02b6157b9ca4a621ce43ba805043452f548bd53b5bd29e2aa2ec9ab13",
+   "date": "2026-12-12T04:45:00+00:00"
   },
   {
    "lang": "es",
-   "source": "Naiz",
-   "title": "La Fiscalía rebaja de 22 a 17 años de prisión su petición por el crimen de Barakaldo",
-   "link": "https://www.naiz.eus/info/noticia/20261211/la-fiscalia-rebaja-de-22-a-17-anos-de-prision-su-peticion-por-el-crimen-de-barakaldo",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/395/656/news_landscape/EuropaPress_8018019_persona_sentada_banquillo_juicio_jurado_contra_hombre_acusado_matar_otro.jpg",
-   "date": "2026-12-11T15:31:00+00:00"
+   "source": "El País",
+   "title": "Los próximos pasos del BCE",
+   "link": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Y7KVNLCXHVHHPJSEIBVALO63UI.jpg?auth=c6e99c5d5bdb2842ee641d4fe2f777399533d99953ce0d4e9c78a7260b7eaae9",
+   "date": "2026-12-12T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
+   "link": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5QXRMXBVLRFNPGPGLYIM3U2V4M.jpg?auth=a757bd45b458b0a318340cec30d96d7dd2a83d11c5f8e7f020be0199f8b63e5d",
+   "date": "2026-12-12T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Netflix, Amazon y YouTube pelean por ganar la nueva ola del entretenimiento con más ‘influencers’ y deportes",
+   "link": "https://cincodias.elpais.com/companias/2026-12-12/netflix-amazon-y-youtube-pelean-por-ganar-la-nueva-ola-del-entretenimiento-con-mas-influencers-y-deportes.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JVF3G3LCPNJQJDE7VIZOCVVSIY.jpg?auth=0017842fb32b43e273de61c5e251a6e6814a863fe6deb85532912fa1c1a3a8ef",
+   "date": "2026-12-12T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La última ventaja comparativa de Europa, en el punto de mira de China",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-12/la-ultima-ventaja-comparativa-de-europa-en-el-punto-de-mira-de-china.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ONYVOHW47BJ3VKL34YX4BBWAVE.jpg?auth=e156dac78216512e489130d3d5df7172455217c4ffacc8ba6690660fcaf9801f",
+   "date": "2026-12-12T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Bajar impuestos o controlar el déficit, y otros dilemas de la coalición en ciernes de PP y Vox",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-12/bajar-impuestos-o-controlar-el-deficit-y-otros-dilemas-de-la-coalicion-en-ciernes-de-pp-y-vox.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2JWTT4UHLBDZBKWS2XPE2NHB4A.jpg?auth=58dd4d8b51f7b3b2fbb49b708ddbfcb9c7e8f2e9e039deeb027652772cfc28ea",
+   "date": "2026-12-12T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "¡Adiós, maestro Buffett!",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-12/adios-maestro-buffett.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Q2MAVY5CR5DI7NQ46LRYK2PUNE.jpg?auth=c6b883d5190ae183137c1fb01ac554978c138c9807991eb59c1ffea245bea6e5",
+   "date": "2026-12-12T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La cura alemana puede aliviar el dolor presupuestario de la UE",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-12/la-cura-alemana-puede-aliviar-el-dolor-presupuestario-de-la-ue.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MBW626WD7VKTZPOIEMM6JSO7BE.jpg?auth=e79acc504a827dcc3fd00c0d860488ea39936a2744675444bda46879a7accc0c",
+   "date": "2026-12-12T04:40:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+   "date": "2026-12-11T21:49:15+00:00"
   },
   {
    "lang": "en",
@@ -31,7 +87,7 @@
    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
    "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
    "image": "",
-   "date": "2026-12-11T14:01:23+00:00"
+   "date": "2026-12-11T20:37:45+00:00"
   },
   {
    "lang": "en",
@@ -52,22 +108,6 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "NHS contract with Palantir to cost three times original estimate",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
-   "date": "2026-12-11T13:44:53+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
-   "link": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I4KT64GSCZI4FGAAF6YJ6XKLCY.jpg?auth=26bba7bfa3850495e117885b20adfbd909221a2c900d240cf5a496eb73ab1e32",
-   "date": "2026-12-11T12:49:07+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
@@ -80,54 +120,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
    "date": "2026-12-11T10:07:51+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "CC OO convoca una huelga de repartidores de comida en Navidad y Año Nuevo y llama a los clientes a no consumir",
-   "link": "https://elpais.com/economia/2026-12-11/cc-oo-convoca-una-huelga-de-repartidores-de-comida-en-navidad-y-ano-nuevo-y-llama-a-los-clientes-a-no-consumir.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71",
-   "date": "2026-12-11T09:22:34+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La brecha salarial entre hombres y mujeres se concentra en los puestos mejor remunerados",
-   "link": "https://elpais.com/economia/2026-12-11/la-brecha-salarial-entre-hombres-y-mujeres-se-concentra-en-los-puestos-mejor-remunerados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FA5A76GRRBCYHLAUV5UPTII63I.jpg?auth=119458be02aa584472d50d6a8c20fb02b6ca7bffa763a16a2f6449827fca103e",
-   "date": "2026-12-11T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: las aguas del sector aéreo se tranquilizan y Ryanair apuesta por el optimismo",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-11/las-claves-las-aguas-del-sector-aereo-se-tranquilizan-y-ryanair-apuesta-por-el-optimismo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UF6YGJO2IRMUZBFIGGLKLMK3WY.jpg?auth=afb3b3c684426292e77af9495394017fd7862050940fff563d97a1b689de095a",
-   "date": "2026-12-11T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La compra de Melrose abre una vía rápida a cielos más despejados",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-11/la-compra-de-melrose-abre-una-via-rapida-a-cielos-mas-despejados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/MJWYCWUTHVLQNLF4LIR6FQBWXU.jpg?auth=b069d557e9a549097e7086d7c49f37c64b130e4f0a9fb3cbd94a653423dff0e7",
-   "date": "2026-12-11T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Warsh apuesta por más ruido y menos señales",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-11/warsh-apuesta-por-mas-ruido-y-menos-senales.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2RSDEK3I6JKXFE3C4WHRUFVQOA.jpg?auth=e3acf5f1e82fec0e0e411c3486e9c3120ff1e375bcf4b7eff0159e3a0a48204c",
-   "date": "2026-12-11T04:40:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
-   "date": "2026-12-11T01:34:21+00:00"
   },
   {
    "lang": "en",
