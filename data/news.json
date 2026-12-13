@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-13T03:24:37.499367+00:00",
+ "updated": "2026-12-13T20:29:24.497575+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
+   "date": "2026-12-13T06:01:25+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JDFKBHU6P5EDPIBAOGBUTRW4UI.jpg?auth=1da5d1433a30369503b7676ca74542106fe2cb3d75d695771efc6d9c7e779f9b",
+   "date": "2026-12-13T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: ING y CaixaBank no tenían prisa por llegar a un acuerdo por Cetelem",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-13/las-claves-ing-y-caixabank-no-tenian-prisa-por-llegar-a-un-acuerdo-por-cetelem.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/OROQVZY3SRKATIYJGK63A3PETM.jpg?auth=6ce5829a8a0ae5239bde3332e4a2f2bcabfeab19fbdba09320bffff62478a403",
+   "date": "2026-12-13T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+   "link": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61",
+   "date": "2026-12-13T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+   "link": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/HMJJJO3HS5A6FJKOCBBBXB62VE.jpg?auth=84b416abed455aa2a3a59f92b07cad900286375c99519ca8feb716b72c4532aa",
+   "date": "2026-12-13T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
+   "link": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5",
+   "date": "2026-12-13T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
+   "link": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/QG2K7ABGIZADTA22GPYA3HWS6U.jpg?auth=fc2fcdddac6acd6ee604a8205d9d6693a5f713454cff3f86c6fa1c26375c6ca8",
+   "date": "2026-12-13T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
+   "link": "https://elpais.com/economia/negocios/2026-12-13/espana-y-europa-cuarenta-anos-de-integracion-crecimiento-y-competitividad.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae",
+   "date": "2026-12-13T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El trilema de descarbonizar, competir e innovar en Europa",
+   "link": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23",
+   "date": "2026-12-13T04:30:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
+   "date": "2026-12-13T01:30:35+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+   "date": "2026-12-13T00:27:57+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
+   "date": "2026-12-13T00:03:30+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -16,70 +112,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
    "date": "2026-12-12T07:25:38+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El choque de Vox y CEOE resucita el debate sobre las vacantes de empleo: ¿faltan trabajadores o mejores salarios?",
-   "link": "https://elpais.com/economia/2026-12-12/el-choque-de-vox-y-ceoe-resucita-el-debate-sobre-las-vacantes-de-empleo-faltan-trabajadores-o-mejores-salarios.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/PCTS3VXUWRONTF6PDWM7N7HVDU.jpg?auth=307816f02b6157b9ca4a621ce43ba805043452f548bd53b5bd29e2aa2ec9ab13",
-   "date": "2026-12-12T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los próximos pasos del BCE",
-   "link": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/Y7KVNLCXHVHHPJSEIBVALO63UI.jpg?auth=c6e99c5d5bdb2842ee641d4fe2f777399533d99953ce0d4e9c78a7260b7eaae9",
-   "date": "2026-12-12T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La industria química reclama al nuevo Gobierno aplazar el fin de las nucleares para abaratar el precio de la energía",
-   "link": "https://cincodias.elpais.com/companias/2026-12-12/la-industria-quimica-reclama-al-nuevo-gobierno-aplazar-el-fin-de-las-nucleares-para-abaratar-el-precio-de-la-energia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5QXRMXBVLRFNPGPGLYIM3U2V4M.jpg?auth=a757bd45b458b0a318340cec30d96d7dd2a83d11c5f8e7f020be0199f8b63e5d",
-   "date": "2026-12-12T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Netflix, Amazon y YouTube pelean por ganar la nueva ola del entretenimiento con más ‘influencers’ y deportes",
-   "link": "https://cincodias.elpais.com/companias/2026-12-12/netflix-amazon-y-youtube-pelean-por-ganar-la-nueva-ola-del-entretenimiento-con-mas-influencers-y-deportes.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JVF3G3LCPNJQJDE7VIZOCVVSIY.jpg?auth=0017842fb32b43e273de61c5e251a6e6814a863fe6deb85532912fa1c1a3a8ef",
-   "date": "2026-12-12T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La última ventaja comparativa de Europa, en el punto de mira de China",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-12/la-ultima-ventaja-comparativa-de-europa-en-el-punto-de-mira-de-china.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ONYVOHW47BJ3VKL34YX4BBWAVE.jpg?auth=e156dac78216512e489130d3d5df7172455217c4ffacc8ba6690660fcaf9801f",
-   "date": "2026-12-12T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Bajar impuestos o controlar el déficit, y otros dilemas de la coalición en ciernes de PP y Vox",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-12/bajar-impuestos-o-controlar-el-deficit-y-otros-dilemas-de-la-coalicion-en-ciernes-de-pp-y-vox.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2JWTT4UHLBDZBKWS2XPE2NHB4A.jpg?auth=58dd4d8b51f7b3b2fbb49b708ddbfcb9c7e8f2e9e039deeb027652772cfc28ea",
-   "date": "2026-12-12T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "¡Adiós, maestro Buffett!",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-12/adios-maestro-buffett.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/Q2MAVY5CR5DI7NQ46LRYK2PUNE.jpg?auth=c6b883d5190ae183137c1fb01ac554978c138c9807991eb59c1ffea245bea6e5",
-   "date": "2026-12-12T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La cura alemana puede aliviar el dolor presupuestario de la UE",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-12/la-cura-alemana-puede-aliviar-el-dolor-presupuestario-de-la-ue.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/MBW626WD7VKTZPOIEMM6JSO7BE.jpg?auth=e79acc504a827dcc3fd00c0d860488ea39936a2744675444bda46879a7accc0c",
-   "date": "2026-12-12T04:40:00+00:00"
   },
   {
    "lang": "en",
@@ -100,42 +132,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-   "date": "2026-12-11T13:53:36+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-11T13:47:05+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "UK economy stalls in October but overall growth robust",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
    "date": "2026-12-11T10:07:51+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Why packaging is becoming collectable",
-   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
-   "date": "2026-12-11T00:02:31+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
-   "date": "2026-12-11T00:01:36+00:00"
   },
   {
    "lang": "en",
