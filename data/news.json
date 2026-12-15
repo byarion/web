@@ -1,93 +1,157 @@
 {
- "updated": "2026-12-14T09:13:16.220740+00:00",
+ "updated": "2026-12-15T08:59:48.310965+00:00",
  "items": [
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-   "link": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5QTKDG7XRRCOXL7OAP5WMYDAA4.jpg?auth=8857cda1d1adf349542455bea555dd4fedcc0ec3f6706a5085755ffd5ae7c6f2",
-   "date": "2026-12-14T08:52:32+00:00"
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+   "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+   "date": "2026-12-15T08:44:20+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-   "date": "2026-12-14T08:45:52+00:00"
+   "title": "Car finance compensation scheme abandoned after watchdog errors",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+   "date": "2026-12-15T08:29:32+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-   "link": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/XXTFAEPMQ5AP3KTZCZYJCDIGFE.png?auth=f562422265f60263996cb0735b570dbed83261d30b0c296a54da9993d07a337d",
-   "date": "2026-12-14T08:10:43+00:00"
+   "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+   "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c",
+   "date": "2026-12-15T08:00:04+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
+   "link": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/W7TVONXMERC2JNAJUKHDN6ZNRA.jpeg?auth=c8cc1b8d7a51aac3339c43bd4bda76df5b7ddbc970245dd4d775fe027cc8a976",
+   "date": "2026-12-15T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La nueva norma de crédito al consumo llega con la cartera en máximos",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JGLBW7CZBJHEFNGY4QY63FQ7LU.png?auth=b2c33b87a07df5525cdda5daba68b54b83efc3196ba617d9fae5bebad91d105b",
+   "date": "2026-12-15T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/OBDMEYGWOFMBXATFMUAGFNMYJU.jpg?auth=060fa09ec704dacdd31f3eb808f418156824da61890a893f89572f467693455c",
+   "date": "2026-12-15T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Japón desafía a los catastrofistas de la demografía",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-15/japon-desafia-a-los-catastrofistas-de-la-demografia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/L6NI3NWJPRPM3AEUTJYUP6HOQA.jpg?auth=9b70f1902b374fe29b25a7ce3a4cd92b0b71cbbabfee5d557652909569b1d32e",
+   "date": "2026-12-15T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Un cierto alivio en el drama de los desahucios",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-15/un-cierto-alivio-en-el-drama-de-los-desahucios.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5KCCUUSCLBB63HTZ3RB332QWBQ.jpg?auth=a04c273f0d036a9aa05c1ae9369c1223b09c2beeaeeb53b708e18bf8b8bda230",
+   "date": "2026-12-15T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
+   "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/AEULBYLZMVACVA7G4IPPXQNQPE.JPG?auth=6fae3ee04523f23742e7c8057c2c06f596fa0b66ca948819f102122e61a1ff73",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
+   "link": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ARBYGQNSNNDOHBVXCK24XL6WO4.jpg?auth=c21f63b6ba6eb9af32a8f1b918ca68d092c1932c45395f2e9888f9795f3e4e53",
+   "date": "2026-12-15T04:15:00+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Anthropic boss says 'we don't know how' AI models work",
-   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-   "date": "2026-12-14T04:45:19+00:00"
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+   "date": "2026-12-15T04:05:57+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "España, vista desde fuera",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-14/espana-vista-desde-fuera.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UTEQIHOAUZNZNOUCUNGU2AC7V4.jpg?auth=db31a7e181c95e5c4d19c828fced07c769260bee3a9915e2395e43a6bbdfca17",
-   "date": "2026-12-14T04:45:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
-   "link": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/TCK7FR7KLVJ4ZFXZGSX36JLCRI.jpg?auth=ac35c158796bf777151e99c56c5e12e6553a06462d6e4ea3bda64be855b36c9d",
-   "date": "2026-12-14T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Caída oficial de los mitos bancarios",
-   "link": "https://elpais.com/economia/2026-12-14/caida-oficial-de-los-mitos-bancarios.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/73LZUSQSRBB67DGWRKCSTPJRHI.jpg?auth=81baa46c68f30f06af46fc05c00b47254e5d7b0b16a94ca620b2f9815179deeb",
-   "date": "2026-12-14T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Luis Megías (BlackRock): “Las pensiones son un tema de números y existencial; no debe entrar la política”",
-   "link": "https://cincodias.elpais.com/fondos-y-planes/2026-12-14/luis-megias-blackrock-las-pensiones-son-un-tema-de-numeros-y-existencial-no-debe-entrar-la-politica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/VOH7A3PV2BE2NK475WWGLLT7U4.jpg?auth=af0270c0b1dcbdda220291d23f2945562baee5612da104ed042e47cd90a784e5",
-   "date": "2026-12-14T04:25:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La Fed vuelve a subir tipos: un objetivo claro, un camino incierto",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-fed-vuelve-a-subir-tipos-un-objetivo-claro-un-camino-incierto.html",
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "image": "",
-   "date": "2026-12-14T04:25:00+00:00"
+   "date": "2026-12-15T03:30:00+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Should I ask my family to pay towards Christmas dinner?",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
-   "date": "2026-12-14T00:01:45+00:00"
+   "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/995f/live/6b48f9d0-f7d7-11f1-8195-9b194497d3ab.png",
+   "date": "2026-12-15T00:55:35+00:00"
   },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Should India's bank customers be worried about their money?",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
-   "date": "2026-12-13T23:34:11+00:00"
+   "title": "Will the Nvidia scandal help rival chip makers?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+   "date": "2026-12-15T00:03:13+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+   "date": "2026-12-14T23:27:58+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "UK electric vehicle sales target to be cut by government",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+   "date": "2026-12-14T22:02:39+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+   "date": "2026-12-14T17:52:09+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Los aranceles marcan la primera ronda del torneo de golf del G20 que se celebra en Florida",
+   "link": "https://www.naiz.eus/info/noticia/20261214/los-aranceles-marcan-la-primera-ronda-del-torneo-de-golf-del-g20-que-se-celebra-en-florida",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/411/news_landscape/G20.jpg",
+   "date": "2026-12-14T17:51:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "image": "",
+   "date": "2026-12-14T14:21:00+00:00"
   },
   {
    "lang": "en",
@@ -95,47 +159,15 @@
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
    "image": "",
-   "date": "2026-12-13T22:47:31+00:00"
+   "date": "2026-12-14T13:08:20+00:00"
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-13T06:01:25+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JDFKBHU6P5EDPIBAOGBUTRW4UI.jpg?auth=1da5d1433a30369503b7676ca74542106fe2cb3d75d695771efc6d9c7e779f9b",
-   "date": "2026-12-13T04:40:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "How to keep your parcels safe from thieves ahead of Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
-   "date": "2026-12-13T01:30:35+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
-   "date": "2026-12-13T00:27:57+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
-   "date": "2026-12-13T00:03:30+00:00"
+   "source": "CNBC Economy",
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "image": "",
+   "date": "2026-12-14T11:07:32+00:00"
   },
   {
    "lang": "en",
@@ -164,34 +196,10 @@
   {
    "lang": "en",
    "source": "CNBC Economy",
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "image": "",
-   "date": "2026-12-10T16:51:27+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
    "image": "",
    "date": "2026-12-10T12:52:50+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "image": "",
-   "date": "2026-12-09T22:59:12+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "image": "",
-   "date": "2026-12-09T21:38:45+00:00"
   },
   {
    "lang": "es",
