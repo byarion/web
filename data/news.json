@@ -1,13 +1,141 @@
 {
- "updated": "2026-12-16T04:09:01.756953+00:00",
+ "updated": "2026-12-16T16:23:29.859934+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Los sindicatos mantienen las huelgas en Osakidetza tras finalizar la Mesa Sectorial sin acuerdo",
+   "link": "https://www.naiz.eus/info/noticia/20261216/los-sindicatos-mantienen-las-huelgas-en-osakidetza-tras-finalizar-la-mesa-sectorial-sin-acuerdo",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/889/news_landscape/osakidetza-greba.jpg",
+   "date": "2026-12-16T15:11:00+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
-   "date": "2026-12-16T03:00:46+00:00"
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "date": "2026-12-16T14:30:12+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Travelodge criticised for ending bookings for rough sleepers",
+   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+   "date": "2026-12-16T14:12:01+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Why cyber hacking is helping revive technology many thought obsolete",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5324/live/f7c53600-f951-11f1-b36e-f5b06db2f034.png",
+   "date": "2026-12-16T12:39:36+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "What is happening to UK prices?",
+   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
+   "date": "2026-12-16T12:28:25+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+   "link": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LI33YERTXVHI5LI43RNI3HSEG4.jpg?auth=1b49a7e42df55ac1e588547ad2b603a12d987f09820a84a50c1531db9ff9f174",
+   "date": "2026-12-16T12:03:11+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+   "date": "2026-12-16T12:01:59+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Plataformas por la sanidad critican unos presupuestos de Nafarroa «continuistas» para 2027",
+   "link": "https://www.naiz.eus/info/noticia/20261216/plataformas-por-la-sanidad-critican-unos-presupuestos-de-nafarroa-continuistas-para-2027",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/809/news_landscape/etx_250409_974862.jpg",
+   "date": "2026-12-16T11:56:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+   "date": "2026-12-16T09:11:30+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Government to propose £150 fee on all households to fund BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg",
+   "date": "2026-12-16T09:09:25+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La compraventa de viviendas se desploma un 22,4% en octubre",
+   "link": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZBWIPOHQRJDQLLSV5IMHERE4DA.jpg?auth=27dacf00871fb8aa7af5f587ec3338c1f43fb347bc64cf71b2597282d5b965c0",
+   "date": "2026-12-16T08:22:34+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+   "link": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d",
+   "date": "2026-12-16T06:50:20+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La banca, en la encrucijada digital, debe mirar por los clientes",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/HDPQ5QJ5GRCMFB4D7KKUUBMBXQ.jpg?auth=cea0e613a934ec292d17e93cbefa9bc425fbabc8bb302af165f2541536fb37fb",
+   "date": "2026-12-16T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/L3WURWXYSBJENET7ZHW42RSBGE.jpg?auth=dbc5cccb1103956bf8e838ae120a4c5360fdfa4f6fb02c56fe6825af1ef03ddc",
+   "date": "2026-12-16T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Geely, en la ‘pole’ para el equipo chino de Fórmula 1",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/geely-en-la-pole-para-el-equipo-chino-de-formula-1.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/UCLOAMXDHVDLLBWUZVG54JZYEA.jpg?auth=b74d63fdc868205a34a2ba8be6ae1911210c8b74d50be8c55c2194490a14f905",
+   "date": "2026-12-16T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: el problema de la deuda francesa no se resolverá fácilmente, con o sin sorpresas",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/VD4CCWOVRFN3LH4NTL2POD7DQI.jpg?auth=ccc21d43a271f9b5a50041cfc79a9f6d2a483537389873e3270110adf95d317f",
+   "date": "2026-12-16T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El cibercrimen se convierte en la principal amenaza de la banca: “Estamos viviendo unos meses frenéticos”",
+   "link": "https://elpais.com/economia/2026-12-16/la-ciberseguridad-se-convierte-en-la-principal-amenaza-de-la-banca-estamos-viviendo-unos-meses-freneticos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/YVZ5Z22YIVFGZAHKHUO7RP26YY.png?auth=8a580f925fb0405839166ce13b955edf8d266d7dc98e06edc96545595efac3aa",
+   "date": "2026-12-16T04:15:00+00:00"
   },
   {
    "lang": "en",
@@ -19,38 +147,6 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Tesco plans grocery deliveries by drone",
-   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
-   "date": "2026-12-16T00:16:03+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Del treparriscos al alcatraz: las seis aves que pondrán rostro a los nuevos billetes de euro",
-   "link": "https://www.naiz.eus/info/noticia/20261215/del-treparriscos-al-alcatraz-las-seis-aves-que-pondran-rostro-a-los-nuevos-billetes-de-euro",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/531/news_landscape/20261215_billetes_euro.pg.jpg",
-   "date": "2026-12-15T20:43:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-   "link": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261215/1250003_195808_video_1800.mp4",
-   "date": "2026-12-15T19:16:46+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La UE prohibirá que la inteligencia artificial decida el despido o la sanción de los trabajadores",
-   "link": "https://elpais.com/economia/2026-12-15/la-ue-prohibira-que-la-inteligencia-artificial-decida-el-despido-o-la-sancion-de-los-trabajadores.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/36D4WULQXJJJ7B5WEUNL26CW7A.jpg?auth=c1c9fb0545141c68acf04aecab61542083c13b61ad9ed89105d5694e1b34476d",
-   "date": "2026-12-15T18:14:36+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "The economy isn't doing Main Street many favors",
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
@@ -59,107 +155,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-15T16:46:39+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
    "image": "",
    "date": "2026-12-15T15:45:12+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png",
-   "date": "2026-12-15T15:14:24+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
-   "date": "2026-12-15T14:06:38+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Las 510 viviendas de Benta Berri pasan a manos de Alokabide tras la firma del contrato",
-   "link": "https://www.naiz.eus/info/noticia/20261215/las-510-viviendas-de-benta-berri-vuelven-a-manos-publicas-tras-la-firma-del-contrato",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/587/news_landscape/bentaberri.jpg",
-   "date": "2026-12-15T13:26:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
-   "date": "2026-12-15T13:07:23+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-   "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c",
-   "date": "2026-12-15T11:30:54+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El líder de la CEOE insiste con la defensa de la inmigración: “No hay que confundir trabajadores con delincuentes”",
-   "link": "https://elpais.com/economia/2026-12-15/el-lider-de-la-ceoe-insiste-con-la-defensa-de-la-inmigracion-no-hay-que-confundir-trabajadores-con-delincuentes.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5",
-   "date": "2026-12-15T10:18:07+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
-   "date": "2026-12-15T08:44:20+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La nueva norma de crédito al consumo llega con la cartera en máximos",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JGLBW7CZBJHEFNGY4QY63FQ7LU.png?auth=b2c33b87a07df5525cdda5daba68b54b83efc3196ba617d9fae5bebad91d105b",
-   "date": "2026-12-15T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OBDMEYGWOFMBXATFMUAGFNMYJU.jpg?auth=060fa09ec704dacdd31f3eb808f418156824da61890a893f89572f467693455c",
-   "date": "2026-12-15T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Japón desafía a los catastrofistas de la demografía",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-15/japon-desafia-a-los-catastrofistas-de-la-demografia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/L6NI3NWJPRPM3AEUTJYUP6HOQA.jpg?auth=9b70f1902b374fe29b25a7ce3a4cd92b0b71cbbabfee5d557652909569b1d32e",
-   "date": "2026-12-15T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Un cierto alivio en el drama de los desahucios",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-15/un-cierto-alivio-en-el-drama-de-los-desahucios.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5KCCUUSCLBB63HTZ3RB332QWBQ.jpg?auth=a04c273f0d036a9aa05c1ae9369c1223b09c2beeaeeb53b708e18bf8b8bda230",
-   "date": "2026-12-15T04:40:00+00:00"
   },
   {
    "lang": "en",
