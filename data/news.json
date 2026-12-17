@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-16T23:37:04.149512+00:00",
+ "updated": "2026-12-17T03:40:27.337560+00:00",
  "items": [
   {
    "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "image": "",
+   "date": "2026-12-17T03:34:14+00:00"
+  },
+  {
+   "lang": "en",
    "source": "BBC Business",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+   "date": "2026-12-17T03:28:01+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-   "date": "2026-12-16T22:33:13+00:00"
+   "date": "2026-12-17T00:18:13+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+   "date": "2026-12-17T00:10:30+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+   "date": "2026-12-17T00:07:29+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "image": "",
+   "date": "2026-12-17T00:01:01+00:00"
   },
   {
    "lang": "en",
@@ -64,22 +104,6 @@
    "link": "https://www.naiz.eus/info/noticia/20261216/los-sindicatos-mantienen-las-huelgas-en-osakidetza-tras-finalizar-la-mesa-sectorial-sin-acuerdo",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/396/889/news_landscape/osakidetza-greba.jpg",
    "date": "2026-12-16T15:11:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Travelodge criticised for ending bookings for rough sleepers",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-   "date": "2026-12-16T14:12:01+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "What is happening to UK prices?",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-   "date": "2026-12-16T12:28:25+00:00"
   },
   {
    "lang": "en",
@@ -163,14 +187,6 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
-   "date": "2026-12-15T00:03:13+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
@@ -180,26 +196,10 @@
   {
    "lang": "en",
    "source": "CNBC Economy",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "image": "",
-   "date": "2026-12-14T13:08:20+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
    "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
    "image": "",
    "date": "2026-12-14T11:07:32+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "image": "",
-   "date": "2026-12-11T20:37:45+00:00"
   },
   {
    "lang": "es",
