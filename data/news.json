@@ -1,13 +1,77 @@
 {
- "updated": "2026-12-17T11:58:50.749917+00:00",
+ "updated": "2026-12-17T17:38:06.978564+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
+   "date": "2026-12-17T16:30:26+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-17T15:34:08+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
+   "link": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001",
+   "date": "2026-12-17T15:18:16+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "image": "",
+   "date": "2026-12-17T15:09:51+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La construcción de vivienda protegida se duplica en lo que va de año, con Cataluña a la cabeza",
+   "link": "https://elpais.com/economia/vivienda/2026-12-17/la-construccion-de-vivienda-protegida-se-duplica-en-lo-que-va-de-ano-con-cataluna-a-la-cabeza.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c",
+   "date": "2026-12-17T14:44:56+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Pensionistas y las plataformas de salud denuncian las carencias de los presupuestos de la CAV",
+   "link": "https://www.naiz.eus/info/noticia/20261217/pensionistas-y-las-plataformas-de-salud-denuncian-las-carencias-de-los-presupuestos-de-la-cav",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/251/news_landscape/pentsiodunak.jpg",
+   "date": "2026-12-17T14:19:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-17T14:04:59+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
-   "date": "2026-12-17T11:56:36+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-17T14:03:48+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg",
+   "date": "2026-12-17T13:43:08+00:00"
   },
   {
    "lang": "en",
@@ -15,15 +79,7 @@
    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
-   "date": "2026-12-17T11:36:07+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg",
-   "date": "2026-12-17T11:28:58+00:00"
+   "date": "2026-12-17T12:02:26+00:00"
   },
   {
    "lang": "es",
@@ -35,27 +91,19 @@
   },
   {
    "lang": "en",
+   "source": "BBC Business",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e84/live/0088c6e0-f95b-11f1-b36e-f5b06db2f034.jpg",
+   "date": "2026-12-17T10:07:16+00:00"
+  },
+  {
+   "lang": "en",
    "source": "CNBC Economy",
    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "image": "",
    "date": "2026-12-17T08:56:23+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "La mayoría progresista vuelve a aprobar el presupuesto navarro a cinco meses de las elecciones",
-   "link": "https://www.naiz.eus/info/noticia/20261217/la-mayoria-progresista-vuelve-a-aprobar-el-presupuesto-navarro-a-cinco-meses-de-las-elecciones",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/209/news_landscape/chivite.jpg",
-   "date": "2026-12-17T08:32:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-   "date": "2026-12-17T06:22:05+00:00"
   },
   {
    "lang": "es",
@@ -98,22 +146,6 @@
    "date": "2026-12-17T04:40:00+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El BCE llega a la penúltima reunión de Lagarde con los deberes hechos y una subida de tipos",
-   "link": "https://elpais.com/economia/2026-12-17/el-bce-llega-a-la-penultima-reunion-de-lagarde-con-los-deberes-hechos-y-una-subida-de-tipos.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691",
-   "date": "2026-12-17T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La justicia tumba la reclamación de 1.050 millones de Trinitario Casanova en Madrid Nuevo Norte",
-   "link": "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JFRYXWKLMFBN5F6O5TQLF276L4.JPG?auth=df309fd6d52c03684e8dd7fdeb125755748e6e876798e727ddc48a90c2448ca4",
-   "date": "2026-12-17T04:15:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -124,34 +156,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
-   "date": "2026-12-17T03:28:01+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-17T00:18:13+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Interest rate vote on knife-edge ahead of decision",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-17T00:07:29+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9a/live/16bc04f0-fa04-11f1-8fa1-a54610e984de.jpg",
-   "date": "2026-12-17T00:01:02+00:00"
   },
   {
    "lang": "en",
@@ -192,14 +200,6 @@
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "image": "",
    "date": "2026-12-15T03:30:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "image": "",
-   "date": "2026-12-14T11:07:32+00:00"
   },
   {
    "lang": "es",
