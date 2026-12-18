@@ -1,21 +1,69 @@
 {
- "updated": "2026-12-18T08:56:40.961951+00:00",
+ "updated": "2026-12-18T15:30:19.925031+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Lakua reconoce el aumento de las listas de espera, pero lo achaca a «las huelgas» de Osakidetza",
+   "link": "https://www.naiz.eus/info/noticia/20261218/lakua-reconoce-el-aumento-de-las-listas-de-espera-pero-lo-achaca-a-las-huelgas-de-osakidetza",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/905/news_landscape/alberto.jpg",
+   "date": "2026-12-18T14:32:00+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Grand Theft Auto VI release boosts UK retail sales",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-   "date": "2026-12-18T08:45:54+00:00"
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "date": "2026-12-18T12:20:42+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
-   "link": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/YRKCYJAAJVOB5GMKYM77HVJJUU.jpg?auth=63bc999a0c253ba986b488f33332734bea029b4dd0951d66e0938ebed265b743",
-   "date": "2026-12-18T08:11:59+00:00"
+   "title": "Transportes asume un plan de urgencia para el ferrocarril con una auditoría de las redes y más rigor en el mantenimiento",
+   "link": "https://elpais.com/economia/2026-12-18/transportes-asume-un-plan-de-choque-para-el-ferrocarril-con-una-auditoria-y-mas-mantenimiento.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/M22HINAAANMHDC7UK5RKSEJNAE.jpg?auth=660a9b503202e57156c3c47f1f0e76c919fc30ca7836c08a9505036224da1725",
+   "date": "2026-12-18T11:56:23+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+   "date": "2026-12-18T11:56:13+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Los presupuestos de récord de Gipuzkoa para 2027 salen adelante con el apoyo de Elkarrekin",
+   "link": "https://www.naiz.eus/info/noticia/20261218/los-presupuestos-de-record-de-gipuzkoa-para-2027-salen-adelante-con-el-apoyo-de-elkarrekin",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/880/news_landscape/juntas.jpg",
+   "date": "2026-12-18T11:17:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+   "link": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/QLACDC5OMBCYHAS4PM32FMO5QY.jpg?auth=70c4c00f5f0142c972a02d1c7d2201ceeeaee342859af01158aef741006903e6",
+   "date": "2026-12-18T11:00:22+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+   "date": "2026-12-18T10:28:56+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
+   "date": "2026-12-18T08:12:12+00:00"
   },
   {
    "lang": "en",
@@ -24,14 +72,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
    "date": "2026-12-18T07:48:21+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Milei presume de que la economía «continúa creciendo» un día después de entrar en recesión",
-   "link": "https://www.naiz.eus/info/noticia/20261218/milei-presume-de-que-la-economia-continua-creciendo-un-dia-despues-de-entrar-en-recesion",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/549/news_landscape/AFP__20261217__2310419123__v1__HighRes__AmericanBusinessForumDecember17.jpg",
-   "date": "2026-12-18T05:06:00+00:00"
   },
   {
    "lang": "es",
@@ -76,14 +116,6 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
-   "link": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/F2JAPFWK35OKZO6HVDQXJ4MM64.jpg?auth=357dc4ffa7b8d0c3be716a54e9e0747ae7d6833df88973473e15b0c11ad647f7",
-   "date": "2026-12-18T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
    "link": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
    "image": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321",
@@ -100,18 +132,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Crypto thefts soar past $9bn to new high, researchers say",
-   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-   "date": "2026-12-18T02:13:28+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-   "date": "2026-12-18T00:32:48+00:00"
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+   "date": "2026-12-18T00:42:47+00:00"
   },
   {
    "lang": "en",
@@ -128,38 +152,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-18T00:01:55+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Ikastolen sareak 873.842 euro bideratu ditu Donapaleuko lizeora eta behar gehien dituztenetara",
-   "link": "https://www.naiz.eus/info/noticia/20261217/ikastolen-sareak-873-842-euro-bideratu-ditu-donapaleuko-lizeora-eta-behar-gehien-dituztenetara",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/434/news_landscape/BO-2.JPG",
-   "date": "2026-12-17T20:12:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Iruñea aprueba el presupuesto más alto de su historia, que roza los 300 millones",
-   "link": "https://www.naiz.eus/info/noticia/20261217/irunea-aprueba-el-presupuesto-mas-alto-de-su-historia-que-roza-los-300-millones",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/312/news_landscape/irunea.jpg",
-   "date": "2026-12-17T18:40:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
-   "date": "2026-12-17T17:26:57+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-17T15:34:08+00:00"
   },
   {
    "lang": "en",
