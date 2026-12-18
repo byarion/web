@@ -1,13 +1,101 @@
 {
- "updated": "2026-12-18T02:54:40.587515+00:00",
+ "updated": "2026-12-18T08:56:40.961951+00:00",
  "items": [
   {
    "lang": "en",
+   "source": "BBC Business",
+   "title": "Grand Theft Auto VI release boosts UK retail sales",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
+   "date": "2026-12-18T08:45:54+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario",
+   "link": "https://elpais.com/economia/vivienda/2026-12-18/la-firma-de-hipotecas-cae-un-20-en-octubre-y-confirma-el-frenazo-del-mercado-inmobiliario.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/YRKCYJAAJVOB5GMKYM77HVJJUU.jpg?auth=63bc999a0c253ba986b488f33332734bea029b4dd0951d66e0938ebed265b743",
+   "date": "2026-12-18T08:11:59+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
+   "date": "2026-12-18T07:48:21+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Milei presume de que la economía «continúa creciendo» un día después de entrar en recesión",
+   "link": "https://www.naiz.eus/info/noticia/20261218/milei-presume-de-que-la-economia-continua-creciendo-un-dia-despues-de-entrar-en-recesion",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/549/news_landscape/AFP__20261217__2310419123__v1__HighRes__AmericanBusinessForumDecember17.jpg",
+   "date": "2026-12-18T05:06:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "G20: lo peor, en el multilateralismo, ha pasado",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-18/g20-lo-peor-en-el-multilateralismo-ha-pasado.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/CR7LAVQYKNIC7JWNUVOBC25H2M.jpg?auth=0f9873ddff7758558167f26ae03732f3c90b28da457b63d0a4e83900d365697f",
+   "date": "2026-12-18T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La deuda pública se dispara y casi supera a la de empresas y familias",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-18/la-deuda-publica-se-dispara-y-casi-supera-a-la-de-empresas-y-familias.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZJOS57UTXVB5TPB3OEZNAYPM64.jpg?auth=081a90cfc9b7b3582945c756e03d5dc31c4d0c49978aebc43eb231f489bcde3b",
+   "date": "2026-12-18T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los billetes de avión subirán a la estratosfera",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/T5CFXU7KQNGZ7GK56BGQEMNR7I.jpg?auth=a5846c51b1d5b4f1c45d575807d125056ad16b3e2050404dd95d0d6d63a23376",
+   "date": "2026-12-18T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Imperial Brands puede exigir una oferta mejor",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/J6EGN25FWNNBZI4LLTGLKV5G6Y.jpg?auth=f46c4bc2578dce61645e37cd644fd8327649cb9503fe6716c20a63da862ff16e",
+   "date": "2026-12-18T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
+   "link": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7FZCOMOSLBE6NN46KTKHPU25XU.webp?auth=7372d2bc347956f285ea88622ea6dcfba657a1af3acf440cb01d5ddaaef5d7c8",
+   "date": "2026-12-18T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Bruselas plantea un fondo de garantía de depósitos común solo para los bancos más grandes",
+   "link": "https://elpais.com/economia/2026-12-18/bruselas-plantea-un-fondo-de-garantia-de-depositos-comun-solo-para-los-bancos-mas-grandes.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/F2JAPFWK35OKZO6HVDQXJ4MM64.jpg?auth=357dc4ffa7b8d0c3be716a54e9e0747ae7d6833df88973473e15b0c11ad647f7",
+   "date": "2026-12-18T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
+   "link": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/YAC6LRSRYZES5HYB7EKUGDZZ4I.jpg?auth=2b575ef6640caf675e3fec87d8905c6994da491836407f942eb32a1f8229f321",
+   "date": "2026-12-18T04:30:01+00:00"
+  },
+  {
+   "lang": "en",
    "source": "CNBC Economy",
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "image": "",
-   "date": "2026-12-18T02:27:51+00:00"
+   "date": "2026-12-18T03:58:03+00:00"
   },
   {
    "lang": "en",
@@ -16,6 +104,14 @@
    "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
    "date": "2026-12-18T02:13:28+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+   "date": "2026-12-18T00:32:48+00:00"
   },
   {
    "lang": "en",
@@ -34,22 +130,6 @@
    "date": "2026-12-18T00:01:55+00:00"
   },
   {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-   "date": "2026-12-17T23:22:33+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-17T20:47:12+00:00"
-  },
-  {
    "lang": "es",
    "source": "Naiz",
    "title": "Ikastolen sareak 873.842 euro bideratu ditu Donapaleuko lizeora eta behar gehien dituztenetara",
@@ -66,28 +146,12 @@
    "date": "2026-12-17T18:40:00+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
-   "link": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/TPETR4HCNJIRVHWUZFHEGTVLKQ.jpg?auth=1637c289348247fd6f42c07d0440df7571a9f2e46d3a2cca897212a690090f05",
-   "date": "2026-12-17T18:31:05+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
    "date": "2026-12-17T17:26:57+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
-   "link": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KNGD725Y75B2DO62DETI6VLSGA.jpg?auth=79c2a606da4d8f2c7b91b8573e7ca8668bee403da9d7f015fbeed5def1ff251d",
-   "date": "2026-12-17T17:19:16+00:00"
   },
   {
    "lang": "en",
@@ -98,14 +162,6 @@
    "date": "2026-12-17T15:34:08+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
-   "link": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FIOLDNMUORAOFOD47L5Q6L3ZEM.jpg?auth=66c1588a0ebe2b11b4d8f8861e909d29f8e47d21807cae960e10187553f05001",
-   "date": "2026-12-17T15:18:16+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -114,68 +170,12 @@
    "date": "2026-12-17T15:09:51+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Pensionistas y las plataformas de salud denuncian las carencias de los presupuestos de la CAV",
-   "link": "https://www.naiz.eus/info/noticia/20261217/pensionistas-y-las-plataformas-de-salud-denuncian-las-carencias-de-los-presupuestos-de-la-cav",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/251/news_landscape/pentsiodunak.jpg",
-   "date": "2026-12-17T14:19:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-17T14:04:59+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "image": "",
    "date": "2026-12-17T08:56:23+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
-   "link": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/6KLAFWLZ2ZFAJFVX6COWXRU2EA.jpg?auth=ed36aad869d2d28c70953b857171df645c8698e35aa596aefb3a95eced2bc71d",
-   "date": "2026-12-17T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El petróleo alcanzará su máximo en 2027 y después se desplomará",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-17/el-petroleo-alcanzara-su-maximo-en-2027-y-despues-se-desplomara.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/P2EYHKSZUNILRG5YO2HBUKXSXY.jpg?auth=71144dd39bcf7c362e95edc5d00024549143395fd85bdf97252f51543d8f09f5",
-   "date": "2026-12-17T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: Inditex adelanta a LVMH mientras el lujo se traslada de lo material a las experiencias",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-17/las-claves-inditex-adelanta-a-lvmh-mientras-el-lujo-se-traslada-de-lo-material-a-las-experiencias.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/DOWSZTZHAVH3BKM54K6LEQZDUY.jpg?auth=315147ec601cf4038a9cda73b11f356d555eb11ec5a5396fadae990847b27770",
-   "date": "2026-12-17T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "España crece, pero su competitividad no: seis tareas para el nuevo Gobierno",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-17/espana-crece-pero-su-competitividad-no-seis-tareas-para-el-nuevo-gobierno.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c",
-   "date": "2026-12-17T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El nuevo Gobierno haría bien en mantener la cuenta de inversiones",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-17/el-nuevo-gobierno-haria-bien-en-mantener-la-cuenta-de-inversiones.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/C3FTXTVZRBKJFHFTWGH2IXGQNM.jpg?auth=99fa26c742a20f0cbbbebc349b8059633212cf6fd13bb132e62f836bd4ae9ff9",
-   "date": "2026-12-17T04:40:00+00:00"
   },
   {
    "lang": "en",
