@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-17T21:34:00.843297+00:00",
+ "updated": "2026-12-18T02:54:40.587515+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "image": "",
+   "date": "2026-12-18T02:27:51+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+   "date": "2026-12-18T02:13:28+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+   "date": "2026-12-18T00:02:50+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-18T00:01:55+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-   "date": "2026-12-17T21:20:29+00:00"
+   "date": "2026-12-17T23:22:33+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-17T20:47:12+00:00"
   },
   {
    "lang": "es",
@@ -34,20 +74,20 @@
    "date": "2026-12-17T18:31:05+00:00"
   },
   {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+   "date": "2026-12-17T17:26:57+00:00"
+  },
+  {
    "lang": "es",
    "source": "El País",
    "title": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
    "link": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
    "image": "https://imagenes.elpais.com/resizer/v2/KNGD725Y75B2DO62DETI6VLSGA.jpg?auth=79c2a606da4d8f2c7b91b8573e7ca8668bee403da9d7f015fbeed5def1ff251d",
    "date": "2026-12-17T17:19:16+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
-   "date": "2026-12-17T16:30:26+00:00"
   },
   {
    "lang": "en",
@@ -88,30 +128,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-17T14:04:59+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-17T14:03:48+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg",
-   "date": "2026-12-17T13:43:08+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
-   "date": "2026-12-17T12:02:26+00:00"
   },
   {
    "lang": "en",
@@ -171,14 +187,6 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-17T00:18:13+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
@@ -208,14 +216,6 @@
    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
    "image": "",
    "date": "2026-12-15T15:45:12+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "image": "",
-   "date": "2026-12-15T03:30:00+00:00"
   },
   {
    "lang": "es",
