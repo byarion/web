@@ -1,13 +1,77 @@
 {
- "updated": "2026-12-20T02:34:13.041628+00:00",
+ "updated": "2026-12-20T08:48:48.799687+00:00",
  "items": [
   {
    "lang": "es",
    "source": "Naiz",
-   "title": "La asamblea de socios rechaza los presupuestos de Osasuna para la presente campaña",
-   "link": "https://www.naiz.eus/info/noticia/20261219/la-asamblea-de-socios-rechaza-los-presupuestos-de-osasuna-para-la-presente-campana",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/069/news_landscape/Osasuna.jpg",
-   "date": "2026-12-19T15:27:00+00:00"
+   "title": "La falta de inversión sume a Renfe Cercanías en incidencias y atrasos",
+   "link": "https://www.naiz.eus/info/noticia/20261220/la-falta-de-inversion-sume-a-renfe-cercanias-en-incidencias-y-atrasos",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/095/news_landscape/1220_eh_renfecercanias.jpg",
+   "date": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Elizabeth Holmes, un personaje de película en Silicon Valley",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/CZNODQ6V4BDGHDHGI6WJKPBJXY.jpg?auth=8daafe0221134b03658486ec31d90fc96f42025a29a3e73eefd4394bc8ccf5b7",
+   "date": "2026-12-20T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: el freno del mercado inmobiliario en octubre es otra señal del cambio de ritmo",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-20/las-claves-el-freno-del-mercado-inmobiliario-en-octubre-es-otra-senal-del-cambio-de-ritmo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Z74WMDQPZRIKTOJKKTA2NDJTZU.jpg?auth=a9b6525e013e649e0ce37f27c0aeee66203232b56cf626fe66b6467237a7f17e",
+   "date": "2026-12-20T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "«La corriente de fondo es hacia una alimentación más responsable y eso mueve el mercado»",
+   "link": "https://www.naiz.eus/info/noticia/20261220/la-corriente-de-fondo-es-hacia-una-alimentacion-mas-responsable-y-eso-mueve-el-mercado",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/397/913/news_landscape/Eroski_Martinez.jpg",
+   "date": "2026-12-20T04:32:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+   "link": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/HYURY2EZD3SJVLSXMAV4GI6BWI.jpg?auth=b5661ee19ee0da6cce47203d901dea9a687057d2c5587579d05640c649ca92a4",
+   "date": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cómo prevenir estafas bancarias y qué hacer si ya le han robado dinero de la cuenta",
+   "link": "https://elpais.com/economia/2026-12-20/como-prevenir-estafas-bancarias-y-que-hacer-si-ya-le-han-robado-dinero-de-la-cuenta.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e",
+   "date": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los creadores de los nuevos billetes del euro: “Esperamos que el nuevo euro transmita espíritu de unión”",
+   "link": "https://elpais.com/economia/2026-12-20/los-creadores-de-los-nuevos-billetes-del-euro-pertenecemos-a-la-primera-generacion-que-ha-crecido-sin-fronteras-esperamos-transmitir-este-espiritu.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LX3MTS7GIFAELE5V7T6G5JPBDA.jpg?auth=ff9e32b4a6494a7426e3662e96158812f2300dec90d3d034ccec337d7a82c294",
+   "date": "2026-12-20T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La inteligencia artificial, del despegue a los ciberataques",
+   "link": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+   "date": "2026-12-20T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "link": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e",
+   "date": "2026-12-20T04:30:00+00:00"
   },
   {
    "lang": "es",
@@ -16,62 +80,6 @@
    "link": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
    "image": "https://imagenes.elpais.com/resizer/v2/X4TGNYP3WZDHRNRHD3ZNWXPBXI.jpg?auth=171febd981ed1437b70d5c948049bd3b3af8381c2d70180c34816d4d343ddefb",
    "date": "2026-12-19T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
-   "link": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OZ5YD5FYPBBHTHP3HYFAMV4RYI.jpg?auth=f84de0488ce2c6860019347161dfa41d1eee75887940390b64b1e2d6c41c934f",
-   "date": "2026-12-19T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
-   "link": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/6X3TQQOARJEOZKXB3AVNRRUGKU.jpg?auth=b0820c9d98cf0bcfcf3a9fd403fa35893d38838ebf738e892054bf06b712ada5",
-   "date": "2026-12-19T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Victorias de la regulación europea",
-   "link": "https://elpais.com/economia/2026-12-19/victorias-de-la-regulacion-europea.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/TWLVPOKJ6BFIZCGFH62SBYUY6M.jpg?auth=5171f6a30df171281ac151eb21ed565c9bf2aaa4ee881098f1fa6b0b0c18fc1e",
-   "date": "2026-12-19T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Abascal tiende una trampa a Feijóo en Europa. El PP no puede caer en ella",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-19/abascal-tiende-una-trampa-a-feijoo-en-europa-el-pp-no-puede-caer-en-ella.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JB4XRJZK4FD3BHGMIXCEQ7DMAI.jpg?auth=22edba1f1b1963f86185d511fe6cb710c8706b1fabb33c1368ce8d6773466ec1",
-   "date": "2026-12-19T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Lutnick da más munición al Congreso de EE UU",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-19/lutnick-da-mas-municion-al-congreso-de-ee-uu.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/24E2XFNQ2JNZ7EHVVBALDFOIOY.jpg?auth=466cd64454e96f5c55cb5cb8515c59bd844484de39d1a567888ef659fc43f3a7",
-   "date": "2026-12-19T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los reyes de la banca italiana desatarán el miedo a quedarse fuera",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-19/los-reyes-de-la-banca-italiana-desataran-el-miedo-a-quedarse-fuera.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/S46Z5DWJTNIW5NQKT6TP6INK5U.jpg?auth=9dd0eade4074bddd166ffa6c01bb4283ce6ec051ae6c70bcbc10b2f3d9ab61e9",
-   "date": "2026-12-19T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
-   "link": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/K3E5FP5CTRGFZK6G4KIMXRPHLQ.JPG?auth=4e0dbe98ab0dcaccfe33fc148af764aba6a8130b96670527159293e80bb1925e",
-   "date": "2026-12-19T04:30:00+00:00"
   },
   {
    "lang": "en",
