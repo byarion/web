@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T08:48:48.799687+00:00",
+ "updated": "2026-12-20T14:55:30.219980+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-20T09:37:08+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Fallece una mujer de 82 años en un incendio en una vivienda de Iruñea",
+   "link": "https://www.naiz.eus/info/noticia/20261220/fallece-una-mujer-de-82-anos-en-un-incendio-en-una-vivienda-de-irunea",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/229/news_landscape/bomberos.jpg",
+   "date": "2026-12-20T09:14:00+00:00"
+  },
   {
    "lang": "es",
    "source": "Naiz",
@@ -60,18 +76,26 @@
   {
    "lang": "es",
    "source": "El País",
+   "title": "Necesitamos un contrato social para acabar con el hambre infantil",
+   "link": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e",
+   "date": "2026-12-20T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
    "title": "La inteligencia artificial, del despegue a los ciberataques",
    "link": "https://elpais.com/economia/negocios/2026-12-20/la-inteligencia-artificial-del-despegue-a-los-ciberataques.html",
    "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
    "date": "2026-12-20T04:30:00+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "Necesitamos un contrato social para acabar con el hambre infantil",
-   "link": "https://elpais.com/economia/negocios/2026-12-20/necesitamos-un-contrato-social-para-acabar-con-el-hambre-infantil.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ZUYWHG7S6JCHVJJP5IAHLQKOWU.jpg?auth=3992b5b54feefcef688b94027ddc6e21fa34e14ab3b5be654ee957dba9574b9e",
-   "date": "2026-12-20T04:30:00+00:00"
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+   "date": "2026-12-20T00:40:33+00:00"
   },
   {
    "lang": "es",
@@ -115,27 +139,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-   "date": "2026-12-18T07:48:21+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "image": "",
    "date": "2026-12-18T03:58:03+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
-   "date": "2026-12-18T00:42:47+00:00"
   },
   {
    "lang": "en",
