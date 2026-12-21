@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Qué es el Euríbor y cómo afecta a tu hipoteca</title>
-<meta name="description" content="Qué es el Euríbor, qué es el Euríbor hipotecario, a cuánto está hoy y cómo afecta a una hipoteca variable. Explicado paso a paso con datos del BCE.">
+<meta name="description" content="Qué es el Euríbor, cómo se calcula, a cuánto está hoy, por qué sube o baja y cuánto cambia tu cuota. Con datos mensuales de 2021 a 2026 y un caso real.">
 <link rel="canonical" href="https://ondexi.com/guias/euribor">
 <link rel="alternate" hreflang="en" href="https://ondexi.com/en/guides/euribor">
 <link rel="stylesheet" href="../style.css">
@@ -24,14 +24,13 @@
 </div></header>
 <main class="wrap page">
 <p class="crumb"><a href="./">← Todas las guías</a></p>
-<h1>Qué es el Euríbor</h1>
-<p class="lead">El Euríbor es el tipo de interés medio al que los principales bancos europeos se prestan dinero entre sí. Es la referencia que se usa en muchas hipotecas en España.</p>
-<p>En pocas palabras: <b>el Euríbor es el índice que, sumado al diferencial del banco, fija el interés de una hipoteca variable</b>. Más abajo tienes el valor actualizado. Si quieres ver el efecto en euros, mira <a href="euribor-e-hipoteca">cómo afecta el Euríbor a tu hipoteca</a>.</p>
+<h1>Qué es el Euríbor y cómo afecta a tu hipoteca</h1>
+<p class="lead"><b>El Euríbor es el tipo de interés medio al que los principales bancos europeos se prestan dinero entre sí.</b> En España es el índice de referencia de la mayoría de hipotecas variables: tu interés es el Euríbor más el diferencial que pactaste con el banco.</p>
 <div class="card" id="euribor-now" hidden>
 <div class="note">Euríbor a 12 meses</div>
 <div style="font-size:2rem;font-weight:800;line-height:1.2"><span id="eu-val"></span> <span id="eu-date" class="note" style="font-weight:400"></span></div>
 <p class="note" id="eu-hist" style="margin:8px 0 0"></p>
-<p class="note" style="margin:6px 0 0">Fuente: Banco Central Europeo. Dato orientativo.</p>
+<p class="note" style="margin:6px 0 0">Fuente: datos estadísticos del BCE. Orientativo.</p>
 </div>
 <script>
 (function(){var box=document.getElementById("euribor-now");if(!box)return;
@@ -44,39 +43,42 @@ document.getElementById("eu-date").textContent=dt;
 if(it.monthly&&it.monthly.length){document.getElementById("eu-hist").textContent="Medias mensuales: "+it.monthly.slice(-6).map(function(m){return m.month+" "+f(m.value)}).join(" · ")}
 box.hidden=false}).catch(function(){})})();
 </script>
-<h2>Qué significa el nombre</h2>
-<p>Euríbor viene del inglés <i>Euro Interbank Offered Rate</i>: tipo de oferta en el mercado interbancario del euro. Se publica para distintos plazos, y el más usado en las hipotecas es el de 12 meses.</p>
-<h2>Cómo afecta a una hipoteca variable</h2>
-<p>En una hipoteca variable, el interés que pagas se calcula así:</p>
-<p class="formula"><b>Interés = Euríbor + diferencial</b></p>
-<p>El diferencial es un porcentaje fijo que pone el banco. Por ejemplo, con un diferencial del 1 %:</p>
-<ul>
-<li>Si el Euríbor está en el 3 %, pagas un 4 %.</li>
-<li>Si el Euríbor baja al 2 %, pagas un 3 %.</li>
-</ul>
-<p>El tipo se revisa cada cierto tiempo, normalmente cada 6 o 12 meses. Entre revisiones, tu cuota no cambia.</p>
-<h2>Y si tengo hipoteca fija</h2>
-<p>En una hipoteca de tipo fijo, el interés está pactado desde el principio y el Euríbor no cambia tu cuota. Las hipotecas mixtas combinan un periodo fijo inicial y uno variable después.</p>
-<h2>Por qué sube o baja</h2>
-<p>El Euríbor depende sobre todo de las decisiones del Banco Central Europeo sobre los tipos de interés y de lo que el mercado espera que haga. Cuando se espera que los tipos suban, el Euríbor suele subir antes. Puede incluso ser negativo: lo estuvo durante varios años, hasta 2022.</p>
-<h2>Dónde consultarlo</h2>
-<p>Se publica a diario y lo recogen las principales webs económicas. Si tienes hipoteca variable, mira en tu contrato cuándo se revisa y con qué plazo del Euríbor se calcula.</p>
-<div class="card sum"><b>En resumen</b><p>El Euríbor es el tipo de referencia en Europa. En una hipoteca variable, pagas Euríbor más un diferencial, así que si él sube o baja, tu cuota cambia en la siguiente revisión.</p></div>
-<p class="note">Contenido informativo y educativo. No es asesoramiento financiero.</p>
+<div class="card sum"><b>Lo esencial</b><ul><li>Se publica cada día hábil, para varios plazos. El que usan las hipotecas es el de <b>12 meses</b>.</li><li>No es lo que cobra tu banco: es el índice. Tu interés es <b>Euríbor + diferencial</b>.</li><li>Tu cuota solo cambia en cada <b>revisión</b> (normalmente cada 6 o 12 meses), no cada día.</li><li>Con 150.000 € a 25 años, cada punto de Euríbor cambia la cuota en unos <b>75–85 € al mes</b>.</li></ul></div>
+<h2>Cómo se calcula el Euríbor</h2>
+<p>Lo calcula y publica EMMI, el Instituto Europeo de Mercados Monetarios, a partir de datos que le envía un panel de bancos europeos. Desde 2019 usa una metodología «híbrida»: parte de operaciones reales de préstamo entre bancos y solo recurre a otros datos cuando no hay suficientes. El nombre viene del inglés <i>Euro Interbank Offered Rate</i>. Se publica para varios plazos (1 semana, 1, 3, 6 y 12 meses), y el de 12 meses es el más usado en hipotecas.</p>
+<h2>Euríbor y tipos del BCE: no son lo mismo</h2>
+<p>El Banco Central Europeo fija los tipos oficiales: el precio al que presta a los bancos. El Euríbor refleja lo que los bancos se cobran entre sí a un plazo concreto, y por eso incorpora lo que el mercado espera que haga el BCE. Si se espera que los tipos suban, el Euríbor suele subir antes. Están relacionados, pero no son el mismo número.</p>
+<h2>Cómo ha cambiado: de negativo a más del 4 %</h2>
+<p>Las medias mensuales del Euríbor a 12 meses fueron negativas hasta marzo de 2022 y positivas desde abril. Estas son algunas fechas:</p>
+<div class="tbl"><table><thead><tr><th>Mes</th><th>Euríbor a 12 meses (media mensual)</th></tr></thead><tbody><tr><td>Diciembre de 2021</td><td>−0,502 %</td></tr><tr><td>Diciembre de 2022</td><td>3,018 %</td></tr><tr><td>Diciembre de 2023</td><td>3,679 %</td></tr><tr><td>Diciembre de 2024</td><td>2,436 %</td></tr><tr><td>Diciembre de 2025</td><td>2,267 %</td></tr><tr><td>Noviembre de 2026</td><td>3,314 %</td></tr></tbody></table></div>
+<p>El máximo de esa serie fue de 4,160 % en octubre de 2023. Ves el historial completo en <a href="euribor-hoy">Euríbor hoy: valor e historial</a>.</p>
+<h2>Cuánto cambia tu cuota por cada punto del Euríbor</h2>
+<p>Con una hipoteca de 150.000 € a 25 años y un diferencial del 1 %, esta es la cuota mensual para distintos niveles del Euríbor:</p>
+<div class="tbl"><table><thead><tr><th>Euríbor</th><th>Interés (con 1 % de diferencial)</th><th>Cuota mensual</th><th>Subida por cada punto</th></tr></thead><tbody><tr><td>1 %</td><td>2 %</td><td>635,78 €</td><td>—</td></tr><tr><td>2 %</td><td>3 %</td><td>711,32 €</td><td>+75,54 €</td></tr><tr><td>3 %</td><td>4 %</td><td>791,76 €</td><td>+80,44 €</td></tr><tr><td>4 %</td><td>5 %</td><td>876,89 €</td><td>+85,13 €</td></tr></tbody></table></div>
+<p>Fíjate en que la subida es algo mayor cuanto más alto está el tipo. Puedes probar tus propios importes en la <a href="../calculadoras/hipoteca">calculadora de hipoteca</a>.</p>
+<h2>Un caso real: la misma hipoteca firmada en enero de 2021</h2>
+<p>Con 150.000 € a 25 años y un diferencial del 1 %, la cuota habría empezado en <b>531,74 €</b>. Tras la revisión de enero de 2023 pasó a <b>794,95 €</b> (un 49 % más en un año), llegó a <b>814,88 €</b> en enero de 2024 y en enero de 2026 era de <b>720,91 €</b>. Puedes reproducir este caso, y probar el tuyo, en el <a href="../calculadoras/hipoteca-euribor-historico">simulador con el Euríbor real desde 2021</a>.</p>
+<h2>Errores habituales con el Euríbor</h2>
+<ul><li><b>Pensar que tu cuota cambia cada día.</b> Cambia solo en cada revisión. Entre una y otra, la cuota se mantiene aunque el Euríbor se mueva.</li><li><b>Mirar el valor equivocado.</b> Muchos contratos usan la media de un mes concreto, no el dato de un día. Mira en el tuyo cuál se toma y con qué desfase.</li><li><b>Olvidar el diferencial.</b> El Euríbor es solo una parte del interés: la otra es el diferencial pactado, que puede depender de bonificaciones (nómina, seguros).</li><li><b>Confundirlo con el tipo del BCE.</b> Están relacionados, pero son distintos.</li><li><b>Dar por hecho que seguirá igual.</b> En menos de dos años pasó de negativo a más del 4 %. Conviene que la cuota quepa con margen.</li></ul>
+<h2>Y si tengo hipoteca fija o mixta</h2>
+<p>En una hipoteca de tipo fijo el interés está pactado desde el principio y el Euríbor no cambia tu cuota. La mixta combina un periodo fijo inicial y otro variable después. Para comparar con calma, mira <a href="hipoteca-fija-variable-mixta">hipoteca fija, variable o mixta</a>.</p>
+<p class="note">Contenido informativo y educativo. No es asesoramiento financiero. Última revisión: 21 de diciembre de 2026. Datos mensuales hasta noviembre de 2026.</p>
 <h2>Preguntas frecuentes</h2>
-<h3>¿Qué es el Euríbor?</h3>
-<p>Es el tipo de interés medio al que los principales bancos europeos se prestan dinero entre sí. Se publica para varios plazos (1 semana, 1, 3, 6 y 12 meses). Sirve de referencia para muchos préstamos, sobre todo las hipotecas variables.</p>
 <h3>¿Qué es el Euríbor hipotecario?</h3>
 <p>Es el Euríbor a <b>12 meses</b>, el plazo que usa la mayoría de hipotecas variables. En muchos contratos se toma la media de un mes concreto, así que conviene mirar en tu contrato qué valor se usa en la revisión.</p>
 <h3>¿A cuánto está el Euríbor hoy?</h3>
-<p>El último dato aparece en el cuadro de arriba y en la página <a href="euribor-hoy">Euríbor hoy: valor actual e historial</a>, con la evolución mes a mes.</p>
+<p>El último dato aparece en el cuadro de arriba y en <a href="euribor-hoy">Euríbor hoy: valor actual e historial</a>. La media de noviembre de 2026 fue de 3,314 %.</p>
+<h3>¿Puede ser negativo el Euríbor?</h3>
+<p>Sí. Las medias mensuales del Euríbor a 12 meses fueron negativas durante años, hasta marzo de 2022. Con un diferencial positivo, el interés de la hipoteca solía seguir siendo positivo.</p>
 <h3>¿Cada cuánto se revisa la hipoteca?</h3>
-<p>Lo habitual es cada 6 o 12 meses, según tu contrato. Hasta la siguiente revisión, la cuota no cambia. Puedes ver ejemplos en euros en <a href="euribor-e-hipoteca">cómo afecta el Euríbor a tu hipoteca</a> o probar tus números en la <a href="../calculadoras/hipoteca">calculadora de hipoteca</a>.</p>
+<p>Lo habitual es cada 6 o 12 meses, según tu contrato. Hasta la siguiente revisión, la cuota no cambia. Si quieres ver ejemplos en euros, lee <a href="euribor-e-hipoteca">cómo afecta el Euríbor a tu hipoteca</a>.</p>
+<h3>¿Me conviene amortizar si sube el Euríbor?</h3>
+<p>Depende de tu liquidez y de tus alternativas. Puedes comparar reducir cuota o plazo en la <a href="../calculadoras/amortizacion-anticipada">calculadora de amortización anticipada</a>.</p>
 <h2>Fuentes y referencias</h2>
 <ul><li><a href="https://www.emmi-benchmarks.eu/benchmarks/euribor/" target="_blank" rel="noopener">EMMI: sobre el Euríbor</a>: El organismo que administra y publica el Euríbor.</li><li><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html" target="_blank" rel="noopener">Banco Central Europeo: tipos de interés oficiales</a>: Los tipos de interés clave del BCE.</li><li><a href="https://clientebancario.bde.es/pcb/es/" target="_blank" rel="noopener">Banco de España: Portal del Cliente Bancario</a>: Guías y explicaciones sobre hipotecas, préstamos, depósitos y TAE.</li></ul>
-<p class="note">Enlaces a fuentes oficiales para ampliar y contrastar la información. Los datos y las normas cambian: consulta siempre la fuente.</p>
+<p class="note">Las medias mensuales de la tabla se han contrastado en dos recopilaciones públicas de la serie oficial (coinciden con diferencias de milésimas). Las cuotas son cálculos propios con el sistema de cuota constante. Consulta siempre la fuente.</p>
 <h2>Sigue aprendiendo</h2>
-<div class="grid"><a class="card guide" href="euribor-hoy"><h3>Euríbor hoy: valor e historial</h3></a><a class="card guide" href="euribor-e-hipoteca"><h3>Cómo afecta el Euríbor a tu hipoteca</h3></a><a class="card guide" href="bce-tipos-de-interes"><h3>El BCE y los tipos de interés</h3></a><a class="card guide" href="fondos-indexados"><h3>Fondos indexados para principiantes</h3></a><a class="card guide" href="pib"><h3>Qué es el PIB</h3></a></div>
+<div class="grid"><a class="card guide" href="euribor-hoy"><h3>Euríbor hoy: valor e historial</h3></a><a class="card guide" href="euribor-e-hipoteca"><h3>Cómo afecta el Euríbor a tu hipoteca</h3></a><a class="card guide" href="../calculadoras/hipoteca-euribor-historico"><h3>Simulador con el Euríbor real</h3></a><a class="card guide" href="bce-tipos-de-interes"><h3>El BCE y los tipos de interés</h3></a></div>
 </main>
 <footer><div class="wrap"><div class="fl"><a href="../privacidad">Privacidad</a><a href="../aviso-legal">Aviso legal</a><a href="../sobre-ondexi">Sobre Ondexi</a><a href="../contacto">Contacto</a></div>© Ondexi</div></footer>
 </body>
