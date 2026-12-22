@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-22T04:34:46.133474+00:00",
+ "updated": "2026-12-22T13:03:05.838205+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "date": "2026-12-22T12:47:12+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+   "date": "2026-12-22T11:56:42+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "UK government borrows less than expected in November",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+   "date": "2026-12-22T10:32:49+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-22T10:12:07+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "La «saneada» situación financiera del Ayuntamiento de Iruñea, destacada por Comptos",
+   "link": "https://www.naiz.eus/info/noticia/20261222/la-saneada-situacion-financiera-del-ayuntamiento-de-irunea-destacada-por-comptos",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/893/news_landscape/irunea.jpg",
+   "date": "2026-12-22T08:48:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-22T07:28:17+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
+   "link": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f",
+   "date": "2026-12-22T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Lakua aprueba otro «presupuesto récord» del que no utilizará casi 800 millones",
+   "link": "https://www.naiz.eus/info/noticia/20261222/lakua-aprueba-otro-presupuesto-record-del-que-no-utilizara-casi-800-millones",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/794/news_landscape/1222_EG_PRESUS.jpg",
+   "date": "2026-12-22T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "China eclipsará a Japón en la repatriación de capitales",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2W77DZWUWJIMNIW5P6DN6HFCAE.jpg?auth=d9f9113a105503f95975d63a7dd150a3abcb94c9dd757c5a2ce1ee0ca6df30fc",
+   "date": "2026-12-22T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Patada hacia adelante para las ayudas energéticas",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/IRXYAPTPVJI7BB7ZSKAZH7CIUU.jpg?auth=b788ae1ea0d9cad0158870b5fde7505277752fd1aa35846c859624cc172c6d2f",
+   "date": "2026-12-22T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: las telecos de ambos lados del Atlántico se protegen ante Musk",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/CUKR624CIJMHJEBGLJGKSMDWJ4.jpg?auth=b53bca8d44f2a8d2a1f6e2fff367d757d592c35ee3487e4604e05eb6ffa84028",
+   "date": "2026-12-22T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La infraestructura invisible que está transformando la construcción",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-22/la-infraestructura-invisible-que-esta-transformando-la-construccion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2RUH5XCNTFMIRHA2SVYVPKL4BQ.jpg?auth=039a6a6a5b81ceae18358def15da7e5d5337e30153c4e0cce23d9bd60307fca4",
+   "date": "2026-12-22T04:40:00+00:00"
+  },
   {
    "lang": "es",
    "source": "El País",
@@ -20,18 +116,26 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-   "link": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UKIT4V3ZFJFFXIFNM4B73NXMJY.jpg?auth=517b8e2ced682e1c3171810ea570f105ab8d6787f2be4440128549c4dcd95cf1",
-   "date": "2026-12-22T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "Gerard Llobet se perfila como candidato al nuevo puesto de economista jefe de la CNMC",
    "link": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
    "image": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48",
    "date": "2026-12-22T04:15:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Filippo Tommaso Marinetti, ‘Futurismo’ izeneko abangoardiaren sortzailea eta faxismoaren ‘aita’",
+   "link": "https://gaur8.naiz.eus/info_gaur8/20261222/filippo-tommaso-marinetti-futurismoa-abangoardiaren-sortzailea-eta-faxismoaren-aita",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/908/news_landscape/futurismo.jpg",
+   "date": "2026-12-22T04:00:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-22T03:30:59+00:00"
   },
   {
    "lang": "en",
@@ -52,106 +156,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-   "date": "2026-12-22T01:35:15+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
    "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
    "date": "2026-12-22T00:01:13+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-   "date": "2026-12-21T22:46:57+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-   "date": "2026-12-21T20:46:23+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Sabalza asume que no supieron explicar el presupuesto y que buscarán refuerzos de calidad",
-   "link": "https://www.naiz.eus/info/noticia/20261221/sabalza-asume-que-no-supieron-explicar-el-presupuesto-y-que-buscaran-refuerzos-de-calidad",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/768/news_landscape/Osasuna-Comida.jpg",
-   "date": "2026-12-21T15:37:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Araba aprueba presupuestos y medidas fiscales con el sí de Elkarrekin a PNV y PSE",
-   "link": "https://www.naiz.eus/info/noticia/20261221/araba-aprueba-presupuestos-y-medidas-fiscales-con-el-si-de-elkarrekin-a-pnv-y-pse",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/725/news_landscape/david.jpg",
-   "date": "2026-12-21T13:32:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Los europeos tenemos mucho que perder",
-   "link": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99",
-   "date": "2026-12-21T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "¿También romperá Feijóo la UE cuando se lo exija Vox?",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-21/tambien-rompera-feijoo-la-ue-cuando-se-lo-exija-vox.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ZGOOTL345VA3PGIJOSWADQJUUA.jpg?auth=4941e5f02ed2278e3673759b19718d78523377ceaf3d99497941c90c84789a00",
-   "date": "2026-12-21T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La IA no se queda sin chips, el desafío es la electrificación",
-   "link": "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/XMEE67QCBBDNNP6UNIK2BL5NPA.jpg?auth=36a61327a6e51bc1149037df18db31d0dc3355dbe370bc0f0b002285c88af6c9",
-   "date": "2026-12-21T04:25:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-   "date": "2026-12-21T00:43:14+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "We're optimistic about the new Spanish government",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-   "date": "2026-12-21T00:27:51+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-   "date": "2026-12-20T20:05:13+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Elizabeth Holmes, un personaje de película en Silicon Valley",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-20/elizabeth-holmes-un-personaje-de-pelicula-en-silicon-valley.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/CZNODQ6V4BDGHDHGI6WJKPBJXY.jpg?auth=8daafe0221134b03658486ec31d90fc96f42025a29a3e73eefd4394bc8ccf5b7",
-   "date": "2026-12-20T04:40:00+00:00"
   },
   {
    "lang": "en",
