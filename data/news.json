@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-22T13:03:05.838205+00:00",
+ "updated": "2026-12-22T20:36:35.564530+00:00",
  "items": [
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-22T15:02:11+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "China and EU criticise US move to restrict AI chip exports",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-   "date": "2026-12-22T12:47:12+00:00"
+   "date": "2026-12-22T14:38:28+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
+   "link": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MFBOIAD47NGOVLG75BYVSCORFI.jpg?auth=43a75a69da7d6522b292057eadbc9db7c44c03141c8fbabe78224825ffccb85f",
+   "date": "2026-12-22T14:06:42+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Un trabajador fallece en Ormaiztegi por un accidente laboral no traumático",
+   "link": "https://www.naiz.eus/info/noticia/20261222/un-trabajador-fallece-en-haritek-welding-en-ormaiztegi-en-un-accidente-no-traumatico",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/925/news_landscape/LanIstripuak_Archivo.jpg",
+   "date": "2026-12-22T12:48:00+00:00"
   },
   {
    "lang": "en",
@@ -34,14 +58,6 @@
    "date": "2026-12-22T10:12:07+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "La «saneada» situación financiera del Ayuntamiento de Iruñea, destacada por Comptos",
-   "link": "https://www.naiz.eus/info/noticia/20261222/la-saneada-situacion-financiera-del-ayuntamiento-de-irunea-destacada-por-comptos",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/893/news_landscape/irunea.jpg",
-   "date": "2026-12-22T08:48:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
@@ -56,14 +72,6 @@
    "link": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
    "image": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f",
    "date": "2026-12-22T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Lakua aprueba otro «presupuesto récord» del que no utilizará casi 800 millones",
-   "link": "https://www.naiz.eus/info/noticia/20261222/lakua-aprueba-otro-presupuesto-record-del-que-no-utilizara-casi-800-millones",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/794/news_landscape/1222_EG_PRESUS.jpg",
-   "date": "2026-12-22T04:45:00+00:00"
   },
   {
    "lang": "es",
@@ -100,14 +108,6 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Nagel, Knot o Coeuré... Europa busca amarrar el sustituto de Hernández de Cos en el BIS",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-22/nagel-knot-o-coeure-europa-busca-amarrar-el-sustituto-de-hernandez-de-cos-en-el-bis.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/7FWA4VD7LNAVTLYLYBTGU75XHE.jpg?auth=b4427a69ac46086d3c42abfb944d98bc1a68cb256bad761f2f129aa7733bdf50",
-   "date": "2026-12-22T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "Glovo reparte problemas de competencia",
    "link": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
    "image": "https://imagenes.elpais.com/resizer/v2/GAFQYDSVL5G4LHPJSRE45BEJUI.jpg?auth=fad2a7f8c4855b68e58e2f37c03dbb2ba0ca8e44aa2c58c319d833437dcc07ec",
@@ -120,22 +120,6 @@
    "link": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
    "image": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48",
    "date": "2026-12-22T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Filippo Tommaso Marinetti, ‘Futurismo’ izeneko abangoardiaren sortzailea eta faxismoaren ‘aita’",
-   "link": "https://gaur8.naiz.eus/info_gaur8/20261222/filippo-tommaso-marinetti-futurismoa-abangoardiaren-sortzailea-eta-faxismoaren-aita",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/908/news_landscape/futurismo.jpg",
-   "date": "2026-12-22T04:00:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-22T03:30:59+00:00"
   },
   {
    "lang": "en",
