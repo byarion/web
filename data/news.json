@@ -1,13 +1,77 @@
 {
- "updated": "2026-12-21T22:16:54.548624+00:00",
+ "updated": "2026-12-22T04:34:46.133474+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Nagel, Knot o Coeuré... Europa busca amarrar el sustituto de Hernández de Cos en el BIS",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-22/nagel-knot-o-coeure-europa-busca-amarrar-el-sustituto-de-hernandez-de-cos-en-el-bis.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7FWA4VD7LNAVTLYLYBTGU75XHE.jpg?auth=b4427a69ac46086d3c42abfb944d98bc1a68cb256bad761f2f129aa7733bdf50",
+   "date": "2026-12-22T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Glovo reparte problemas de competencia",
+   "link": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/GAFQYDSVL5G4LHPJSRE45BEJUI.jpg?auth=fad2a7f8c4855b68e58e2f37c03dbb2ba0ca8e44aa2c58c319d833437dcc07ec",
+   "date": "2026-12-22T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+   "link": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/UKIT4V3ZFJFFXIFNM4B73NXMJY.jpg?auth=517b8e2ced682e1c3171810ea570f105ab8d6787f2be4440128549c4dcd95cf1",
+   "date": "2026-12-22T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Gerard Llobet se perfila como candidato al nuevo puesto de economista jefe de la CNMC",
+   "link": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48",
+   "date": "2026-12-22T04:15:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+   "date": "2026-12-22T02:55:57+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "image": "",
+   "date": "2026-12-22T02:48:32+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-   "date": "2026-12-21T21:43:20+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+   "date": "2026-12-22T01:35:15+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+   "date": "2026-12-22T00:01:13+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+   "date": "2026-12-21T22:46:57+00:00"
   },
   {
    "lang": "en",
@@ -19,27 +83,11 @@
   },
   {
    "lang": "es",
-   "source": "El País",
-   "title": "El Santander rebaja otra vez el ERE en las filiales tecnológicas hasta los 1.730 empleados",
-   "link": "https://cincodias.elpais.com/companias/2026-12-21/el-santander-rebaja-otra-vez-el-ere-en-las-filiales-tecnologicas-hasta-los-1730-empleados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ANFOKHC2LZN5VHDCYBBIRPYAKQ.jpg?auth=0b7aeae07d9aaa70a9f4ce123bba0daacbc9b05825ac4369df72308d2a9608a2",
-   "date": "2026-12-21T19:44:37+00:00"
-  },
-  {
-   "lang": "es",
    "source": "Naiz",
    "title": "Sabalza asume que no supieron explicar el presupuesto y que buscarán refuerzos de calidad",
    "link": "https://www.naiz.eus/info/noticia/20261221/sabalza-asume-que-no-supieron-explicar-el-presupuesto-y-que-buscaran-refuerzos-de-calidad",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/768/news_landscape/Osasuna-Comida.jpg",
    "date": "2026-12-21T15:37:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-   "date": "2026-12-21T14:53:39+00:00"
   },
   {
    "lang": "es",
@@ -48,54 +96,6 @@
    "link": "https://www.naiz.eus/info/noticia/20261221/araba-aprueba-presupuestos-y-medidas-fiscales-con-el-si-de-elkarrekin-a-pnv-y-pse",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/725/news_landscape/david.jpg",
    "date": "2026-12-21T13:32:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-   "link": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
-   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261221/1251913_145248_video_1800.mp4",
-   "date": "2026-12-21T12:53:10+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Aprobado el presupuesto de la CAV con el voto de PNV y PSE y la abstención de EH Bildu",
-   "link": "https://www.naiz.eus/info/noticia/20261221/aprobado-el-presupuesto-de-la-cav-con-el-voto-de-pnv-y-pse-y-la-abstencion-de-eh-bildu",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/671/news_landscape/PLENO.jpg",
-   "date": "2026-12-21T11:50:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "South East Water shareholders exploring possible sale",
-   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
-   "date": "2026-12-21T10:50:14+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Más de la mitad de los contratos firmados desde que hay topes al alquiler incumplen la ley",
-   "link": "https://elpais.com/espana/catalunya/2026-12-21/mas-de-la-mitad-de-los-contratos-firmados-desde-que-hay-topes-al-alquiler-incumplen-la-ley.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/G3Q3W5NTCFLU3HJA2Z6ALQO7SU.jpg?auth=0f400a6624477e058d58c06fbe5cd12dca342b2539385423219547ad44264382",
-   "date": "2026-12-21T07:00:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Controversial park homes fee could be scrapped",
-   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5457/live/63e953c0-fb05-11f1-a65e-c357c97eeb8b.jpg",
-   "date": "2026-12-21T05:59:06+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
-   "link": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936",
-   "date": "2026-12-21T04:45:01+00:00"
   },
   {
    "lang": "es",
@@ -208,14 +208,6 @@
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
    "image": "",
    "date": "2026-12-15T17:00:32+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "image": "",
-   "date": "2026-12-15T15:45:12+00:00"
   },
   {
    "lang": "es",
