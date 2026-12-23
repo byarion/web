@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-23T00:50:39.652018+00:00",
+ "updated": "2026-12-23T09:16:23.582584+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+   "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac",
+   "date": "2026-12-23T09:05:44+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "El activista Maputxe solicita atención médica en su noveno día en huelga de hambre en Leioa",
+   "link": "https://www.naiz.eus/info/noticia/20261223/el-activista-maputxe-solicita-atencion-medico-en-su-noveno-dia-en-huelga-de-hambre",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/081/news_landscape/etx_250712_999249.jpg",
+   "date": "2026-12-23T08:15:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "image": "",
+   "date": "2026-12-23T05:07:39+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+   "link": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7",
+   "date": "2026-12-23T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los robots estadounidenses superarán a los chinos en 2027",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-23/los-robots-estadounidenses-superaran-a-los-chinos-en-2027.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/MUE2H3NENFLVPCD3TKAB5QCQVQ.jpg?auth=8548471b4bddbd6e82161eb984be5ac440c85fa19729c4a51b07d660b16fde89",
+   "date": "2026-12-23T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las reestructuraciones que vienen en 2027",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-23/las-reestructuraciones-que-vienen-en-2027.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/566WSGP35FICPP5I6CEL3ZF6QM.jpg?auth=fb5353c4393cafa5dfaeb79fefc14e148fd9ea7e030649eaab54f431bf8849f0",
+   "date": "2026-12-23T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La independencia energética de Europa no debería ser utópica",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-23/la-independencia-energetica-de-europa-no-deberia-ser-utopica.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/ZFOFSSOLZFLAZLRJWFL2NJONC4.jpg?auth=0634f5021ef75919fdb29d0e7468bfc3ad53426b1572c09b8e5df3978d4a9ce7",
+   "date": "2026-12-23T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Lecciones europeas de las ‘nudify apps’: el ‘caso Grok’",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/M5NGA2QIVFIQHJZGLT5TSBWB3I.jpg?auth=8f82efe0c406eb5849fc62ab44705738ba453bf74638dcb2f1b91bbe78002e3c",
+   "date": "2026-12-23T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/3ZRVTVOHHFE5HLLLIQKO5NRXWU.jpg?auth=c404b9da55226780c9f971dca9cb3ff1e43e7a8e46670c6372eab2b6af63189b",
+   "date": "2026-12-23T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
+   "link": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/EMSJOECCTZFCRAAQK7G7TLJHWQ.jpg?auth=ce16c2f59d8c659389e3e1da2684d24a9cf859767a59a5d63e2a82aba0ee09dd",
+   "date": "2026-12-23T04:30:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-23T03:03:02+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -26,22 +114,6 @@
    "date": "2026-12-22T14:38:28+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Congreso convalida una batería de medidas sociales y el impuesto a la banca en el último día de legislatura",
-   "link": "https://elpais.com/economia/2026-12-22/el-congreso-convalida-una-bateria-de-medidas-sociales-y-el-impuesto-a-la-banca-en-el-ultimo-dia-de-legislatura.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/MFBOIAD47NGOVLG75BYVSCORFI.jpg?auth=43a75a69da7d6522b292057eadbc9db7c44c03141c8fbabe78224825ffccb85f",
-   "date": "2026-12-22T14:06:42+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Un trabajador fallece en Ormaiztegi por un accidente laboral no traumático",
-   "link": "https://www.naiz.eus/info/noticia/20261222/un-trabajador-fallece-en-haritek-welding-en-ormaiztegi-en-un-accidente-no-traumatico",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/925/news_landscape/LanIstripuak_Archivo.jpg",
-   "date": "2026-12-22T12:48:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Roblox sued for 'empty promises' over child safety",
@@ -60,74 +132,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-22T10:12:07+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-22T07:28:17+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
-   "link": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/T2I5T5AMOH3OZRYJLI6M6ECLQ4.jpg?auth=abbf6a9e973cb21cc098515bce49352c705208f548b3df7b110f63226ff59d4f",
-   "date": "2026-12-22T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "China eclipsará a Japón en la repatriación de capitales",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-22/china-eclipsara-a-japon-en-la-repatriacion-de-capitales.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2W77DZWUWJIMNIW5P6DN6HFCAE.jpg?auth=d9f9113a105503f95975d63a7dd150a3abcb94c9dd757c5a2ce1ee0ca6df30fc",
-   "date": "2026-12-22T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Patada hacia adelante para las ayudas energéticas",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-22/patada-hacia-adelante-para-las-ayudas-energeticas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/IRXYAPTPVJI7BB7ZSKAZH7CIUU.jpg?auth=b788ae1ea0d9cad0158870b5fde7505277752fd1aa35846c859624cc172c6d2f",
-   "date": "2026-12-22T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: las telecos de ambos lados del Atlántico se protegen ante Musk",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-22/las-claves-las-telecos-de-ambos-lados-del-atlantico-se-protegen-ante-musk.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/CUKR624CIJMHJEBGLJGKSMDWJ4.jpg?auth=b53bca8d44f2a8d2a1f6e2fff367d757d592c35ee3487e4604e05eb6ffa84028",
-   "date": "2026-12-22T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La infraestructura invisible que está transformando la construcción",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-22/la-infraestructura-invisible-que-esta-transformando-la-construccion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/2RUH5XCNTFMIRHA2SVYVPKL4BQ.jpg?auth=039a6a6a5b81ceae18358def15da7e5d5337e30153c4e0cce23d9bd60307fca4",
-   "date": "2026-12-22T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Glovo reparte problemas de competencia",
-   "link": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/GAFQYDSVL5G4LHPJSRE45BEJUI.jpg?auth=fad2a7f8c4855b68e58e2f37c03dbb2ba0ca8e44aa2c58c319d833437dcc07ec",
-   "date": "2026-12-22T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Gerard Llobet se perfila como candidato al nuevo puesto de economista jefe de la CNMC",
-   "link": "https://cincodias.elpais.com/companias/2026-12-22/gerard-llobet-se-perfila-como-candidato-al-nuevo-puesto-de-economista-jefe-de-la-cnmc.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48",
-   "date": "2026-12-22T04:15:00+00:00"
   },
   {
    "lang": "en",
@@ -192,14 +200,6 @@
    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
    "image": "",
    "date": "2026-12-16T01:30:39+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "The economy isn't doing Main Street many favors",
-   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "image": "",
-   "date": "2026-12-15T17:00:32+00:00"
   },
   {
    "lang": "es",
