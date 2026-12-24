@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T18:18:55.693806+00:00",
+ "updated": "2026-12-24T00:58:15.767864+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US-China trade truce extended by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "date": "2026-12-24T00:39:29+00:00"
+  },
   {
    "lang": "es",
    "source": "Naiz",
@@ -108,9 +116,9 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Lecciones europeas de las ‘nudify apps’: el ‘caso Grok’",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/M5NGA2QIVFIQHJZGLT5TSBWB3I.jpg?auth=8f82efe0c406eb5849fc62ab44705738ba453bf74638dcb2f1b91bbe78002e3c",
+   "title": "Las claves: deficiencias regulatorias en vivienda a la espera del nuevo paradigma",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-23/las-claves-deficiencias-regulatorias-en-vivienda-a-la-espera-del-nuevo-paradigma.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/4WMC76VJFNBOBBCL2K4LVYIVKI.jpg?auth=6d9a36cd6d6cb5a9bb58e1ebbb09767ee124ed84cd0619c3c373826886fb3923",
    "date": "2026-12-23T04:40:00+00:00"
   },
   {
@@ -144,14 +152,6 @@
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
    "date": "2026-12-22T14:38:28+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "UK government borrows less than expected in November",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
-   "date": "2026-12-22T10:32:49+00:00"
   },
   {
    "lang": "en",
