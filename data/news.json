@@ -1,29 +1,85 @@
 {
- "updated": "2026-12-24T00:58:15.767864+00:00",
+ "updated": "2026-12-24T09:34:31.909842+00:00",
  "items": [
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "US-China trade truce extended by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "date": "2026-12-24T00:39:29+00:00"
+   "source": "CNBC Economy",
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "image": "",
+   "date": "2026-12-24T06:41:17+00:00"
   },
   {
    "lang": "es",
    "source": "Naiz",
-   "title": "Fallece un trabajador de 58 años en un accidente laboral no traumático en Pasaia",
-   "link": "https://www.naiz.eus/info/noticia/20261223/fallece-un-trabajador-de-58-anos-en-un-accidente-laboral-no-traumatico-en-pasaia",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/141/news_landscape/Captura_de_Pantalla_2026-12-23_a_las_16.48.45.png",
-   "date": "2026-12-23T15:51:00+00:00"
+   "title": "Los estudiantes nominan primer ministro serbio a un economista",
+   "link": "https://www.naiz.eus/info/noticia/20261224/los-estudiantes-nominan-primer-ministro-serbio-a-un-economista",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/425/news_landscape/6012_1224_mun_serbia.jpg",
+   "date": "2026-12-24T05:03:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "date": "2026-12-24T04:50:47+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-   "link": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KECC4276VVF5DO3ZXSJXNIXJLY.jpg?auth=b71b57f9b746a7a4c2cb247611f4f18021f6e99d861126c02a0e82e11886afee",
-   "date": "2026-12-23T15:49:22+00:00"
+   "title": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+   "link": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/Q6W5IP3X2RPR7IWCGI2WUITM2E.jpg?auth=98d9e7782b6af6e5c93c1ffd346a49e2d8a2aa7db3f4c8bf59f80eb528fdf177",
+   "date": "2026-12-24T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Una mesa de Navidad más cara y con menos platos: “Los sueldos no alcanzan”",
+   "link": "https://elpais.com/economia/2026-12-24/una-mesa-de-navidad-mas-cara-y-con-menos-platos-los-sueldos-no-alcanzan.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2",
+   "date": "2026-12-24T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Balance monetario 2026: entre la euforia tecnológica y la cautela de los bancos centrales",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-24/balance-monetario-2026-entre-la-euforia-tecnologica-y-la-cautela-de-los-bancos-centrales.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5MMZLW6DMZI2HIEUROLOK75H7I.jpg?auth=1c87ba279e74f17f6a763d879d2236d904e1b0080ffd18a078b3098c8f0bff64",
+   "date": "2026-12-24T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "2027: un buen escenario, pero no para cualquier cartera",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-24/2027-un-buen-escenario-pero-no-para-cualquier-cartera.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+   "date": "2026-12-24T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
+   "link": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323",
+   "date": "2026-12-24T04:15:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
+   "link": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936",
+   "date": "2026-12-24T04:15:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "date": "2026-12-24T03:20:17+00:00"
   },
   {
    "lang": "en",
@@ -50,14 +106,6 @@
    "date": "2026-12-23T12:36:17+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "CC OO acusa a Glovo y Uber Eats de reforzar las subcontratas para “obstruir” la huelga de repartidores del día de Navidad",
-   "link": "https://elpais.com/economia/2026-12-23/cc-oo-acusa-a-glovo-y-uber-eats-de-reforzar-las-subcontratas-para-obstruir-la-huelga-de-repartidores-del-dia-de-navidad.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4MDS2MZNNZDILCN4G4K6AGOYDY.jpg?auth=46e936b367f9c5939bcdc5367b1e5845f77762ccba6e066ff3c7d68690570c71",
-   "date": "2026-12-23T10:59:17+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Why new US chip controls will be all but impossible to enforce",
@@ -66,28 +114,12 @@
    "date": "2026-12-23T09:57:01+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-   "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac",
-   "date": "2026-12-23T09:30:18+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "Japan’s megabanks are betting billions on India’s credit boom",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "image": "",
    "date": "2026-12-23T05:07:39+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
-   "link": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7",
-   "date": "2026-12-23T04:45:01+00:00"
   },
   {
    "lang": "es",
@@ -103,22 +135,6 @@
    "title": "Las reestructuraciones que vienen en 2027",
    "link": "https://cincodias.elpais.com/opinion/2026-12-23/las-reestructuraciones-que-vienen-en-2027.html",
    "image": "https://imagenes.elpais.com/resizer/v2/566WSGP35FICPP5I6CEL3ZF6QM.jpg?auth=fb5353c4393cafa5dfaeb79fefc14e148fd9ea7e030649eaab54f431bf8849f0",
-   "date": "2026-12-23T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La independencia energética de Europa no debería ser utópica",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-23/la-independencia-energetica-de-europa-no-deberia-ser-utopica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/ZFOFSSOLZFLAZLRJWFL2NJONC4.jpg?auth=0634f5021ef75919fdb29d0e7468bfc3ad53426b1572c09b8e5df3978d4a9ce7",
-   "date": "2026-12-23T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: deficiencias regulatorias en vivienda a la espera del nuevo paradigma",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-23/las-claves-deficiencias-regulatorias-en-vivienda-a-la-espera-del-nuevo-paradigma.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4WMC76VJFNBOBBCL2K4LVYIVKI.jpg?auth=6d9a36cd6d6cb5a9bb58e1ebbb09767ee124ed84cd0619c3c373826886fb3923",
    "date": "2026-12-23T04:40:00+00:00"
   },
   {
@@ -144,14 +160,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
    "date": "2026-12-22T15:02:11+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-   "date": "2026-12-22T14:38:28+00:00"
   },
   {
    "lang": "en",
@@ -192,14 +200,6 @@
    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
    "image": "",
    "date": "2026-12-17T03:52:12+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "image": "",
-   "date": "2026-12-17T00:01:01+00:00"
   },
   {
    "lang": "es",

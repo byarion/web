@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-24T00:58:17.477143+00:00",
+ "updated": "2026-12-24T09:34:33.611293+00:00",
  "items": [
   {
    "name": "Ibex 35",
    "name_en": "Ibex 35",
-   "price": 19464.3,
-   "change": 1.7023277686339018
+   "price": 19517.7,
+   "change": 0.27434439772653074
   },
   {
    "name": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
    "price": 6241.5,
-   "change": 1.318779361031663
+   "change": 0.0
   },
   {
    "name": "DAX (Alemania)",
    "name_en": "DAX (Germany)",
    "price": 26305.62,
-   "change": 2.0112843142608696
+   "change": 1.409758302761394
   },
   {
    "name": "FTSE 100 (Reino Unido)",
    "name_en": "FTSE 100 (UK)",
-   "price": 10907.42,
-   "change": 1.4313479332310417
+   "price": 10947.33,
+   "change": 0.36607814827554835
   },
   {
    "name": "S&P 500",
@@ -46,44 +46,44 @@
   {
    "name": "Nikkei 225 (Japón)",
    "name_en": "Nikkei 225 (Japan)",
-   "price": 60581.09,
-   "change": -0.7088772854311103
+   "price": 60615.39,
+   "change": 0.6956553902747218
   },
   {
    "name": "Oro (USD)",
    "name_en": "Gold (USD)",
-   "price": 3628.7,
-   "change": 0.5932401209271974
+   "price": 3674.0,
+   "change": 1.530976091545243
   },
   {
    "name": "Petróleo Brent (USD)",
    "name_en": "Brent crude (USD)",
-   "price": 88.31,
-   "change": -5.953143168307932
+   "price": 87.87,
+   "change": -3.066741841240083
   },
   {
    "name": "EUR/USD",
    "name_en": "EUR/USD",
-   "price": 1.0679,
-   "change": -0.22396790128378827
+   "price": 1.0678,
+   "change": -0.2333111012181178
   },
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 43945,
-   "change": -0.8416778176658528
+   "price": 45132,
+   "change": 2.3620206637793983
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1426.99,
-   "change": -0.0220140494515108
+   "price": 1471.34,
+   "change": 3.6228518483569587
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 55.15,
-   "change": -0.4889590356403474
+   "price": 56.63,
+   "change": 2.8825787866834487
   }
  ]
 }
