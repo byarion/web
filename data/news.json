@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24T09:34:31.909842+00:00",
+ "updated": "2026-12-24T17:58:37.051176+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-24T16:40:54+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+   "date": "2026-12-24T15:28:06+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Israel ampliará una colonia en Cisjordania para construir una ciudad con 60.000 viviendas",
+   "link": "https://www.naiz.eus/info/noticia/20261224/israe-ampliara-una-colonia-en-cisjordania-para-construir-una-ciudad-con-60-000-viviendas",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/665/news_landscape/salfit-colonia.jpg",
+   "date": "2026-12-24T14:30:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "date": "2026-12-24T14:25:11+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Giant airship company goes into administration",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-24T13:34:28+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El BOE activa los últimos decretos de protección social",
+   "link": "https://elpais.com/economia/2026-12-24/el-boe-activa-los-ultimos-decretos-de-proteccion-social.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/TICKNIMF2BNVXAGLTP7C4TDQI4.jpg?auth=5481ae8a601487f62457813d9e7f788e92f4d80ec34c62624f9d897e2044b7ff",
+   "date": "2026-12-24T11:02:59+00:00"
+  },
   {
    "lang": "en",
    "source": "CNBC Economy",
@@ -16,14 +64,6 @@
    "link": "https://www.naiz.eus/info/noticia/20261224/los-estudiantes-nominan-primer-ministro-serbio-a-un-economista",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/425/news_landscape/6012_1224_mun_serbia.jpg",
    "date": "2026-12-24T05:03:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-   "date": "2026-12-24T04:50:47+00:00"
   },
   {
    "lang": "es",
@@ -60,14 +100,6 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "El PP afronta la liquidación de Sareb, su propia creación, asumiendo 27.800 millones de deuda pública",
-   "link": "https://cincodias.elpais.com/companias/2026-12-24/el-pp-afronta-la-liquidacion-de-la-sareb-su-propia-creacion-asumiendo-27800-millones-de-deuda-publica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/HEB66S7EPZG7DGPNDQ5JIHXQS4.jpg?auth=ccbaef6e3a74d97643fd441d5814deb536c15416a0f8e5f9b84a3058279ac323",
-   "date": "2026-12-24T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "Sumar exige a la Audiencia que le entregue la información sobre los beneficios de la banca por la facilidad de depósito",
    "link": "https://cincodias.elpais.com/companias/2026-12-24/sumar-exige-a-la-audiencia-que-le-entregue-la-informacion-sobre-los-beneficios-de-la-banca-por-la-facilidad-de-deposito.html",
    "image": "https://imagenes.elpais.com/resizer/v2/5QWNCA6FWVHRDJEMJ3MABPWSHY.jpg?auth=7d44b08653eb082104a361b26209bb93fe6c0f27344554ea2922b42a8bfac936",
@@ -78,7 +110,7 @@
    "source": "BBC Business",
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
    "date": "2026-12-24T03:20:17+00:00"
   },
   {
@@ -96,14 +128,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
    "date": "2026-12-23T15:14:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-23T12:36:17+00:00"
   },
   {
    "lang": "en",
@@ -136,22 +160,6 @@
    "link": "https://cincodias.elpais.com/opinion/2026-12-23/las-reestructuraciones-que-vienen-en-2027.html",
    "image": "https://imagenes.elpais.com/resizer/v2/566WSGP35FICPP5I6CEL3ZF6QM.jpg?auth=fb5353c4393cafa5dfaeb79fefc14e148fd9ea7e030649eaab54f431bf8849f0",
    "date": "2026-12-23T04:40:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-23T03:03:02+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Why TV prices are beating inflation",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-   "date": "2026-12-23T00:01:37+00:00"
   },
   {
    "lang": "en",
