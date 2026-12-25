@@ -1,10 +1,18 @@
 {
- "updated": "2026-12-25T12:44:20.982125+00:00",
+ "updated": "2026-12-25T20:17:57.697815+00:00",
  "items": [
   {
    "lang": "es",
+   "source": "Naiz",
+   "title": "La huelga de rider se hace notar en Euskal Herria en el día de Navidad",
+   "link": "https://www.naiz.eus/info/noticia/20261225/la-huelga-de-rider-se-hace-notar-en-euskal-herria-en-el-dia-de-navidad",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/699/news_landscape/Glovo.jpg",
+   "date": "2026-12-25T16:45:00+00:00"
+  },
+  {
+   "lang": "es",
    "source": "El País",
-   "title": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+   "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
    "image": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376",
    "date": "2026-12-25T11:05:43+00:00"
@@ -30,7 +38,7 @@
    "source": "El País",
    "title": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
    "link": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/SN55UZHP2JGKFIEIPIFIJGACSA.jpg?auth=10baf1f86a013e45cdba0d990fe5d711815737b48b60009d19b4b1b922f94267",
+   "image": "https://imagenes.elpais.com/resizer/v2/WPF7ZM4BXFLILAN7LZ4K7PCXXM.jpg?auth=276a1856fc44c40d57427965507c0d3911a5bf02edaf22b76bc173b5e01b9ad1",
    "date": "2026-12-25T04:45:01+00:00"
   },
   {
@@ -104,14 +112,6 @@
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "image": "",
    "date": "2026-12-24T06:41:17+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Los estudiantes nominan primer ministro serbio a un economista",
-   "link": "https://www.naiz.eus/info/noticia/20261224/los-estudiantes-nominan-primer-ministro-serbio-a-un-economista",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/425/news_landscape/6012_1224_mun_serbia.jpg",
-   "date": "2026-12-24T05:03:00+00:00"
   },
   {
    "lang": "es",
