@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-26T00:42:48.759549+00:00",
+ "updated": "2026-12-26T09:11:07.913899+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/XVIO3ZGB7BAGVDAUGS5EBYAJWU.jpg?auth=ea203082e90929a5469be9ea710352bb1bc0ccbbfad7cc891a223ac092e8830e",
+   "date": "2026-12-26T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
+   "link": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/NMAC7VME7NARBEKWOOZBFOMC7U.png?auth=15dcee9f790fb6609eb41c90cc53ded843b8cf213631befd43f72cb7fe3ef15c",
+   "date": "2026-12-26T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Gobiernos ultras, recesión económica",
+   "link": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/KH3NO57AHVD7BCWMC56TMKCOK4.jpg?auth=f5d0877c37737b2f0c85dfe47dc268a01291ddf46ebcf0e601675a99814f3753",
+   "date": "2026-12-26T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Cifras con letras: algunos de los mejores libros de economía de 2026",
+   "link": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JIPE3L6TZ5E3ZMIIWKPXJA3JRA.jpg?auth=2936b242914cc2e798777ea47379330113309d1932b2f1efd2eed73b89a91447",
+   "date": "2026-12-26T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Kremlin amplía su censura en internet con un nuevo enfoque: atacar el bolsillo de los rusos",
+   "link": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/VM74PO2FENL73N6KZV52DLQDDM.jpg?auth=f90601c169655eade16ff67736d3170e30bc72a1ea90208db2a60441868c7f2d",
+   "date": "2026-12-26T04:30:00+00:00"
+  },
   {
    "lang": "es",
    "source": "Naiz",
@@ -16,38 +56,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
    "date": "2026-12-25T14:01:20+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
-   "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376",
-   "date": "2026-12-25T11:05:43+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
-   "link": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/G3Q3W5NTCFLU3HJA2Z6ALQO7SU.jpg?auth=0f400a6624477e058d58c06fbe5cd12dca342b2539385423219547ad44264382",
-   "date": "2026-12-25T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
-   "link": "https://cincodias.elpais.com/companias/2026-12-25/las-telecos-se-convierten-en-bazares-de-dispositivos-para-buscar-ingresos-extra.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/25RIHUC525ET7HDB2F2LTAWBLM.png?auth=3830008437733e5c682a8e81a561d8f9053112a7764cc8c6b1431229be125460",
-   "date": "2026-12-25T04:45:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
-   "link": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261225/1253238_213027_video_1800.mp4",
-   "date": "2026-12-25T04:45:01+00:00"
   },
   {
    "lang": "es",
@@ -90,14 +98,6 @@
    "date": "2026-12-24T15:28:06+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Israel ampliará una colonia en Cisjordania para construir una ciudad con 60.000 viviendas",
-   "link": "https://www.naiz.eus/info/noticia/20261224/israe-ampliara-una-colonia-en-cisjordania-para-construir-una-ciudad-con-60-000-viviendas",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/665/news_landscape/salfit-colonia.jpg",
-   "date": "2026-12-24T14:30:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "US and China agree to extend trade truce by six months",
@@ -128,14 +128,6 @@
    "link": "https://cincodias.elpais.com/opinion/2026-12-24/balance-monetario-2026-entre-la-euforia-tecnologica-y-la-cautela-de-los-bancos-centrales.html",
    "image": "https://imagenes.elpais.com/resizer/v2/5MMZLW6DMZI2HIEUROLOK75H7I.jpg?auth=1c87ba279e74f17f6a763d879d2236d904e1b0080ffd18a078b3098c8f0bff64",
    "date": "2026-12-24T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "2027: un buen escenario, pero no para cualquier cartera",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-24/2027-un-buen-escenario-pero-no-para-cualquier-cartera.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
-   "date": "2026-12-24T04:30:01+00:00"
   },
   {
    "lang": "en",
