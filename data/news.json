@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:17:57.697815+00:00",
+ "updated": "2026-12-26T00:42:48.759549+00:00",
  "items": [
   {
    "lang": "es",
@@ -8,6 +8,14 @@
    "link": "https://www.naiz.eus/info/noticia/20261225/la-huelga-de-rider-se-hace-notar-en-euskal-herria-en-el-dia-de-navidad",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/699/news_landscape/Glovo.jpg",
    "date": "2026-12-25T16:45:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "date": "2026-12-25T14:01:20+00:00"
   },
   {
    "lang": "es",
@@ -38,7 +46,7 @@
    "source": "El País",
    "title": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
    "link": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/WPF7ZM4BXFLILAN7LZ4K7PCXXM.jpg?auth=276a1856fc44c40d57427965507c0d3911a5bf02edaf22b76bc173b5e01b9ad1",
+   "image": "https://vdmedia.elpais.com/mcv/elpais/multimedia/20261225/1253238_213027_video_1800.mp4",
    "date": "2026-12-25T04:45:01+00:00"
   },
   {
@@ -160,14 +168,6 @@
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "image": "",
    "date": "2026-12-23T05:07:39+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-22T15:02:11+00:00"
   },
   {
    "lang": "en",
