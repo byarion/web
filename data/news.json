@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-27T03:01:50.483094+00:00",
+ "updated": "2026-12-27T12:13:56.990569+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Dos intoxicados por inhalación de humo en el incendio de una vivienda en Tutera",
+   "link": "https://www.naiz.eus/info/noticia/20261227/dos-intoxicados-por-inhalacion-de-humo-en-el-incendio-de-una-vivienda-en-tutera",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/399/975/news_landscape/tutera.jpg",
+   "date": "2026-12-27T09:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Enron, 25 años del mayor escándalo financiero de la historia",
+   "link": "https://www.naiz.eus/info/noticia/20261227/enron-25-anos-del-mayor-escandalo-financiero-de-la-historia",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/398/049/news_landscape/enron.jpg",
+   "date": "2026-12-27T04:55:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+   "link": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd",
+   "date": "2026-12-27T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España ya no vende casas solo a jubilados británicos o alemanes",
+   "link": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e",
+   "date": "2026-12-27T04:45:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "EE UU castiga a China y Europa paga los platos rotos",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FTIWNVGNJFJKZGBIO5BSZNMOAM.jpg?auth=b2df296f13a99a8cfbabc73df1a62fd31b9831c0caee42b3acc396df2b86cd2a",
+   "date": "2026-12-27T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/WFM2GMIHNNACPPO7ST6SO4K6PY.jpg?auth=47e54061625bfc70d7e04cbc64facb3bd1d651fe3c5025ad4c5cb765316ae5ee",
+   "date": "2026-12-27T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El poder de la deuda",
+   "link": "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/EBL36LIUOZH55AAVFEBWQGBYJE.jpg?auth=b2b7a99ca8aa3bbe220f4be310d3bfbb7ee87bf5cf061a50c9a431183f42451b",
+   "date": "2026-12-27T04:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Un trilema para el nuevo Gobierno",
+   "link": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/RXZLAIZC55G7TAHIYQLX3VR5VM.jpg?auth=50bf630a9162c6c2b24f50b0e0df66cdc8c2ec4829add9cc9ea47185b6e14bd8",
+   "date": "2026-12-27T04:30:00+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -42,60 +106,12 @@
    "date": "2026-12-26T09:50:53+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/XVIO3ZGB7BAGVDAUGS5EBYAJWU.jpg?auth=ea203082e90929a5469be9ea710352bb1bc0ccbbfad7cc891a223ac092e8830e",
-   "date": "2026-12-26T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El precio del aceite de oliva se desploma en origen pese a la retirada de producción",
-   "link": "https://elpais.com/economia/2026-12-26/el-precio-del-aceite-de-oliva-se-desploma-en-origen-pese-a-la-retirada-de-produccion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/NMAC7VME7NARBEKWOOZBFOMC7U.png?auth=15dcee9f790fb6609eb41c90cc53ded843b8cf213631befd43f72cb7fe3ef15c",
-   "date": "2026-12-26T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Gobiernos ultras, recesión económica",
-   "link": "https://elpais.com/economia/2026-12-26/gobiernos-ultras-recesion-economica.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/KH3NO57AHVD7BCWMC56TMKCOK4.jpg?auth=f5d0877c37737b2f0c85dfe47dc268a01291ddf46ebcf0e601675a99814f3753",
-   "date": "2026-12-26T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Cifras con letras: algunos de los mejores libros de economía de 2026",
-   "link": "https://elpais.com/economia/negocios/2026-12-26/cifras-con-letras-algunos-de-los-mejores-libros-de-economia-de-2026.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JIPE3L6TZ5E3ZMIIWKPXJA3JRA.jpg?auth=2936b242914cc2e798777ea47379330113309d1932b2f1efd2eed73b89a91447",
-   "date": "2026-12-26T04:30:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "China warns of global economic chaos over US chip law",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
    "date": "2026-12-25T14:01:20+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "EE UU quiere saber quién se sienta a su mesa y a ti te urge prepararte",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-25/ee-uu-quiere-saber-quien-se-sienta-a-su-mesa-y-a-ti-te-urge-prepararte.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/EAJJXDYKLFJKPJHBNJCNHBXBNA.jpg?auth=d3dab326774aa4a30f6fdb47045c6effbb943c4861cbb8f8c8dece9e3d0aa137",
-   "date": "2026-12-25T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Carl Icahn, las horas bajas de un tiburón entre tiburones",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-25/carl-icahn-las-horas-bajas-de-un-tiburon-entre-tiburones.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/IVQLT5X3OJE7ZKDU4S6ODWO7Y4.jpg?auth=d3d2b4b35d38f463c7269b81126984a867e99240fd424c98451fa9509e8fd12b",
-   "date": "2026-12-25T04:40:00+00:00"
   },
   {
    "lang": "en",
