@@ -1,13 +1,29 @@
 {
- "updated": "2026-12-29T14:04:39.686256+00:00",
+ "updated": "2026-12-29T21:38:11.887445+00:00",
  "items": [
   {
    "lang": "es",
    "source": "Naiz",
-   "title": "PNV y PSE aprueban los presupuestos de Bilbo entre críticas por la vivienda",
-   "link": "https://www.naiz.eus/info/noticia/20261229/bilbo-aprueba-presupuestos-para-2027-entre-criticas-por-la-vivienda",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/425/news_landscape/_DSC1124.JPG",
-   "date": "2026-12-29T13:34:00+00:00"
+   "title": "Bilbao Basket aprueba un presupuesto de 4,8 millones de euros para el curso 2026/27",
+   "link": "https://www.naiz.eus/info/noticia/20261229/bilbao-basket-aprueba-un-presupuesto-de-4-8-millones-de-euros-para-el-curso-2026-27",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/463/news_landscape/Surne.jpg",
+   "date": "2026-12-29T19:30:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
+   "link": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
+   "date": "2026-12-29T17:17:55+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "El Eibar prevé estar «cerca del equilibrio financiero» tras el traspaso de Adu Ares",
+   "link": "https://www.naiz.eus/info/noticia/20261229/el-eibar-preve-estar-cerca-del-equilibrio-financiero-tras-el-traspaso-de-adu-ares",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/442/news_landscape/Eibar.jpg",
+   "date": "2026-12-29T16:44:00+00:00"
   },
   {
    "lang": "en",
@@ -15,7 +31,23 @@
    "title": "Discount retailer Poundstretcher on brink of administration",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-   "date": "2026-12-29T13:21:02+00:00"
+   "date": "2026-12-29T16:18:28+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
+   "link": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/56KUYMD32ZEP5NP2JES56CXG3Q.jpg?auth=3a951057479b64e33b4784c87bb69e8dd716311999fc53a61e99c03d0f151c4a",
+   "date": "2026-12-29T15:07:58+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "PNV y PSE aprueban los presupuestos de Bilbo entre críticas por la vivienda",
+   "link": "https://www.naiz.eus/info/noticia/20261229/bilbo-aprueba-presupuestos-para-2027-entre-criticas-por-la-vivienda",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/425/news_landscape/_DSC1124.JPG",
+   "date": "2026-12-29T13:34:00+00:00"
   },
   {
    "lang": "es",
@@ -35,19 +67,11 @@
   },
   {
    "lang": "es",
-   "source": "Naiz",
-   "title": "Nafarroa plantea 48 medidas para reforzar su industria y mejorar la competitividad empresarial",
-   "link": "https://www.naiz.eus/info/noticia/20261229/nafarroa-plantea-48-medidas-para-reforzar-su-industria-y-mejorar-competitividad-empresarial",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/400/news_landscape/etx_200402_533766.jpg",
-   "date": "2026-12-29T09:58:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "La economía de Araba, Bizkaia y Gipuzkoa crecerá un 2% en 2027 y se crearán 11.00 empleos",
-   "link": "https://www.naiz.eus/info/noticia/20261229/la-economia-de-araba-bizkaia-y-gipuzkoa-crecera-un-2-en-2027-y-se-crearan-11-00-empleos",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/395/news_landscape/automotive.jpg",
-   "date": "2026-12-29T09:19:00+00:00"
+   "source": "El País",
+   "title": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
+   "link": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555",
+   "date": "2026-12-29T08:15:00+00:00"
   },
   {
    "lang": "es",
@@ -88,38 +112,6 @@
    "link": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
    "image": "https://imagenes.elpais.com/resizer/v2/FAOCR5G2I5G6NJFSLXBO6KA3WQ.jpg?auth=0201bedea193619bc858b2ac574ea4df24a40e706ac951050d9ebc151e601e6a",
    "date": "2026-12-29T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La marca blanca se come el turrón de los fabricantes",
-   "link": "https://elpais.com/economia/negocios/2026-12-29/la-marca-blanca-se-come-el-turron-de-los-fabricantes.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OFI3J7OLHNGPXJLSEDYYFZZTXY.jpg?auth=26bc15760a638030257274f09b8eb22221532bb137f831a760272657ee9e0afc",
-   "date": "2026-12-29T04:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El consumo de luz para IA se dispara mientras el PP plantea derogar el decreto de centros de datos",
-   "link": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UVX3NXVBCFBFXDTBJHU75K7S64.jpg?auth=f1416449fb034005cfc4d6d6dc35260f1d3fff8243446e157459099d9e676e14",
-   "date": "2026-12-29T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las empresas no son responsables de las irregularidades por las llamadas comerciales realizadas por subcontratas",
-   "link": "https://cincodias.elpais.com/companias/2026-12-29/las-empresas-no-son-responsables-de-las-irregularidades-por-las-llamadas-comerciales-realizadas-por-subcontratas.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/UEYWRLAG2VCUDPTP2TWZIIFVK4.png?auth=4cce8dd17c78c48dffe36403e230b0c25c27541d6349618f91b76402c1c2bf83",
-   "date": "2026-12-29T04:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Colombia aprueba impuestos y recortes del Estado al estilo Milei",
-   "link": "https://www.naiz.eus/info/noticia/20261229/colombia-aprueba-impuestos-y-recortes-del-estado-al-estilo-milei",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/287/news_landscape/colombia.jpg",
-   "date": "2026-12-29T04:02:00+00:00"
   },
   {
    "lang": "en",
