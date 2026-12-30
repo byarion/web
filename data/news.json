@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:53:54.129773+00:00",
+ "updated": "2026-12-30T13:16:31.772297+00:00",
  "items": [
   {
    "lang": "en",
@@ -7,7 +7,79 @@
    "title": "Google says cutting-edge AI code stolen in Christmas hack",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-   "date": "2026-12-30T03:43:45+00:00"
+   "date": "2026-12-30T10:47:35+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
+   "link": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/TQ7XMPTSMNPWVFCDXZWNZX4NSI.jpg?auth=c04c5ab9e3b575396d20ef067367a75ccc5b96748f1648bb8c25ca46ab9b7e0e",
+   "date": "2026-12-30T10:47:20+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "La economía sumergida en la CAV representó un 10,2% del PIB en 2024",
+   "link": "https://www.naiz.eus/info/noticia/20261230/la-economia-sumergida-en-la-cav-represento-un-10-2-del-pib-en-2024",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/663/news_landscape/etx_261016_145988.jpg",
+   "date": "2026-12-30T09:52:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
+   "link": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165",
+   "date": "2026-12-30T08:44:28+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Solo los dentistas solucionarán el problema de la vivienda",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/solo-los-dentistas-solucionaran-el-problema-de-la-vivienda.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/COFPB6UGWFEU7GXR34HLBHVOMY.JPG?auth=6362b0470589697d20013b55a6fe36e7a4ed7a630efb8730478f6334dc20b01b",
+   "date": "2026-12-30T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Chips: más ingresos, menos confianza",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/chips-mas-ingresos-menos-confianza.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/OVE5QQWBGVFS7HP3PFHGFZ66AE.jpg?auth=8f9896c97b5fff3c2ed948f4fa055d24123fd0d3045072015397c862e34bedd9",
+   "date": "2026-12-30T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Vivienda, subidas persistentes y pocas soluciones a corto plazo",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/vivienda-subidas-persistentes-y-pocas-soluciones-a-corto-plazo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/44P5YGKWM5A4NLMJILPUODDNEA.jpg?auth=5ee7dfde289df9113a775441f3930ba4682bf1c2bc649ca38cd4af551c1763ec",
+   "date": "2026-12-30T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Masculinidad fragmentada: ¿qué significa ser hombre en 2027?",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/masculinidad-fragmentada-que-significa-ser-hombre-en-2027.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/K2VE7ZRSJBDCRHGXCYWGV6QRA4.JPG?auth=44b204c516a79283bd85cee65db752b28b8c88955d21b45b498bd55aeb92715a",
+   "date": "2026-12-30T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
+   "link": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5N3SL2M7IJHCRDMJBI4KBYUCYY.jpg?auth=5265b5f81ce8cabe02de8ed48ebb82dd2df88a587560b5929f984fd4b0eb47c1",
+   "date": "2026-12-30T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "L’Oréal busca la belleza (y el dinero) con pinchazos",
+   "link": "https://elpais.com/economia/negocios/2026-12-30/loreal-busca-la-belleza-y-el-dinero-con-pinchazos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JPBN2SPYIVAPTKUA7TO6ZAHQX4.JPG?auth=6f350d6da60c7593da47da097f699c775753f241373923c619cf70f4e3924912",
+   "date": "2026-12-30T04:30:00+00:00"
   },
   {
    "lang": "en",
@@ -18,28 +90,12 @@
    "date": "2026-12-30T01:40:10+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Bilbao Basket aprueba un presupuesto de 4,8 millones de euros para el curso 2026/27",
-   "link": "https://www.naiz.eus/info/noticia/20261229/bilbao-basket-aprueba-un-presupuesto-de-4-8-millones-de-euros-para-el-curso-2026-27",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/463/news_landscape/Surne.jpg",
-   "date": "2026-12-29T19:30:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
-   "link": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
-   "date": "2026-12-29T17:17:55+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "El Eibar prevé estar «cerca del equilibrio financiero» tras el traspaso de Adu Ares",
-   "link": "https://www.naiz.eus/info/noticia/20261229/el-eibar-preve-estar-cerca-del-equilibrio-financiero-tras-el-traspaso-de-adu-ares",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/442/news_landscape/Eibar.jpg",
-   "date": "2026-12-29T16:44:00+00:00"
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
+   "date": "2026-12-30T01:03:49+00:00"
   },
   {
    "lang": "en",
@@ -48,86 +104,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
    "date": "2026-12-29T16:18:28+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "País Vasco blinda las zonas tensionadas de alquiler pero asume que puede perder los topes de precios si PP y Vox los derogan",
-   "link": "https://elpais.com/economia/vivienda/2026-12-29/pais-vasco-blinda-las-zonas-tensionadas-de-alquiler-pero-asume-que-puede-perder-los-topes-de-precios-si-pp-y-vox-los-derogan.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/56KUYMD32ZEP5NP2JES56CXG3Q.jpg?auth=3a951057479b64e33b4784c87bb69e8dd716311999fc53a61e99c03d0f151c4a",
-   "date": "2026-12-29T15:07:58+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "PNV y PSE aprueban los presupuestos de Bilbo entre críticas por la vivienda",
-   "link": "https://www.naiz.eus/info/noticia/20261229/bilbo-aprueba-presupuestos-para-2027-entre-criticas-por-la-vivienda",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/425/news_landscape/_DSC1124.JPG",
-   "date": "2026-12-29T13:34:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Lakua aspira a blindar las zonas tensionadas ante la futura derogación de la Ley de Vivienda",
-   "link": "https://www.naiz.eus/info/noticia/20261229/lakua-aspira-a-blindar-las-zonas-tensionadas-ante-la-futura-derogacion-de-la-ley-de-vivienda",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/424/news_landscape/denis.jpg",
-   "date": "2026-12-29T12:47:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "El precio de los peajes de Bizkaia sube para vehículos ligeros y se congela para los pesados",
-   "link": "https://www.naiz.eus/info/noticia/20261229/el-precio-de-los-peajes-de-bizkaia-sube-para-vehiculos-ligeros-y-se-estanca-para-los-pesados",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/402/news_landscape/Peaje1.jpg",
-   "date": "2026-12-29T10:43:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
-   "link": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555",
-   "date": "2026-12-29T08:15:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El revés más inquietante del bum de la inteligencia artificial",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-29/el-reves-mas-inquietante-del-bum-de-la-inteligencia-artificial.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/4ZKDU6UZI5EX5CGD54UYPAXEN4.jpg?auth=c3be1dc8b3d94da8c4fe0fb881343738570981096f320ad9ec3dc9b5593b0163",
-   "date": "2026-12-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las claves: Cuba, asfixiada por EE UU y cada vez más dependiente de él",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-29/las-claves-cuba-asfixiada-por-ee-uu-y-cada-vez-mas-dependiente-de-el.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/SPSPADQUAJLTHHOHSHS7FXWJQM.jpg?auth=371ce2fcdee521a16aa422eaafa727f3170a43e77ecf1fa58b166211949b306f",
-   "date": "2026-12-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las fusiones verticales vuelven, pero convencen poco",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-29/las-fusiones-verticales-vuelven-pero-convencen-poco.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/E2KAYERLWFJU3J3K3MCNRI3YJ4.jpg?auth=b3c3b2ed6b3a32a5be134f0ab8c6454b71e57054db78908ed334ca8d4b50683f",
-   "date": "2026-12-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Educación y despolitización",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-29/educacion-y-despolitizacion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/WEWAUA442BCAJJ2CIXGSAKASPM.jpeg?auth=9b08be1664525b35b1c5c60a0954bbc98a9dd462fa079c3afea07d7d0cb32939",
-   "date": "2026-12-29T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Así ha sido 2026: del repunte de inflación por la subida del petróleo al desahucio de Maricarmen en plena crisis de la vivienda",
-   "link": "https://elpais.com/economia/2026-12-29/asi-ha-sido-2026-del-repunte-de-inflacion-por-la-subida-del-petroleo-al-desahucio-de-maricarmen-en-plena-crisis-de-la-vivienda.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FAOCR5G2I5G6NJFSLXBO6KA3WQ.jpg?auth=0201bedea193619bc858b2ac574ea4df24a40e706ac951050d9ebc151e601e6a",
-   "date": "2026-12-29T04:30:01+00:00"
   },
   {
    "lang": "en",
@@ -176,14 +152,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
    "date": "2026-12-27T19:16:26+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Boxing Day sales footfall down 11% year on year",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-26T18:08:04+00:00"
   },
   {
    "lang": "en",
