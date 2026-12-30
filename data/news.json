@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T13:16:31.772297+00:00",
+ "updated": "2026-12-30T20:57:10.465356+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Aiaraldearentzat etorkizun industriala aldarrikatu dute manifestazio jendetsuan Amurrion",
+   "link": "https://www.naiz.eus/info/noticia/20261230/aiaraldearentzat-etorkizun-industriala-aldarrikatu-du-manifestazio-jendetsuak-amurrion",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/997/news_landscape/aa_20261230251195.jpg",
+   "date": "2026-12-30T18:57:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
+   "link": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068",
+   "date": "2026-12-30T17:09:42+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+   "date": "2026-12-30T16:27:31+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+   "date": "2026-12-30T15:32:19+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "El precio de la vivienda subió en noviembre un 2,9% en la CAV y un 11,1% en Nafarroa",
+   "link": "https://www.naiz.eus/info/noticia/20261230/el-precio-de-la-vivienda-subio-en-noviembre-un-2-9-en-la-cav-y-un-11-1-en-nafarroa",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/691/news_landscape/1231_eko_etxebi.jpg",
+   "date": "2026-12-30T13:11:00+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -8,22 +48,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
    "date": "2026-12-30T10:47:35+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La tasa de ahorro de los hogares cae al 9,9%, su nivel más bajo desde 2022",
-   "link": "https://elpais.com/economia/2026-12-30/la-tasa-de-ahorro-de-los-hogares-cae-al-99-su-nivel-mas-bajo-desde-2022.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/TQ7XMPTSMNPWVFCDXZWNZX4NSI.jpg?auth=c04c5ab9e3b575396d20ef067367a75ccc5b96748f1648bb8c25ca46ab9b7e0e",
-   "date": "2026-12-30T10:47:20+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "La economía sumergida en la CAV representó un 10,2% del PIB en 2024",
-   "link": "https://www.naiz.eus/info/noticia/20261230/la-economia-sumergida-en-la-cav-represento-un-10-2-del-pib-en-2024",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/663/news_landscape/etx_261016_145988.jpg",
-   "date": "2026-12-30T09:52:00+00:00"
   },
   {
    "lang": "es",
@@ -131,27 +155,11 @@
   },
   {
    "lang": "en",
-   "source": "BBC Business",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-   "date": "2026-12-28T03:37:58+00:00"
-  },
-  {
-   "lang": "en",
    "source": "CNBC Economy",
    "title": "Japan’s megabanks are betting billions on India’s credit boom",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
    "image": "",
    "date": "2026-12-28T02:01:54+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-   "date": "2026-12-27T19:16:26+00:00"
   },
   {
    "lang": "en",
