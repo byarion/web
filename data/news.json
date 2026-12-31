@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-31T01:27:17.816242+00:00",
+ "updated": "2026-12-31T09:55:29.977511+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "date": "2026-12-31T09:21:59+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+   "date": "2026-12-31T08:11:04+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "El Estado francés logra aprobar sus presupuestos a tiempo por primera vez en tres años",
+   "link": "https://www.naiz.eus/info/noticia/20261231/el-estado-frances-logra-aprobar-sus-presupuestos-a-tiempo-por-primera-vez-en-tres-anos",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/401/248/news_landscape/EuropaPress_7892470_october_27_2026_paris_france_france_deputies_attend_session_of_questions_to.jpg",
+   "date": "2026-12-31T08:02:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "date": "2026-12-31T07:20:23+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Por algo más que un puñado de dólares",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-31/por-algo-mas-que-un-punado-de-dolares.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/DGLSWBDOV5P7DJBLRUJHCC2ULI.jpg?auth=b86fe4a279434dcef78b281371ae56de06d8cf280d1e0a605bd4615ef5289ee6",
+   "date": "2026-12-31T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
+   "link": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9",
+   "date": "2026-12-31T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
+   "link": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df",
+   "date": "2026-12-31T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+   "link": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7",
+   "date": "2026-12-31T04:30:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+   "date": "2026-12-31T04:25:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "CNBC Economy",
+   "title": "China's factory activity contracts for a third straight month",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "image": "",
+   "date": "2026-12-31T02:42:53+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+   "date": "2026-12-31T01:52:39+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -16,22 +104,6 @@
    "link": "https://www.naiz.eus/info/noticia/20261231/salvar-los-topes-al-alquiler-y-compras-masivas-de-vivienda",
    "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/953/news_landscape/1231_Vivienda2.jpg",
    "date": "2026-12-30T23:00:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Aiaraldearentzat etorkizun industriala aldarrikatu dute manifestazio jendetsuan Amurrion",
-   "link": "https://www.naiz.eus/info/noticia/20261230/aiaraldearentzat-etorkizun-industriala-aldarrikatu-du-manifestazio-jendetsuak-amurrion",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/997/news_landscape/aa_20261230251195.jpg",
-   "date": "2026-12-30T18:57:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El empleo público crece en casi 70.000 personas en un año y alcanza los 3,7 millones de trabajadores en el tercer trimestre",
-   "link": "https://elpais.com/economia/2026-12-30/el-empleo-publico-crece-en-casi-70000-personas-en-un-ano-y-alcanza-los-37-millones-de-trabajadores-en-el-tercer-trimestre.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/R3G5PLHFBVKPHPMDNICQGBZ7PQ.jpg?auth=16734bac8830069772d1b98f6d77f0bae86a0c2ce82082f62ccbd49467877068",
-   "date": "2026-12-30T17:09:42+00:00"
   },
   {
    "lang": "en",
@@ -60,25 +132,9 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "La inflación retrocede al 3,5% en diciembre por la bajada del precio de los carburantes",
-   "link": "https://elpais.com/economia/2026-12-30/la-inflacion-cae-al-35-en-diciembre-por-la-bajada-del-precio-de-los-carburantes.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165",
-   "date": "2026-12-30T08:44:28+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
    "title": "Solo los dentistas solucionarán el problema de la vivienda",
    "link": "https://cincodias.elpais.com/opinion/2026-12-30/solo-los-dentistas-solucionaran-el-problema-de-la-vivienda.html",
    "image": "https://imagenes.elpais.com/resizer/v2/COFPB6UGWFEU7GXR34HLBHVOMY.JPG?auth=6362b0470589697d20013b55a6fe36e7a4ed7a630efb8730478f6334dc20b01b",
-   "date": "2026-12-30T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Masculinidad fragmentada: ¿qué significa ser hombre en 2027?",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-30/masculinidad-fragmentada-que-significa-ser-hombre-en-2027.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/K2VE7ZRSJBDCRHGXCYWGV6QRA4.JPG?auth=44b204c516a79283bd85cee65db752b28b8c88955d21b45b498bd55aeb92715a",
    "date": "2026-12-30T04:40:00+00:00"
   },
   {
@@ -96,54 +152,6 @@
    "link": "https://cincodias.elpais.com/opinion/2026-12-30/vivienda-subidas-persistentes-y-pocas-soluciones-a-corto-plazo.html",
    "image": "https://imagenes.elpais.com/resizer/v2/44P5YGKWM5A4NLMJILPUODDNEA.jpg?auth=5ee7dfde289df9113a775441f3930ba4682bf1c2bc649ca38cd4af551c1763ec",
    "date": "2026-12-30T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
-   "link": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5N3SL2M7IJHCRDMJBI4KBYUCYY.jpg?auth=5265b5f81ce8cabe02de8ed48ebb82dd2df88a587560b5929f984fd4b0eb47c1",
-   "date": "2026-12-30T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "L’Oréal busca la belleza (y el dinero) con pinchazos",
-   "link": "https://elpais.com/economia/negocios/2026-12-30/loreal-busca-la-belleza-y-el-dinero-con-pinchazos.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JPBN2SPYIVAPTKUA7TO6ZAHQX4.JPG?auth=6f350d6da60c7593da47da097f699c775753f241373923c619cf70f4e3924912",
-   "date": "2026-12-30T04:30:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "India's biggest corporate feuds that went public in 2026",
-   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
-   "date": "2026-12-30T01:40:10+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
-   "date": "2026-12-30T01:03:49+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-   "date": "2026-12-29T16:18:28+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-   "date": "2026-12-28T09:25:52+00:00"
   },
   {
    "lang": "en",
@@ -200,14 +208,6 @@
    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "image": "",
    "date": "2026-12-17T08:56:23+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "CNBC Economy",
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "image": "",
-   "date": "2026-12-17T03:52:12+00:00"
   },
   {
    "lang": "es",
