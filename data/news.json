@@ -1,12 +1,68 @@
 {
- "updated": "2026-12-31T09:55:29.977511+00:00",
+ "updated": "2026-12-31T19:09:15.020731+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Why has the US banned Chinese cars?",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+   "date": "2026-12-31T15:16:36+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Pradales pide confianza y promete un 2027 de resultados en vivienda y seguridad",
+   "link": "https://www.naiz.eus/info/noticia/20261231/pradales-pide-confianza-y-promete-un-2027-de-resultados-en-vivienda-y-seguridad",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/401/263/news_landscape/EuropaPress_8055366_lehendakari_imanol_pradales_da_lectura_mensaje_fin_ano_vitoria_gasteiz.jpg",
+   "date": "2026-12-31T13:05:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+   "date": "2026-12-31T13:03:19+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+   "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d",
+   "date": "2026-12-31T12:14:14+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+   "date": "2026-12-31T12:06:55+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+   "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7",
+   "date": "2026-12-31T12:06:15+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+   "link": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/P56Q3ZIQGRJX5IYILK26AXZ42U.jpg?auth=dae05500934246fec62aed0407e05009d27bf4a06fb7f24ebb53d2dd76536e29",
+   "date": "2026-12-31T11:09:22+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
    "date": "2026-12-31T09:21:59+00:00"
   },
   {
@@ -42,38 +98,6 @@
    "date": "2026-12-31T04:40:00+00:00"
   },
   {
-   "lang": "es",
-   "source": "El País",
-   "title": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
-   "link": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9",
-   "date": "2026-12-31T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
-   "link": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/FH6USDEDKRC6BJE2EFTRVB3KHE.JPG?auth=1d0e68ef683ce77587367b04b523b2284053b1742fb955c3a314ace9b1e932df",
-   "date": "2026-12-31T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-   "link": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/AZVSAFLEQBCORHL4VAEUUUJPFM.jpg?auth=55dffa68edae1ffc790f7d4140236d424ad260bb9b1d3b0e4160e174fa69e7f7",
-   "date": "2026-12-31T04:30:01+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Petróleo, inflación y dudas en la IA: las Bolsas sortean un campo de minas para cerrar 2026 en positivo",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
-   "date": "2026-12-31T04:25:00+00:00"
-  },
-  {
    "lang": "en",
    "source": "CNBC Economy",
    "title": "China's factory activity contracts for a third straight month",
@@ -98,36 +122,12 @@
    "date": "2026-12-31T00:07:05+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Salvar los topes al alquiler y compras masivas de vivienda",
-   "link": "https://www.naiz.eus/info/noticia/20261231/salvar-los-topes-al-alquiler-y-compras-masivas-de-vivienda",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/400/953/news_landscape/1231_Vivienda2.jpg",
-   "date": "2026-12-30T23:00:00+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
-   "date": "2026-12-30T16:27:31+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
    "date": "2026-12-30T15:32:19+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-   "date": "2026-12-30T10:47:35+00:00"
   },
   {
    "lang": "es",
@@ -140,17 +140,17 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Chips: más ingresos, menos confianza",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-30/chips-mas-ingresos-menos-confianza.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OVE5QQWBGVFS7HP3PFHGFZ66AE.jpg?auth=8f9896c97b5fff3c2ed948f4fa055d24123fd0d3045072015397c862e34bedd9",
+   "title": "Masculinidad fragmentada: ¿qué significa ser hombre en 2027?",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/masculinidad-fragmentada-que-significa-ser-hombre-en-2027.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/K2VE7ZRSJBDCRHGXCYWGV6QRA4.JPG?auth=44b204c516a79283bd85cee65db752b28b8c88955d21b45b498bd55aeb92715a",
    "date": "2026-12-30T04:40:00+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "Vivienda, subidas persistentes y pocas soluciones a corto plazo",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-30/vivienda-subidas-persistentes-y-pocas-soluciones-a-corto-plazo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/44P5YGKWM5A4NLMJILPUODDNEA.jpg?auth=5ee7dfde289df9113a775441f3930ba4682bf1c2bc649ca38cd4af551c1763ec",
+   "title": "Chips: más ingresos, menos confianza",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-30/chips-mas-ingresos-menos-confianza.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/OVE5QQWBGVFS7HP3PFHGFZ66AE.jpg?auth=8f9896c97b5fff3c2ed948f4fa055d24123fd0d3045072015397c862e34bedd9",
    "date": "2026-12-30T04:40:00+00:00"
   },
   {

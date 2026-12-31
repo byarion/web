@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T09:55:31.364174+00:00",
+ "updated": "2026-12-31T19:09:15.843622+00:00",
  "items": [
   {
    "name": "Ibex 35",
    "name_en": "Ibex 35",
-   "price": 19462.7,
-   "change": -0.5386297672181857
+   "price": 19522.1,
+   "change": -0.23507448496921604
   },
   {
    "name": "Euro Stoxx 50",
    "name_en": "Euro Stoxx 50",
-   "price": 6311.32,
-   "change": 2.7851741728319222e-06
+   "price": 6300.81,
+   "change": -0.16652339782274564
   },
   {
    "name": "DAX (Alemania)",
@@ -22,26 +22,26 @@
   {
    "name": "FTSE 100 (Reino Unido)",
    "name_en": "FTSE 100 (UK)",
-   "price": 10944.97,
-   "change": -0.03315135729223959
+   "price": 10960.29,
+   "change": 0.10677521365372333
   },
   {
    "name": "S&P 500",
    "name_en": "S&P 500",
-   "price": 7331.44,
-   "change": -0.8380434328205181
+   "price": 7245.62,
+   "change": -1.170574158584581
   },
   {
    "name": "Nasdaq",
    "name_en": "Nasdaq",
-   "price": 24729.818,
-   "change": -0.8281574613345376
+   "price": 24402.127,
+   "change": -1.3250937870113146
   },
   {
    "name": "Dow Jones",
    "name_en": "Dow Jones",
-   "price": 49962.51,
-   "change": -0.9779450992244818
+   "price": 49411.61,
+   "change": -1.1026301516848207
   },
   {
    "name": "Nikkei 225 (Japón)",
@@ -52,38 +52,38 @@
   {
    "name": "Oro (USD)",
    "name_en": "Gold (USD)",
-   "price": 3575.3,
+   "price": 3590.8,
    "change": null
   },
   {
    "name": "Petróleo Brent (USD)",
    "name_en": "Brent crude (USD)",
-   "price": 88.89,
+   "price": 89.49,
    "change": null
   },
   {
    "name": "EUR/USD",
    "name_en": "EUR/USD",
-   "price": 1.0612,
-   "change": -0.1622974493694995
+   "price": 1.055,
+   "change": -0.74559348764118
   },
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 47969,
-   "change": 4.625431945473117
+   "price": 46593,
+   "change": 2.316924633826539
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1541.22,
-   "change": 3.8608165108441885
+   "price": 1499.96,
+   "change": 2.1205498984767175
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 57.11,
-   "change": 0.5076780586759531
+   "price": 56.13,
+   "change": 1.4624607184332565
   }
  ]
 }
