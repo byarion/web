@@ -1,6 +1,70 @@
 {
- "updated": "2027-01-01T01:43:37.670265+00:00",
+ "updated": "2027-01-01T10:23:46.131865+00:00",
  "items": [
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+   "date": "2027-01-01T09:24:42+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+   "link": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/DWODDDTT4RBH3IZ73JWGJBFUQI.jpg?auth=653c0eef14ff476cc70b9fc4f0e6fc09cad78057737ca3c3aa4e8361e2f9b025",
+   "date": "2027-01-01T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+   "link": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/7A4SSSCXZNO65KSZH4RBTKMBGE.jpg?auth=8cd5f4be28bab2fe2fd4fcf47cd0e49774f933182b9a09c5c9d3458ea558997a",
+   "date": "2027-01-01T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+   "link": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/YID7RLHI6ZMT5NAMSZMFJXWCNQ.jpg?auth=f53d788f0226abbabf089e011fce418f1c56195138741868865339954a102f6b",
+   "date": "2027-01-01T04:45:01+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "La industria espera enchufe: el cuello de botella de la economía española es la red",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LF2MSENGLZMEHBHS4Z5OADZKPY.jpg?auth=50650604d07a6a38e3d777c2d1a3801f7c355c5210f642d44a2b2134f67c78c2",
+   "date": "2027-01-01T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
+   "date": "2027-01-01T04:40:00+00:00"
+  },
+  {
+   "lang": "es",
+   "source": "El País",
+   "title": "25 años del euro en la calle: del billete que parecía del Monopoly al pago con el reloj",
+   "link": "https://elpais.com/economia/2027-01-01/25-anos-del-euro-en-la-calle-del-billete-que-parecia-del-monopoly-al-pago-con-el-reloj.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/2EILHVSAMBH2XDXL5D2OUS2C7A.jpg?auth=3b58282499c55b3007f95ea838a1e305448b9bb7c3e6ef1eb3771f3a938667bf",
+   "date": "2027-01-01T04:30:00+00:00"
+  },
+  {
+   "lang": "en",
+   "source": "BBC Business",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "date": "2027-01-01T04:10:27+00:00"
+  },
   {
    "lang": "en",
    "source": "BBC Business",
@@ -10,52 +74,12 @@
    "date": "2026-12-31T15:16:36+00:00"
   },
   {
-   "lang": "es",
-   "source": "Naiz",
-   "title": "Pradales pide confianza y promete un 2027 de resultados en vivienda y seguridad",
-   "link": "https://www.naiz.eus/info/noticia/20261231/pradales-pide-confianza-y-promete-un-2027-de-resultados-en-vivienda-y-seguridad",
-   "image": "https://www.naiz.eus/media/asset_publics/resources/001/401/263/news_landscape/EuropaPress_8055366_lehendakari_imanol_pradales_da_lectura_mensaje_fin_ano_vitoria_gasteiz.jpg",
-   "date": "2026-12-31T13:05:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
-   "date": "2026-12-31T13:03:19+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
-   "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d",
-   "date": "2026-12-31T12:14:14+00:00"
-  },
-  {
    "lang": "en",
    "source": "BBC Business",
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-31T12:06:55+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
-   "link": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7",
-   "date": "2026-12-31T12:06:15+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
-   "link": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/P56Q3ZIQGRJX5IYILK26AXZ42U.jpg?auth=dae05500934246fec62aed0407e05009d27bf4a06fb7f24ebb53d2dd76536e29",
-   "date": "2026-12-31T11:09:22+00:00"
   },
   {
    "lang": "en",
@@ -100,26 +124,10 @@
   {
    "lang": "en",
    "source": "BBC Business",
-   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-   "date": "2026-12-31T01:52:39+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
    "date": "2026-12-31T00:07:05+00:00"
-  },
-  {
-   "lang": "en",
-   "source": "BBC Business",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "date": "2026-12-30T15:32:19+00:00"
   },
   {
    "lang": "es",
@@ -127,22 +135,6 @@
    "title": "Solo los dentistas solucionarán el problema de la vivienda",
    "link": "https://cincodias.elpais.com/opinion/2026-12-30/solo-los-dentistas-solucionaran-el-problema-de-la-vivienda.html",
    "image": "https://imagenes.elpais.com/resizer/v2/COFPB6UGWFEU7GXR34HLBHVOMY.JPG?auth=6362b0470589697d20013b55a6fe36e7a4ed7a630efb8730478f6334dc20b01b",
-   "date": "2026-12-30T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Chips: más ingresos, menos confianza",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-30/chips-mas-ingresos-menos-confianza.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/OVE5QQWBGVFS7HP3PFHGFZ66AE.jpg?auth=8f9896c97b5fff3c2ed948f4fa055d24123fd0d3045072015397c862e34bedd9",
-   "date": "2026-12-30T04:40:00+00:00"
-  },
-  {
-   "lang": "es",
-   "source": "El País",
-   "title": "Vivienda, subidas persistentes y pocas soluciones a corto plazo",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-30/vivienda-subidas-persistentes-y-pocas-soluciones-a-corto-plazo.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/44P5YGKWM5A4NLMJILPUODDNEA.jpg?auth=5ee7dfde289df9113a775441f3930ba4682bf1c2bc649ca38cd4af551c1763ec",
    "date": "2026-12-30T04:40:00+00:00"
   },
   {

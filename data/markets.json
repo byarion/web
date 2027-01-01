@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T01:43:38.426056+00:00",
+ "updated": "2027-01-01T10:23:46.961666+00:00",
  "items": [
   {
    "name": "Ibex 35",
    "name_en": "Ibex 35",
    "price": 19522.1,
-   "change": -0.15190816223170725
+   "change": -0.23507448496921604
   },
   {
    "name": "Euro Stoxx 50",
@@ -23,7 +23,7 @@
    "name": "FTSE 100 (Reino Unido)",
    "name_en": "FTSE 100 (UK)",
    "price": 10960.29,
-   "change": 0.13512402357133865
+   "change": 0.10677521365372333
   },
   {
    "name": "S&P 500",
@@ -64,26 +64,26 @@
   {
    "name": "EUR/USD",
    "name_en": "EUR/USD",
-   "price": 1.054,
-   "change": -0.5392878118569289
+   "price": 1.0552,
+   "change": -0.4260498093656968
   },
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 46610,
-   "change": -2.9238908461111888
+   "price": 46934,
+   "change": -2.1404563227350204
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1506.54,
-   "change": -2.5306346261564383
+   "price": 1529.83,
+   "change": -0.6343061565220396
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 56.48,
-   "change": -2.1235763681850277
+   "price": 57.62,
+   "change": 0.7131720388231786
   }
  ]
 }
