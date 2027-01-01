@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T19:09:15.843622+00:00",
+ "updated": "2027-01-01T01:43:38.426056+00:00",
  "items": [
   {
    "name": "Ibex 35",
    "name_en": "Ibex 35",
    "price": 19522.1,
-   "change": -0.23507448496921604
+   "change": -0.15190816223170725
   },
   {
    "name": "Euro Stoxx 50",
@@ -23,25 +23,25 @@
    "name": "FTSE 100 (Reino Unido)",
    "name_en": "FTSE 100 (UK)",
    "price": 10960.29,
-   "change": 0.10677521365372333
+   "change": 0.13512402357133865
   },
   {
    "name": "S&P 500",
    "name_en": "S&P 500",
-   "price": 7245.62,
-   "change": -1.170574158584581
+   "price": 7265.61,
+   "change": -0.8979128511229872
   },
   {
    "name": "Nasdaq",
    "name_en": "Nasdaq",
-   "price": 24402.127,
-   "change": -1.3250937870113146
+   "price": 24493.168,
+   "change": -0.95695120105818
   },
   {
    "name": "Dow Jones",
    "name_en": "Dow Jones",
-   "price": 49411.61,
-   "change": -1.1026301516848207
+   "price": 49520.78,
+   "change": -0.884126325026665
   },
   {
    "name": "Nikkei 225 (Japón)",
@@ -52,38 +52,38 @@
   {
    "name": "Oro (USD)",
    "name_en": "Gold (USD)",
-   "price": 3590.8,
+   "price": 3588.9,
    "change": null
   },
   {
    "name": "Petróleo Brent (USD)",
    "name_en": "Brent crude (USD)",
-   "price": 89.49,
+   "price": 90.26,
    "change": null
   },
   {
    "name": "EUR/USD",
    "name_en": "EUR/USD",
-   "price": 1.055,
-   "change": -0.74559348764118
+   "price": 1.054,
+   "change": -0.5392878118569289
   },
   {
    "name": "Bitcoin (EUR)",
    "name_en": "Bitcoin (EUR)",
-   "price": 46593,
-   "change": 2.316924633826539
+   "price": 46610,
+   "change": -2.9238908461111888
   },
   {
    "name": "Ethereum (EUR)",
    "name_en": "Ethereum (EUR)",
-   "price": 1499.96,
-   "change": 2.1205498984767175
+   "price": 1506.54,
+   "change": -2.5306346261564383
   },
   {
    "name": "Solana (EUR)",
    "name_en": "Solana (EUR)",
-   "price": 56.13,
-   "change": 1.4624607184332565
+   "price": 56.48,
+   "change": -2.1235763681850277
   }
  ]
 }
