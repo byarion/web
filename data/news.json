@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T19:09:18.505943+00:00",
+ "updated": "2027-01-02T01:44:48.338374+00:00",
  "items": [
+  {
+   "lang": "es",
+   "source": "Naiz",
+   "title": "Urte berriarekin 65 euro igo da gutxieneko soldata, 1.286 eurora arte",
+   "link": "https://www.naiz.eus/info/noticia/20270102/urte-berriarekin-65-euro-igo-da-gutxieneko-soldata-1-286-eurora-arte",
+   "image": "https://www.naiz.eus/media/asset_publics/resources/001/401/329/news_landscape/0102_eko_yolandadiaz.jpg",
+   "date": "2027-01-01T23:00:00+00:00"
+  },
   {
    "lang": "es",
    "source": "Naiz",
@@ -28,7 +36,7 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
+   "title": "CC OO habla de “amplio seguimiento” en la huelga de repartidores a domicilio en Año Nuevo",
    "link": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
    "image": "https://imagenes.elpais.com/resizer/v2/7A4SSSCXZNO65KSZH4RBTKMBGE.jpg?auth=8cd5f4be28bab2fe2fd4fcf47cd0e49774f933182b9a09c5c9d3458ea558997a",
    "date": "2027-01-01T04:45:01+00:00"
@@ -44,17 +52,17 @@
   {
    "lang": "es",
    "source": "El País",
-   "title": "La industria espera enchufe: el cuello de botella de la economía española es la red",
-   "link": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/LF2MSENGLZMEHBHS4Z5OADZKPY.jpg?auth=50650604d07a6a38e3d777c2d1a3801f7c355c5210f642d44a2b2134f67c78c2",
+   "title": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
    "date": "2027-01-01T04:40:00+00:00"
   },
   {
    "lang": "es",
    "source": "El País",
-   "title": "¿Un Estatuto del Contribuyente fuera de la Ley General Tributaria?",
-   "link": "https://cincodias.elpais.com/opinion/2027-01-01/un-estatuto-del-contribuyente-fuera-de-la-ley-general-tributaria.html",
-   "image": "https://imagenes.elpais.com/resizer/v2/I3IBVPZDC5E3JARTSGP5OQCMRM.jpg?auth=0eececb4e762f33af471ac57906977d3013dbef8b2e5b6d22def39faedbae730",
+   "title": "La industria espera enchufe: el cuello de botella de la economía española es la red",
+   "link": "https://cincodias.elpais.com/opinion/2027-01-01/la-industria-espera-enchufe-el-cuello-de-botella-de-la-economia-espanola-es-la-red.html",
+   "image": "https://imagenes.elpais.com/resizer/v2/LF2MSENGLZMEHBHS4Z5OADZKPY.jpg?auth=50650604d07a6a38e3d777c2d1a3801f7c355c5210f642d44a2b2134f67c78c2",
    "date": "2027-01-01T04:40:00+00:00"
   },
   {
